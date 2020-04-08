@@ -1,4 +1,4 @@
-<div align="center"><img src="https://tettra-production.s3.us-west-2.amazonaws.com/teams/36189/users/94430/4ppC7cHXRNIhZBC5uRQRTmwrkm8myYlTuAObIwWC.jpeg" alt="Pastel Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPS_Logo_ColorK.jpg" alt="Spytec GPS Logo"/></div>
 
 # Welcome to the Spytec GPS Wiki!
 
