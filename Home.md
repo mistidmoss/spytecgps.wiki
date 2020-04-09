@@ -4,8 +4,7 @@
 
 [Customer Support](https://github.com/mistidmoss/spytecgps/wiki/Customer-Support)  
 [Ecommerce](https://github.com/mistidmoss/spytecgps/wiki/Ecommerce)  
-[Engineering](https://drive.google.com/drive/folders/1FyGPHLquJngEmbpqlj8cdSVt5jWK5BMh)  
-&nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
+[Engineering](https://github.com/mistidmoss/spytecgps/wiki/Engineering)   
 [Finance](https://drive.google.com/drive/folders/1fDyqdCe1bKv-3WM2lw_yQ3c7odu8z0Up)  
 &nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
 [GPS Product Features and Roadmap]()  
