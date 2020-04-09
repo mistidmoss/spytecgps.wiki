@@ -3,7 +3,7 @@
 # Welcome to the Spytec GPS Wiki!
 
 [Customer Support](https://github.com/mistidmoss/spytecgps/wiki/Customer-Support)  
-[Ecommerce](https://drive.google.com/drive/folders/1SUHi2ZeLA-kPwDS8syYjyFksbi9okLOu)  
+[Ecommerce](https://github.com/mistidmoss/spytecgps/wiki/Ecommerce)  
 [Engineering](https://drive.google.com/drive/folders/1FyGPHLquJngEmbpqlj8cdSVt5jWK5BMh)  
 &nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
 [Finance](https://drive.google.com/drive/folders/1fDyqdCe1bKv-3WM2lw_yQ3c7odu8z0Up)  
