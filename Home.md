@@ -6,7 +6,6 @@
 [Ecommerce](https://github.com/mistidmoss/spytecgps/wiki/Ecommerce)  
 [Engineering](https://github.com/mistidmoss/spytecgps/wiki/Engineering)   
 [Finance](https://github.com/mistidmoss/spytecgps/wiki/Finance)  
-&nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
 [GPS Product Features and Roadmap]()  
 [Human Resources](https://github.com/mistidmoss/spytecgps/wiki/Human-Resources)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Employee Handbook](https://github.com/mistidmoss/spytecgps/wiki/Spytec-GPS-Handbook)  
