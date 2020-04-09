@@ -4,7 +4,7 @@
 
 [Customer Service](https://github.com/mistidmoss/spytecgps/wiki/Customer-Service)  
 [Ecommerce](https://drive.google.com/drive/folders/1SUHi2ZeLA-kPwDS8syYjyFksbi9okLOu)  
-&nbsp;&nbsp;&nbsp;&nbsp;[-SOPs and Policies]()  
+&nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
 [Engineering](https://drive.google.com/drive/folders/1FyGPHLquJngEmbpqlj8cdSVt5jWK5BMh)  
 &nbsp;&nbsp;&nbsp;&nbsp;[SOPs and Policies]()  
 [Finance](https://drive.google.com/drive/folders/1fDyqdCe1bKv-3WM2lw_yQ3c7odu8z0Up)  
