@@ -1,6 +1,6 @@
 <div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPS_Logo_ColorK.jpg" alt="Spytec GPS Logo"/></div>
 
-# Welcome to the Spytec GPS Wiki!
+# The Spytec GPS Source of Truth
 
 [Customer Support](https://github.com/mistidmoss/spytecgps/wiki/Customer-Support)  
 [Ecommerce](https://github.com/mistidmoss/spytecgps/wiki/Ecommerce)  
