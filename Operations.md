@@ -4,4 +4,3 @@
 
 [Operations Team](https://drive.google.com/drive/folders/1qceKysl-VMiEvd4VBzhZI2UQaigc98dA)
 
-[Operations Email Group](operations@spytec.com)
