@@ -1,1 +1,7 @@
 [SOP and Policies](https://drive.google.com/drive/folders/1HmWE3sI0rHJtjwvWj-Lr1SaGx9l3h7bA)
+
+[Operations Asana](https://app.asana.com/0/1141150197002549/overview)
+
+[Operations Team](https://drive.google.com/drive/folders/1qceKysl-VMiEvd4VBzhZI2UQaigc98dA)
+
+[Operations Email Group](operations@spytec.com)
