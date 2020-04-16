@@ -1,18 +1,7 @@
-<head>
-  <style>
-  .table {
-    width: 100%;
-  }
-</style>
-</head>
-
-<body>
 ## Customer Service  
 | Name                     | Title                       | Location |
 | ------------------------ | --------------------------- | -------- |
 | Deborah Claire           | Testing                     | Testing  |
-
-</body>
 
 <table classname="table">
   <tr>
