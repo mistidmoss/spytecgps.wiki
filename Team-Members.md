@@ -251,7 +251,49 @@
   </tr>
 </table>
 
+## Executive  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Jon Mark</td>
+    <td>CEO</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Joe Besdin</td>
+    <td>COO</td>
+    <td>New York</td>
+  </tr>
+</table>
+
 ## Finance  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Eshita Goel</td>
+    <td>Accounting Analyst</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Einat Ifrach</td>
+    <td>VP of Finance</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Travis Sandow</td>
+    <td>Data Analyst</td>
+    <td>Tampa</td>
+  </tr>
+</table>
+
 ## Human Resources  
 ## Information Technology  
 ## Logistics  
