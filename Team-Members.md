@@ -350,6 +350,7 @@
     <td>New York</td>
   </tr>
 </table>
+
 ## Operations  
 <table>
   <tr>
