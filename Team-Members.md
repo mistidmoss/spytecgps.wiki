@@ -1,5 +1,11 @@
 ## Customer Service
 
+<style>
+  table {
+    width: 100%;
+  }
+</style>
+
 | Name | Title | Location |
 | ----------------- | ------------------ | ----------------- |
 | Deborah Claire | Customer Experience Specialist | Jamaica |
