@@ -8,4 +8,4 @@
 
 ## Human Resource Helpful Links
 [Justworks](https://secure.justworks.com/login)
-[Employee Time Off Request] (https://secure.justworks.com/employee_pto/pto_requests/new)
+[Employee Time Off](https://secure.justworks.com/employee_pto/pto_requests/new)
