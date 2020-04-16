@@ -1,7 +1,7 @@
 ## Customer Service
 
-| ----Name------ | -------Title--------- | ------Location ----- |
-| Test | Test | Test |
+| Name | Title | Location |
+| ----------------- | ------------------ | ----------------- |
 
 <table>
   <tr>
