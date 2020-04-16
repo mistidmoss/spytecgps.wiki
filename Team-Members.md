@@ -1,5 +1,5 @@
 ## Customer Service
-<table style="width: 100%">
+<table>
   <tr>
     <th>Name</td>
     <th>Title</td>
@@ -144,7 +144,7 @@
 
   
 ## Ecommerce  
-<table style="width: 100%">
+<table>
   <tr>
     <th>Name</td>
     <th>Title</td>
