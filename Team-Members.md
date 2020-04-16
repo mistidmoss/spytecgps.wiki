@@ -295,8 +295,62 @@
 </table>
 
 ## Human Resources  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Susan Snipes</td>
+    <td>HR Manager</td>
+    <td>Remote - US</td>
+  </tr>
+</table>
+
 ## Information Technology  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Alfredo Montalvo</td>
+    <td>Senior IT Manager</td>
+    <td>New York</td>
+  </tr>
+</table>
+
 ## Logistics  
+
 ## Marketing  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Ideleina Sanchez</td>
+    <td>Graphic Designer</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Jake Swiss</td>
+    <td>Digital Marketing Manager</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Serena Solin</td>
+    <td>Brand Writer</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Holly Stephens</td>
+    <td>Sr. Copywriter, Digital Branding</td>
+    <td>New York</td>
+  </tr>
+</table>
 ## Operations  
 ## Procurement & Business Development  
