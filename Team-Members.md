@@ -144,7 +144,7 @@
 
   
 ## Ecommerce  
-<table>
+<table style="width: 100%">
   <tr>
     <th>Name</td>
     <th>Title</td>
