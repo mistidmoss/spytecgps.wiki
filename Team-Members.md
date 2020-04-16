@@ -466,3 +466,104 @@
 </table>
 
 ## Procurement & Business Development  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Yatri Trivedi</td>
+    <td>Product Research & Development Manager</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>David Dawson</td>
+    <td>Director, Procurement & Business Development</td>
+    <td>South Carolina</td>
+  </tr>
+  <tr>
+    <td>Sean Sommers</td>
+    <td>Business Development Manager</td>
+    <td>South Carolina</td>
+  </tr>
+  <tr>
+    <td>Wendy Maxfield</td>
+    <td>Associate Buyer</td>
+    <td>South Carolina</td>
+  </tr>
+</table>
+
+## Warehouse & Logistics  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Mecheleen Borgonah (Megan)</td>
+    <td>Processing Lead</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Mohit Chaudhary (Oscar)</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Sachin Wankhede (Stan)</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Alisha John</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Pragati Pandey (Pearl)</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Neo Dehmukh</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Arjun (AJ)</td>
+    <td>Order Processing</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Confessor Santiago</td>
+    <td>Lead Shipper</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Luis Pena</td>
+    <td>Lead Receiver</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Juan Manon</td>
+    <td>Warehouse Associate</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Ricci Saunders</td>
+    <td>Warehouse Associate</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Keya Washington</td>
+    <td>Director of Warehouse & Logistics</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Aaron Fletcher</td>
+    <td>Warehouse Associate</td>
+    <td>LIC</td>
+  </tr>
+</table>
