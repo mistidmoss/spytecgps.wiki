@@ -10,7 +10,7 @@
 | ----------------- | ------------------ | ----------------- |
 | Deborah Claire | Customer Experience Specialist | Jamaica |
 
-<table class="table">
+<table classname="table">
   <tr>
     <th>Name</td>
     <th>Title</td>
