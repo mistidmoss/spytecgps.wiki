@@ -1,10 +1,10 @@
-## Customer Service
-
 <style>
   table {
     width: 100%;
   }
 </style>
+
+## Customer Service
 
 | Name | Title | Location |
 | ----------------- | ------------------ | ----------------- |
