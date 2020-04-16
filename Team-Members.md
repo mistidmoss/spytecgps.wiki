@@ -463,6 +463,16 @@
     <td>Support Agent</td>
     <td>India</td>
   </tr>
+  <tr>
+    <td>Hector Carrillo</td>
+    <td>New York Office Manager</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Misti Moss</td>
+    <td>VP of Operations</td>
+    <td>Tampa</td>
+  </tr>
 </table>
 
 ## Procurement & Business Development  
