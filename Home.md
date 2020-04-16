@@ -16,6 +16,6 @@
 
 ## Helpful Information  
 [GPS Product Features and Roadmap](https://github.com/mistidmoss/spytecgps/wiki/GPS-Product-Features-and-Roadmap)  
-[Team Members]()
-[Calendar]()
+[Team Members]()  
+[Calendar]()  
 [Useful Links](https://github.com/mistidmoss/spytecgps/wiki/Useful-Links)
