@@ -6,12 +6,13 @@
 </style>
 </head>
 
-
+<body>
 ## Customer Service  
 | Name                     | Title                       | Location |
 | ------------------------ | --------------------------- | -------- |
 | Deborah Claire           | Testing                     | Testing  |
 
+</body>
 <table classname="table">
   <tr>
     <th>Name</td>
