@@ -178,6 +178,79 @@
 </table>
 
 ## Engineering  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Kristijan Cvetkovic</td>
+    <td>Full Stack Developer</td>
+    <td>Remote - International</td>
+  </tr>
+  <tr>
+    <td>Ilija Bradas</td>
+    <td>Full Stack Developer</td>
+    <td>Remote - International</td>
+  </tr>
+  <tr>
+    <td>Andres Hernandez</td>
+    <td>Senior Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Alex Soto</td>
+    <td>GPS Device Manager</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Carlos Magelana</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Dalia Magdalena</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Jeff Emanuel</td>
+    <td>Data Scientist</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Yisell Rodriguez</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Jasan Alvarez</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Marcos Quiros</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Brian Pazos</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Emilio Baez</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Toby Norton</td>
+    <td>Junior Software Engineer</td>
+    <td>Tampa</td>
+  </tr>
+</table>
+
 ## Finance  
 ## Human Resources  
 ## Information Technology  
