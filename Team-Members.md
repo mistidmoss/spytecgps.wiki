@@ -144,6 +144,39 @@
 
   
 ## Ecommerce  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Michael Reichman</td>
+    <td>Director of Commerce</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Ryan Scheck</td>
+    <td>Amazon US Manager</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Katya Lombrozo</td>
+    <td>CRO</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Mash Metrics</td>
+    <td>Google Analytics</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Tiunuti</td>
+    <td>Amazon Ads</td>
+    <td>Remote - US</td>
+  </tr>
+</table>
+
 ## Engineering  
 ## Finance  
 ## Human Resources  
