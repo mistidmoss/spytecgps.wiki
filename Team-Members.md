@@ -1,5 +1,5 @@
 <style>
-  table {
+  .table {
     width: 100%;
   }
 </style>
@@ -10,7 +10,7 @@
 | ----------------- | ------------------ | ----------------- |
 | Deborah Claire | Customer Experience Specialist | Jamaica |
 
-<table>
+<table class="table">
   <tr>
     <th>Name</td>
     <th>Title</td>
