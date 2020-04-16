@@ -12,7 +12,7 @@
 [Logistics](https://github.com/mistidmoss/spytecgps/wiki/Logistics)  
 [Marketing](https://github.com/mistidmoss/spytecgps/wiki/Marketing)  
 [Operations](https://github.com/mistidmoss/spytecgps/wiki/Operations)  
-[Procurement & Business Development](https://github.com/mistidmoss/spytecgps/wiki/Procurement)  
+[Procurement & Business Development](https://github.com/mistidmoss/spytecgps/wiki/Procurement-&-Business-Development)  
 
 ## Helpful Information  
 [GPS Product Features and Roadmap](https://github.com/mistidmoss/spytecgps/wiki/GPS-Product-Features-and-Roadmap)  
