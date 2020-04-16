@@ -1,10 +1,10 @@
 ## Customer Service
 <table>
-  <th>
-    <td>Name</td>
-    <td>Title</td>
-    <td>Location</td>
-  </th>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
   <tr>
     <td>Deborah Claire</td>
     <td>Customer Experience Specialist</td>
