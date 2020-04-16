@@ -284,7 +284,7 @@
   </tr>
   <tr>
     <td>Einat Ifrach</td>
-    <td>VP of Finance</td>
+    <td>Vice President of Finance</td>
     <td>New York</td>
   </tr>
   <tr>
@@ -470,7 +470,7 @@
   </tr>
   <tr>
     <td>Misti Moss</td>
-    <td>VP of Operations</td>
+    <td>Vice President of Operations</td>
     <td>Tampa</td>
   </tr>
 </table>
