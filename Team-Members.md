@@ -505,7 +505,6 @@
 </table>
 
 ## Sales  
-
 <table>
   <tr>
     <th>Name</td>
@@ -517,6 +516,7 @@
     <td>B2B Sales</td>
     <td>New York</td>
   </tr>
+</table>
 
 ## Warehouse & Logistics  
 <table>
