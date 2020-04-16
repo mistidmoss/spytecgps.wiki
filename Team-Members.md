@@ -322,8 +322,6 @@
   </tr>
 </table>
 
-## Logistics  
-
 ## Marketing  
 <table>
   <tr>
@@ -353,4 +351,117 @@
   </tr>
 </table>
 ## Operations  
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>TJ Chasteen</td>
+    <td>Product & Technology Applications Manager</td>
+    <td>California</td>
+  </tr>
+  <tr>
+    <td>Afreen Khan</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Sagar Shrivastav</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Najiya Sayyed</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Akhilesh Mankar</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Vaishali Ramteke</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Pranav Arvikar</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Akhil Eppalapally</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Owais Khan</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Aditya Yadav</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Jordan Ghayal</td>
+    <td>India Office Manager</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Swapnil Mahalle</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Vipul Arya</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Zarmin Khwaja</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Jovita Bonifas</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Shrutika Rambhad</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Nazneen Siddiqui</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Abhishek Tiwari</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Saqib Aii</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Anil Eppalapally</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+  <tr>
+    <td>Afreen Aslam Khan</td>
+    <td>Support Agent</td>
+    <td>India</td>
+  </tr>
+</table>
+
 ## Procurement & Business Development  
