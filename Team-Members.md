@@ -504,6 +504,20 @@
   </tr>
 </table>
 
+## Sales  
+
+<table>
+  <tr>
+    <th>Name</td>
+    <th>Title</td>
+    <th>Location</td>
+  </tr>
+  <tr>
+    <td>Justin Arnau</td>
+    <td>B2B Sales</td>
+    <td>New York</td>
+  </tr>
+
 ## Warehouse & Logistics  
 <table>
   <tr>
