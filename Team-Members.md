@@ -142,7 +142,7 @@
     <td>Tampa</td>
   </tr>
   <tr colspan="3">
-    <th><h2>Ecommerce</h2></th>
+    <th colspan="3"><h3>Ecommerce</h3></th>
   </tr>
   <tr>
     <th>Name</th>
@@ -175,7 +175,7 @@
     <td>Remote - US</td>
   </tr>
   <tr colspan="3">
-    <th colspan="3"><h2>Engineering</h2></th>
+    <th colspan="3"><h3>Engineering</h3></th>
   </tr>
   <tr>
     <th>Name</th>
