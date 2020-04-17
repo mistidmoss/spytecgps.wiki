@@ -144,11 +144,11 @@
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
   </tr>
-</table>
+
 
   
 ## Ecommerce  
-<table style="width: 100%;">
+
   <tr>
     <th>Name</th>
     <th>Title</th>
