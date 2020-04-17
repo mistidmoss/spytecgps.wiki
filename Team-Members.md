@@ -1,9 +1,6 @@
 ## Customer Service  
-| Name | Title | Location |
-| ------------------------ | --------------------------- | -------- |
-| Deborah Claire           | Testing                     | Testing  |
 
-<table classname="table">
+<table>
   <tr>
     <th>Name</th>
     <th>Title</th>
