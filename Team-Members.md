@@ -141,7 +141,7 @@
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
   </tr>
-  <tr colspan="3">
+  <tr>
     <th colspan="3"><h3>Ecommerce</h3></th>
   </tr>
   <tr>
@@ -174,7 +174,7 @@
     <td>Amazon Ads</td>
     <td>Remote - US</td>
   </tr>
-  <tr colspan="3">
+  <tr>
     <th colspan="3"><h3>Engineering</h3></th>
   </tr>
   <tr>
