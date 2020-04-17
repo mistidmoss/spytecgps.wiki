@@ -249,8 +249,8 @@
     <td>Junior Software Engineer</td>
     <td>Tampa</td>
   </tr>
-  <tr colspan="3">
-    <th><h3>Executive</h3></th>     
+  <tr>
+    <th colspan="3"><h3>Executive</h3></th>     
   </tr>
   <tr>
     <th>Name</th>
