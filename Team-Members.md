@@ -141,11 +141,11 @@
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
   </tr>
-
+</table>
 
   
 ## Ecommerce  
-
+<table>
   <tr>
     <th>Name</th>
     <th>Title</th>
