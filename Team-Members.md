@@ -258,9 +258,9 @@
 ## Executive  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <th>Title&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <th>Location&nbsp;&nbsp;&nbsp;&nbsp;</td>
   </tr>
   <tr>
     <td>Jon Mark</td>
