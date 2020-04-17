@@ -5,9 +5,9 @@
 
 <table classname="table">
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Deborah Claire</td>
@@ -150,9 +150,9 @@
 ## Ecommerce  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Michael Reichman</td>
@@ -184,9 +184,9 @@
 ## Engineering  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Kristijan Cvetkovic</td>
@@ -258,9 +258,9 @@
 ## Executive  
 <table>
   <tr>
-    <th>Name&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <th>Title&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <th>Location&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Jon Mark</td>
@@ -277,9 +277,9 @@
 ## Finance  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Eshita Goel</td>
@@ -301,9 +301,9 @@
 ## Human Resources  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Susan Snipes</td>
@@ -315,9 +315,9 @@
 ## Information Technology  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Alfredo Montalvo</td>
@@ -329,9 +329,9 @@
 ## Marketing  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Ideleina Sanchez</td>
@@ -358,9 +358,9 @@
 ## Operations  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>TJ Chasteen</td>
@@ -482,9 +482,9 @@
 ## Procurement & Business Development  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Yatri Trivedi</td>
@@ -511,9 +511,9 @@
 ## Sales  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Justin Arnau</td>
@@ -525,9 +525,9 @@
 ## Warehouse & Logistics  
 <table>
   <tr>
-    <th>Name</td>
-    <th>Title</td>
-    <th>Location</td>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
   </tr>
   <tr>
     <td>Mecheleen Borgonah (Megan)</td>
