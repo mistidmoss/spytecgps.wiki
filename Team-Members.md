@@ -1,5 +1,5 @@
 ## Customer Service  
-| -------- Name ---------- | ----------Title ----------- | Location |
+| Name | Title | Location |
 | ------------------------ | --------------------------- | -------- |
 | Deborah Claire           | Testing                     | Testing  |
 
