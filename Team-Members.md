@@ -143,7 +143,7 @@
   </tr>
   <tr colspan="3">
     <th colspan="3">
-      <h2>Ecommerce</h2>
+      <p style="font-size: 18px;">Ecommerce</p>
     </th>
   </tr>
   <tr>
