@@ -1,7 +1,7 @@
  <div>
 <table>
-  <tr colspan="3">
-    <h3>Customer Service</h3>
+  <tr>
+    <th colspan="3"><h3>Customer Service</h3></th>
   </tr>
   <tr>
     <th>Name</th>
