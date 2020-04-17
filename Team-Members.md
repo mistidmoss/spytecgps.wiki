@@ -1,6 +1,8 @@
-## Customer Service  
-<div>
+ <div>
 <table>
+  <tr colspan="3">
+    <h3>Customer Service</h3>
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
