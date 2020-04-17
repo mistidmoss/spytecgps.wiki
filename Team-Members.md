@@ -267,10 +267,9 @@
     <td>COO</td>
     <td>New York</td>
   </tr>
-</table>
-
-## Finance  
-<table>
+  <tr>
+    <th colspan="3"><h3>Finance</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -291,10 +290,9 @@
     <td>Data Analyst</td>
     <td>Tampa</td>
   </tr>
-</table>
-
-## Human Resources  
-<table>
+  <tr>
+    <th colspan="3"><h3>Human Resources</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -305,10 +303,9 @@
     <td>HR Manager</td>
     <td>Remote - US</td>
   </tr>
-</table>
-
-## Information Technology  
-<table>
+  <tr>
+    <th colspan="3"><h3>Information Technology</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -319,10 +316,9 @@
     <td>Senior IT Manager</td>
     <td>New York</td>
   </tr>
-</table>
-
-## Marketing  
-<table>
+  <tr>
+    <th colspan="3"><h3>Marketing</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -348,10 +344,9 @@
     <td>Sr. Copywriter, Digital Branding</td>
     <td>New York</td>
   </tr>
-</table>
-
-## Operations  
-<table>
+  <tr>
+    <th colspan="3"><h3>Operations</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -472,10 +467,9 @@
     <td>Vice President of Operations</td>
     <td>Tampa</td>
   </tr>
-</table>
-
-## Procurement & Business Development  
-<table>
+  <tr>
+    <th colspan="3"><h3>Procurement & Business Development</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -501,10 +495,9 @@
     <td>Associate Buyer</td>
     <td>South Carolina</td>
   </tr>
-</table>
-
-## Sales  
-<table>
+  <tr>
+    <th colspan="3"><h3>Sales</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
@@ -515,10 +508,9 @@
     <td>B2B Sales</td>
     <td>New York</td>
   </tr>
-</table>
-
-## Warehouse & Logistics  
-<table>
+  <tr>
+    <th colspan="3"><h3>Warehouse & Logistics</h3></th>     
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
