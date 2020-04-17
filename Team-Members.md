@@ -142,7 +142,7 @@
     <td>Tampa</td>
   </tr>
   <tr colspan="3">
-    <th colspan="3">Ecommerce</th>
+    <th colspan="3"><h3>Ecommerce</h3></th>
   </tr>
   <tr>
     <th>Name</th>
