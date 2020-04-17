@@ -174,10 +174,9 @@
     <td>Amazon Ads</td>
     <td>Remote - US</td>
   </tr>
-</table>
-
-## Engineering  
-<table>
+  <tr colspan="3">
+    <th colspan="3">Engineering</th>
+  </tr>
   <tr>
     <th>Name</th>
     <th>Title</th>
