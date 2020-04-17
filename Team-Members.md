@@ -292,7 +292,7 @@
     <td>New York</td>
   </tr>
   <tr>
-    <td>Travis Sandow</td>
+    <td>Travis Sandoe</td>
     <td>Data Analyst</td>
     <td>Tampa</td>
   </tr>
