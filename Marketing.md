@@ -8,4 +8,4 @@
 
 [Marketing Google Drive](https://drive.google.com/drive/folders/0ADAK8BX6qRF0Uk9PVA)
 
-[Collateral]()
+[Marketing Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA)
