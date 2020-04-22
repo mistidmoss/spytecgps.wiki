@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Finance_Wiki_Banner.png" alt="Spytec GPS Finance"/></div>
 
 ## Finance Standard Operating Procedures and Policies  
 [SOPs and Policies](https://drive.google.com/drive/folders/1fDyqdCe1bKv-3WM2lw_yQ3c7odu8z0Up)
