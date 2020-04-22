@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Marketing_Wiki_Banner.png" alt="Spytec GPS Marketing"/></div>
 
 ## Marketing Standard Operating Procedures and Policies  
 [SOPs and Policies](https://drive.google.com/drive/folders/1YH6B0FXP2vMlVNVCdO6HgKtSkFW_T7hx)  
