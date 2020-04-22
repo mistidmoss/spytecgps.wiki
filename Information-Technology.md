@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/IT_Wiki_Banner.png" alt="Spytec GPS Information Technology"/></div>
 
 ## Information Technology Standard Operating Procedures and Policies  
 [SOPs and Policies](https://drive.google.com/drive/folders/1If13OaxcWJqUmPllv3m6HKfb-wEKgSMr)  
