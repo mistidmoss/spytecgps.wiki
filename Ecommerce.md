@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Ecommerce_Wiki_Banner.png" alt="Spytec GPS Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Ecommerce_Wiki_Banner.png" alt="Spytec GPS Ecommerce"/></div>
 
 ## Ecommerce Standard Operating Procedures & Policies
 [SOPs and Policies](https://drive.google.com/drive/folders/1SUHi2ZeLA-kPwDS8syYjyFksbi9okLOu)
