@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>  
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Operations_Wiki_Banner.png" alt="Spytec GPS Operations"/></div>  
 
 ## Operations Standard Operating Procedures & Policies 
 
