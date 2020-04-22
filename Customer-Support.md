@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/Customer_Support_Wiki_Banner.png" alt="Spytec GPS Logo"/></div>
 
 ## Customer Support Standard Operating Procedures & Policies  
 [SOPs and Policies](https://drive.google.com/drive/folders/1EUCDqzcK6BUftPj5EC0chcrct8pGT0gR) 
