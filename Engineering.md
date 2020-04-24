@@ -8,6 +8,8 @@
 
 [Google Drive](https://drive.google.com/drive/folders/0AGqQsp55oHzCUk9PVA)
 
+Department Email: engineering@spytec.com
+
 ## GPS Features and Roadmap
 [GPS Product Backlog](https://app.asana.com/share/spytecinc/product-backlog/1633500076837/130db6a972cdd8e1ac3e399ac9abbcf8)  
 
