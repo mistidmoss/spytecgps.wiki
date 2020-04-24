@@ -8,4 +8,4 @@
 
 [Google Drive](https://drive.google.com/drive/folders/0APeG5f0PlHusUk9PVA)  
 
-Department Email: [cs-team@spytec.com](https://mail.google.com/mail/u/0/#inbox/FMfcgxwHMsXXrrdKzlNgJHDlzhZDRtlW?compose=jrjtXJTmVkcMWvBcjKZgbwGNdwgtRgLbwmFVPZQNtbCfbHcHsPdGRFXVtKKJcznLzHNKGsnG)  
+Department Email: cs-team@spytec.com
