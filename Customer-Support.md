@@ -6,6 +6,6 @@
 ## Tools  
 [Asana](https://app.asana.com/0/738617411216590/overview)  
 
-[Email](https://mail.google.com/mail/u/0/#inbox/FMfcgxwHMsXXrrdKzlNgJHDlzhZDRtlW?compose=jrjtXJTmVkcMWvBcjKZgbwGNdwgtRgLbwmFVPZQNtbCfbHcHsPdGRFXVtKKJcznLzHNKGsnG)  
+[Department Email](https://mail.google.com/mail/u/0/#inbox/FMfcgxwHMsXXrrdKzlNgJHDlzhZDRtlW?compose=jrjtXJTmVkcMWvBcjKZgbwGNdwgtRgLbwmFVPZQNtbCfbHcHsPdGRFXVtKKJcznLzHNKGsnG)  
 
 [Google Drive](https://drive.google.com/drive/folders/0APeG5f0PlHusUk9PVA)  
