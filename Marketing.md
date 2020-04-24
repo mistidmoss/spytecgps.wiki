@@ -10,4 +10,7 @@
 
 [Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA). 
 
-Department Email: marketing@spytec.com
+Department Email: marketing@spytec.com  
+
+## Useful Links  
+[Brand Book](https://drive.google.com/drive/u/0/folders/1cKq0_PMreN6zeWtHwv4Qo4mgqZuv5ywS)
