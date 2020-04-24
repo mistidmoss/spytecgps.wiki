@@ -8,4 +8,6 @@
 
 [Google Drive](https://drive.google.com/drive/folders/0ADAK8BX6qRF0Uk9PVA)
 
-[Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA)
+[Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA). 
+
+Department Email: marketing@spytec.com
