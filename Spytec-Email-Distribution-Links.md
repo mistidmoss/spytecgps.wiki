@@ -39,10 +39,13 @@ cs-team@spytec.com
 
 Engineering  
 engineering@spytec.com  
+
 Finance  
 finance@spytec.com  
+
 Human Resource  
 hr@spytec.com  
+
 IT  
 itsupport@spytec.com  
 
