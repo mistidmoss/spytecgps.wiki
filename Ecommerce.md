@@ -8,4 +8,4 @@
 
 [Google Drive](https://drive.google.com/drive/folders/0AGIciQ8B9ZveUk9PVA)  
 
-Department Email: [ecommerce@spytec.com](https://mail.google.com/mail/u/0/#inbox/FMfcgxwHMsXXrrdKzlNgJHDlzhZDRtlW?compose=new)
+Department Email: ecommerce@spytec.com
