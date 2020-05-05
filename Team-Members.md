@@ -9,22 +9,12 @@
     <th>Location</th>
   </tr>
   <tr>
-    <td>Deborah Claire</td>
-    <td>Customer Experience Specialist</td>
-    <td>Jamaica</td>
-  </tr>
-  <tr>
     <td>Daniel McKinley</td>
     <td>Customer Experience Specialist</td>
     <td>Jamaica</td>
   </tr>
   <tr>
     <td>Troy Reid</td>
-    <td>Customer Experience Specialist</td>
-    <td>Jamaica</td>
-  </tr>
-  <tr>
-    <td>David Ramsay</td>
     <td>Customer Experience Specialist</td>
     <td>Jamaica</td>
   </tr>
@@ -114,22 +104,7 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Robert Brisson</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
-    <td>Kevin Lewis</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
     <td>Terrell Lumpkin</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
-    <td>Darnell Moore</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
   </tr>
@@ -164,16 +139,6 @@
   <tr>
     <td>Katya Lombrozo</td>
     <td>CRO</td>
-    <td>Remote - US</td>
-  </tr>
-  <tr>
-    <td>Mash Metrics</td>
-    <td>Google Analytics</td>
-    <td>Remote - US</td>
-  </tr>
-  <tr>
-    <td>Tiunuti</td>
-    <td>Amazon Ads</td>
     <td>Remote - US</td>
   </tr>
   <tr>
