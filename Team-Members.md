@@ -99,11 +99,6 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Anthony Bacaicua</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
     <td>Terrell Lumpkin</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
