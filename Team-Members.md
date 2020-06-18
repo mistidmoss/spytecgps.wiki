@@ -456,11 +456,6 @@
     <td>South Carolina</td>
   </tr>
   <tr>
-    <td>Wendy Maxfield</td>
-    <td>Associate Buyer</td>
-    <td>South Carolina</td>
-  </tr>
-  <tr>
     <th colspan="3"><h3>Sales</h3></th>     
   </tr>
   <tr>
@@ -524,11 +519,6 @@
   <tr>
     <td>Luis Pena</td>
     <td>Lead Receiver</td>
-    <td>LIC</td>
-  </tr>
-  <tr>
-    <td>Juan Manon</td>
-    <td>Warehouse Associate</td>
     <td>LIC</td>
   </tr>
   <tr>
