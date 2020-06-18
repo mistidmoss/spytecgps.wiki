@@ -114,6 +114,20 @@
     <td>Tampa</td>
   </tr>
   <tr>
+    <td>Allen Chen</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Holden Dykhiuzen</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+  <tr>
+    <td>Tara Matheney</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+  </tr>
+  <tr>
     <td>Kayla Surozenski</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
