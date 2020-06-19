@@ -9,6 +9,9 @@
 ## Helpful Links
 [Justworks](https://secure.justworks.com/login)  
 
+[COVID Information](https://drive.google.com/drive/folders/14OaAFfMavJi8l_oErl2uXKsPgaSd3yp5?usp=sharing)  
+
+
 [Employee Time Off Request](https://secure.justworks.com/employee_pto/pto_requests/new)
 
 ## Tools  
