@@ -345,10 +345,6 @@
     <th>Location</th>
   </tr>
   <tr>
-    <td>TJ Chasteen</td>
-    <td>Product & Technology Applications Manager</td>
-    <td>California</td>
-  <tr>
     <td>Afreen Khan</td>
     <td>Support Agent</td>
     <td>India</td>
