@@ -332,6 +332,11 @@
     <td>California</td>
   <tr>
   <tr>
+    <td>Misti Moss</td>
+    <td>Vice President of Operations</td>
+    <td>Tampa</td>
+  </tr>
+  <tr>
     <th colspan="3"><h3>Operations</h3></th>     
   </tr>
   <tr>
@@ -447,11 +452,6 @@
     <td>Hector Carrillo</td>
     <td>New York Office Manager</td>
     <td>New York</td>
-  </tr>
-  <tr>
-    <td>Misti Moss</td>
-    <td>Vice President of Operations</td>
-    <td>Tampa</td>
   </tr>
   <tr>
     <th colspan="3"><h3>Procurement & Business Development</h3></th>     
