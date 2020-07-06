@@ -331,6 +331,19 @@
     <td>Product & Technology Applications Manager</td>
     <td>California</td>
   <tr>
+  <tr>
+    <th colspan="3"><h3>Operations</h3></th>     
+  </tr>
+  <tr>
+    <th>Name</th>
+    <th>Title</th>
+    <th>Location</th>
+  </tr>
+  <tr>
+    <td>TJ Chasteen</td>
+    <td>Product & Technology Applications Manager</td>
+    <td>California</td>
+  <tr>
     <td>Afreen Khan</td>
     <td>Support Agent</td>
     <td>India</td>
