@@ -305,7 +305,7 @@
   </tr>
   <tr>
     <td>Jake Swiss</td>
-    <td>Digital Marketing Manager</td>
+    <td>Director of Marketing</td>
     <td>New York</td>
   </tr>
   <tr>
