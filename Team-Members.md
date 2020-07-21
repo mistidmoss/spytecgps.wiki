@@ -113,6 +113,11 @@
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
    </tr>
+   <tr>
+    <td>Eric Trujillo</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
   <tr>
     <td>Holden Dykhiuzen</td>
     <td>Customer Experience Specialist</td>
@@ -252,6 +257,11 @@
   <tr>
     <td>Eshita Goel</td>
     <td>Accounting Analyst</td>
+    <td>New York</td>
+  </tr>
+   <tr>
+    <td>Javier Lee</td>
+    <td>FP&A Analyst</td>
     <td>New York</td>
   </tr>
   <tr>
