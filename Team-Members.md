@@ -262,7 +262,7 @@
    <tr>
     <td>Javier Lee</td>
     <td>FP&A Analyst</td>
-    <td>New York</td>
+    <td>Remote-US</td>
   </tr>
   <tr>
     <td>Einat Ifrach</td>
