@@ -3,6 +3,12 @@
 ## Employee Handbook
 [Spytec GPS Handbook](https://github.com/mistidmoss/spytecgps/wiki/Spytec-GPS-Handbook)  
 
+
+## Employee Referral Program
+[Employee Referral Program Policy](https://docs.google.com/document/d/14YAndBM5NTGl3svj7eWpqMxJ2bJot5mzhPToBuZqNjY/edit?usp=sharing)
+[Employee Referral Program Instructions](https://docs.google.com/document/d/1lktTlb8IZAe6QPvxN51lPiO1Fxe1PTbA1KkQw-gx4cE/edit?usp=sharing)
+[Eligible Referral Job Link](https://referrals.workable.com/spytecgps/jobs/)
+
 ## Standard Operating Procedures & Policies
 [SOPs and Policies](https://drive.google.com/drive/u/1/folders/1g6yRN_j_17fL7MFnu8jFGkND6PUXiBkL)
 
