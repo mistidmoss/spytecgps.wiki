@@ -87,7 +87,7 @@
 
 # Welcome
 
-It is our privilege to welcome you to Spy Tec International Inc. We wish you every success in your new job, and we hope that you quickly feel at home. This Handbook was developed to describe some of the expectations we have for all of our employees and what you can expect from us. We hope that your experience here will be challenging, enjoyable, and rewarding. Again, welcome!
+It is our privilege to welcome you to Spytec GPS, Inc. We wish you every success in your new job, and we hope that you quickly feel at home. This Handbook was developed to describe some of the expectations we have for all of our employees and what you can expect from us. We hope that your experience here will be challenging, enjoyable, and rewarding. Again, welcome!
 
  
 # Introduction
@@ -96,7 +96,7 @@ This Employee Handbook (“Handbook”) is a compilation of personnel policies, 
 
 The Handbook is designed to introduce you to our Company, familiarize you with Company policies, provide general guidelines on work rules, benefits and other issues related to your employment, and help answer many of the questions that may arise in connection with your employment. 
 
-This Employee Handbook is not a contract. Like most American companies, Spy Tec International Inc generally does not offer individual employees formal employment contracts with the Company. This Handbook does not create a contract, express or implied, guaranteeing you any specific term of employment, nor does it obligate you to continue your employment for a specific period of time. The purpose of the Handbook is simply to provide you with a convenient explanation of present policies and practices at the Company. This Handbook is an overview or a guideline. It cannot cover every matter that might arise in the workplace. For this reason, specific questions regarding the applicability of a particular policy or practice should be addressed to the Human Resources Representative.
+This Employee Handbook is not a contract. Like most American companies, Spytec GPS, Inc. generally does not offer individual employees formal employment contracts with the Company. This Handbook does not create a contract, express or implied, guaranteeing you any specific term of employment, nor does it obligate you to continue your employment for a specific period of time. The purpose of the Handbook is simply to provide you with a convenient explanation of present policies and practices at the Company. This Handbook is an overview or a guideline. It cannot cover every matter that might arise in the workplace. For this reason, specific questions regarding the applicability of a particular policy or practice should be addressed to the Human Resources Representative.
 
 The Company reserves the right to modify any of our policies and procedures, including those covered in this Handbook, at any time. We will seek to notify you of such changes by email and/or other appropriate means. However, such a notice is not required for changes to be effective.
 
@@ -109,7 +109,7 @@ The Company is an equal opportunity employer. We will extend equal opportunity t
 
 ## Your Employment Relationship with the Company
 
-Like most American companies, Spy Tec International Inc. generally does not offer individual employees a formal employment contract with the Company. Employment is “at will,” meaning that you or the Company may end your employment at any time for any lawful reason.
+Like most American companies, Spytec GPS, Inc. generally does not offer individual employees a formal employment contract with the Company. Employment is “at will,” meaning that you or the Company may end your employment at any time for any lawful reason.
 
 This Employee Handbook is not a contract. It does not create any agreement, express or implied, guaranteeing you any specific terms or conditions of employment. Nothing contained in this Handbook should be construed as creating a contract guaranteeing employment for any specific duration, nor does the Handbook obligate you to continue your employment for a specific period of time. Unless you have entered into an employment agreement that supersedes this document, either you or the Company may terminate the employment relationship at any time. The Handbook does not guarantee any prescribed process for discipline and discharge.
 
@@ -145,7 +145,7 @@ Part-time employees are those who are regularly scheduled to work fewer than 30 
 
 ### Temporary Employee
 
-Employees hired for an interim period of time, usually to fill in for vacations, leaves of absence, or projects of a limited duration. Temporary employees are not eligible for Company paid benefits, except as required by law. 
+Employees hired for an interim period of time, usually to fill in for vacations, leaves of absence, or projects of limited duration. Temporary employees are not eligible for Company paid benefits, except as required by law. 
 
 ## Orientation and Training
 
@@ -157,7 +157,7 @@ The Company complies with the Immigration Reform and Control Act of 1986 by empl
 
 ## Hours of Work
 
-The workweek is generally from Monday through Friday, with employee working within normal operating hours of 9:00 AM to 7:00 PM, with a reasonable break time for lunch. 
+The workweek is generally from Monday through Friday, with employees working within normal operating hours of 9:00 AM to 7:00 PM, with reasonable break time for lunch. 
 
 ## Flex Time
 
@@ -233,7 +233,7 @@ Certain equipment is assigned to staff depending on the needs of the job, such a
 
 It is important that the Company maintain accurate personnel records at all times. You are responsible for notifying your immediate supervisor or the Employee Relations Department of any change in name, home address, telephone number, marital status, number of dependents, immigration status, or any other pertinent information. By promptly notifying the Company of such changes, you will avoid compromise of your benefit eligibility, the return of W-2 forms, or similar inconvenience. 
 
-The contents of your personnel file are the property of Spy Tec, Inc. and must be maintained for government and company recordkeeping purposes. Some employment records are kept in separate files, such as records relating to medical conditions and leave, records relating to investigations, and records relating to I-9 requirements. All files connected with an employee are considered strictly confidential, and access will be limited only to those who have a job-related need to know the information and who have been authorized to see the file in question.
+The contents of your personnel file are the property of Spytec GPS, Inc. and must be maintained for government and company recordkeeping purposes. Some employment records are kept in separate files, such as records relating to medical conditions and leave, records relating to investigations, and records relating to I-9 requirements. All files connected with an employee are considered strictly confidential, and access will be limited only to those who have a job-related need to know the information and who have been authorized to see the file in question.
 
 If you would like a copy of a specific document that you signed, you should request a copy from your Human Resources Representative. You may not take or alter any document found within your personnel files, and you may not be permitted to view every document or record within your file. Personnel files will be maintained in company archives in accordance with all applicable legal requirements.
 
@@ -524,7 +524,7 @@ This is a taxable reimbursement, and employees who receive this benefit will be 
 
 ### Approval and Payment Process
 
-Eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests to email their receipts and requests to accounting@spytec.com with a CC to susan.snipes@pastelhq.com. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a taxable reimbursement. Only one $50.00 reimbursement per month per employee may be approved. 
+Eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests to email their receipts and requests to payroll@spytec.com with a CC to your supervisor. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a taxable reimbursement. Only one $50.00 reimbursement per month per employee may be approved. 
 
 Please note that Pastel will not reimburse for fitness-related activities that involve weapons (real or fake). This means things like paintball and archery would not be approved. 
 
@@ -557,7 +557,7 @@ Includes the cost of books, equipment, fees, supplies, and tuition
 Prior to incurring the expense, employees should complete the Education Assistance Request Form and submit it to HR through GoogleForms. HR will seek approval from the owners and will inform the employee whether the request was approved. 
 
 This initial approval shows that the company will reimburse the employee for the particular educational assistance requested, as long as the employee adheres to the following expense reimbursement processes: 
-Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests by emailing them to accounting@spytec.com with a CC to susan.snipes@pastelhq.com. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
+Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests by emailing them to payroll@spytec.com with a CC to hr@spytec.com. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
 Education expenses will not be approved prior to the expenses being incurred or prior to the completion of the course, exam, etc. and receipt of a passing score (if applicable). 
 
 ### Coworking Stipend 
@@ -575,7 +575,7 @@ This includes employees who may be temporarily living in a location that is not 
 
 ### Approval and Payment Process
 
-Eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests to email their receipts and requests to accounting@spytec.com with a CC to susan.snipes@pastelhq.com. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
+Eligible employees must request reimbursement by completing the Expense Reimbursement Request Form in GoogleForms before the last payroll of each month for the months for which they are seeking reimbursement. Employees must also submit receipts to substantiate their requests to email their receipts and requests to payroll@spytec.com with a CC to hr@spytec.com. Accounts Payable will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
 
 ### Travel, Lodging, and Entertainment
 
@@ -605,6 +605,8 @@ Full-Time and Part-Time employees are currently entitled to the following 11 pai
 * Your Birthday
 
 Holidays are paid at 8 hours for full-time employees and 4 hours for part-time employees. Half days are paid at 4 hours for full-time employees and 2 hours for part-time employees.
+
+If a holiday falls on a weekend the employee may elect to take either the Friday before or Monday after off to observe the holiday.   Each staff member should coordinate with their supervisor for approval of the observed holiday time off.
 
 ### Paid Time Off (PTO)
 
