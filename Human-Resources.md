@@ -6,7 +6,9 @@
 
 ## Employee Referral Program
 [Employee Referral Program Policy](https://docs.google.com/document/d/14YAndBM5NTGl3svj7eWpqMxJ2bJot5mzhPToBuZqNjY/edit?usp=sharing)
+
 [Employee Referral Program Instructions](https://docs.google.com/document/d/1lktTlb8IZAe6QPvxN51lPiO1Fxe1PTbA1KkQw-gx4cE/edit?usp=sharing)
+
 [Eligible Referral Job Link](https://referrals.workable.com/spytecgps/jobs/)
 
 ## Standard Operating Procedures & Policies
