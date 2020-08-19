@@ -608,6 +608,7 @@ Holidays are paid at 8 hours for full-time employees and 4 hours for part-time e
 
 If a holiday falls on a weekend the employee may elect to take either the Friday before or Monday after off to observe the holiday.   Each staff member should coordinate with their supervisor for approval of the observed holiday time off.
 
+
 ### Paid Time Off (PTO)
 
 Rather than allocating employees separate amounts of time off for sick, vacation, and personal days, the Company provides Paid Time Off (PTO) to give employees greater flexibility to meet their personal needs. Eligible employees will be provided PTO days each year to use however they want, up to a certain amount each year. The amount of PTO earned will depend on your length of service with the Company. The Company may require you to use any accrued PTO during unpaid family and medical leave, or any other leave of absence, subject to applicable laws and regulations.
