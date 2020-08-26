@@ -19,11 +19,6 @@
     <td>Jamaica</td>
   </tr>
   <tr>
-    <td>Shenece Bandoo</td>
-    <td>Customer Experience Specialist</td>
-    <td>Jamaica</td>
-  </tr>
-  <tr>
     <td>Damion Genus</td>
     <td>Customer Experience Specialist</td>
     <td>Jamaica</td>
