@@ -219,6 +219,11 @@
     <td>Remote - US</td>
   </tr>
   <tr>
+    <td>Eliyahu Gusovsky</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
     <td>Toby Norton</td>
     <td>Junior Software Engineer</td>
     <td>Tampa</td>
@@ -322,6 +327,11 @@
     <td>Holly Stephens</td>
     <td>Sr. Copywriter, Digital Branding</td>
     <td>New York</td>
+  </tr>
+  <tr>
+    <td>Heather Laducer</td>
+    <td>Demand Generation Manager</td>
+    <td>Remote-US</td>
   </tr>
   <tr>
     <th colspan="3"><h3>Operations</h3></th>     
