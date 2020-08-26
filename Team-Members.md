@@ -221,7 +221,7 @@
   <tr>
     <td>Eliyahu Gusovsky</td>
     <td>Software Engineer</td>
-    <td>Remote - US</td>
+    <td>Remote - International</td>
   </tr>
   <tr>
     <td>Toby Norton</td>
