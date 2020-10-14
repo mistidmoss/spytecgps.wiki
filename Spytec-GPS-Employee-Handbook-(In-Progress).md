@@ -204,45 +204,47 @@ This Employee Handbook (“Handbook”) is a compilation of personnel policies
 ## _Mission_
 We relentlessly pursue building the best location-based tools to provide peace of mind to our customers. Spytec GPS is focused on simplifying our customers’ lives by helping them keep track of what’s important to them, whether they’re a parent ensuring their child makes it safely to school or a global enterprise ensuring the security of its fleet.
 
-Purpose
+## _Purpose_
 Our purpose is to build the highest impact location-based tools & services that ensure our customers receive the sense of security they deserve, whether they are an individual or a global enterprise.
 
-Our Story
+## _Our Story_
 After the chaos of the September 11th attacks, New Yorkers’ sense of security was turned upside down and there was heavy demand for products that could help provide peace of mind. From this environment, our company has grown over the years by solving the pain points of everyday citizens. We’ve grown from a small brick-and-mortar in midtown Manhattan to a global GPS leader by addressing the difficulties of living in an uncertain yet ever-changing technological world. Over the years we have built a team of experts from around the world with the shared vision of creating the highest quality location-based security solutions which address each customer’s specific needs, with our ultimate goal of being a go-to, always-reliable GPS partner.
 
-Vision
+## _Vision_
 We tirelessly work to deliver the highest standard of quality around GPS tracking at every touch point in the customer journey, whether it be the digital experience, our hardware, or interactions with our knowledgeable support staff. Our north star is focusing on how our technology can best serve the customers’ end goals.
 
 As a GPS tracking company we are more heavily shaped by the problems we solve than the products that we sell. Applications of our technology are ever-evolving and we will continue to focus our resources and energy towards solving both novel and all-too-common location-based problems to achieve our end goal of providing peace of mind to our consumers.
 
-Values
+## _Values_
 We whole-heartedly embrace and promote these seven core values in all aspects of our business:
 
-Customer-focus - We keep a minimal distance between ourselves and our customers. We walk in our customers’ shoes. Constant research and applying feedback across our organization ensures we focus on what and who are most important to our business.
+1. Customer-focus - We keep a minimal distance between ourselves and our customers. We walk in our customers’ shoes. Constant research and applying feedback across our organization ensures we focus on what and who are most important to our business.
 
-Expertise - We aren’t just experts in our products, brand, or technology. We are experts around the entire domain of our customers’ problems and potential solutions.
+2. Expertise - We aren’t just experts in our products, brand, or technology. We are experts around the entire domain of our customers’ problems and potential solutions.
 
-Simplicity - We only show the customer what is most valuable to them. While very complex work goes on behind the scenes, we take extra steps to package only the most relevant information in an easily digestible manner.
+3. Simplicity - We only show the customer what is most valuable to them. While very complex work goes on behind the scenes, we take extra steps to package only the most relevant information in an easily digestible manner.
 
-Empathy - We don’t just sell gadgets to a faceless audience. We provide solutions for problems that deserve careful attention and sensitivity, whether business or personal, and this instills in us a certain responsibility.
+4. Empathy - We don’t just sell gadgets to a faceless audience. We provide solutions for problems that deserve careful attention and sensitivity, whether business or personal, and this instills in us a certain responsibility.
 
-Progress - Leadership in our industry doesn’t come from following a set of rules. We do not rely on our competition to guide us. Rather, we move forward by listening to our customers and  constantly working on improving all aspects of our business.
+5. Progress - Leadership in our industry doesn’t come from following a set of rules. We do not rely on our competition to guide us. Rather, we move forward by listening to our customers and  constantly working on improving all aspects of our business.
 
-Integrity - We act with integrity, doing the right thing even if that comes at a short-term loss. We gain our customers’ trust not by telling them to trust us, but by showing them how they can trust us.
+6. Integrity - We act with integrity, doing the right thing even if that comes at a short-term loss. We gain our customers’ trust not by telling them to trust us, but by showing them how they can trust us.
 
-Flexibility - We meet our customers where their needs are. Whether this means designing a malleable architecture for our software to allow for developing novel, customized solutions or traveling across the country to consult prospective clients at their headquarters, our flexibility helps us better understand and serve our customers.
+7. Flexibility - We meet our customers where their needs are. Whether this means designing a malleable architecture for our software to allow for developing novel, customized solutions or traveling across the country to consult prospective clients at their headquarters, our flexibility helps us better understand and serve our customers.
 
 # General Employment Policies and Practices
 
-Equal Employment Opportunity
+## _Equal Employment Opportunity_
 The Company is an equal opportunity employer. We will extend equal opportunity to all individuals without regard to race, religion, color, sex (including pregnancy, sexual orientation and gender identity), national origin, disability, age, genetic information, employee’s or dependent’s reproductive or sexual decision health-making, hair/hairstyle or any other status protected under applicable federal, state, or local laws. Our policy reflects and affirms the Company’s commitment to the principles of fair employment and the elimination of all discriminatory practices. Details of our equal employment opportunity policies are further explained in Anti-Discrimination & Harassment below.
 
-Your Employment Relationship with the Company
+## _Your Employment Relationship with the Company_
 While we hope you have an excellent experience and lasting relationship with us, we are required to explain that employment with the Company is “at will.” This means that you or the Company may end your employment at any time for any lawful reason.
 
-We also need to explain that...  This Employee Handbook is not a contract. It does not create any agreement, express or implied, guaranteeing you any specific terms or conditions of employment. Nothing contained in this Handbook should be construed as creating a contract guaranteeing employment for any specific duration, nor does the Handbook obligate you to continue your employment for a specific period of time. Unless you have entered into an employment agreement that supersedes this document, either you or the Company may terminate the employment relationship at any time. The Handbook does not guarantee any prescribed process for discipline and discharge.  No manager or other representative of the Company, other than the CEO, COO and VP of Operations, have the authority to enter into any agreement guaranteeing employment for any specific period. No such agreement shall be enforceable unless it is in writing and signed by the authorized signer and the employee.
+We also need to explain that...
 
-Recruitment and Hiring
+  This Employee Handbook is not a contract. It does not create any agreement, express or implied, guaranteeing you any specific terms or conditions of employment. Nothing contained in this Handbook should be construed as creating a contract guaranteeing employment for any specific duration, nor does the Handbook obligate you to continue your employment for a specific period of time. Unless you have entered into an employment agreement that supersedes this document, either you or the Company may terminate the employment relationship at any time. The Handbook does not guarantee any prescribed process for discipline and discharge.  No manager or other representative of the Company, other than the CEO, COO and VP of Operations, have the authority to enter into any agreement guaranteeing employment for any specific period. No such agreement shall be enforceable unless it is in writing and signed by the authorized signer and the employee.
+
+## _Recruitment and Hiring_
 Spytec GPS seeks to hire the highest caliber candidates for our open positions. The Company’s primary goal when recruiting new employees is to fill vacancies with persons who have the best available knowledge, skills, abilities or experience needed to perform the work. Decisions regarding the recruitment, selection and placement of employees are made on the basis of job-related criteria and business needs. 
 Internal Applicants Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our career page, and to let their supervisors know that they have applied.
 
@@ -251,7 +253,7 @@ At Spytec GPS, our greatest asset is our incredible team.   As we continue to gr
 
 If you know someone who would be a good addition to our team and they meet the qualifications of one of our open positions, you may be eligible to receive a referral reward if they are hired. Please see the specific program eligibility, reward amount and instructions Instructions found on the HR Wiki page here: Employee Referral Program Policy and Employee Referral Program Instructions.
 
-Employment Classifications
+## _Employment Classifications_
 The following terms will be used to describe employment classifications and status:
 
 Exempt Employees
@@ -269,16 +271,16 @@ Part-time employees are those who are regularly scheduled to work fewer than 30
 Temporary Employee
 Employees hired for an interim period of time, usually to fill in for vacations, leaves of absence, or projects of a limited duration. Temporary employees are not eligible for Company paid benefits, except as required by law. 
 
-Orientation and Training
+## _Orientation and Training_
 To help you become familiar with the Company and our way of doing things, the Company will provide an orientation and training session within the first few days after you begin work. Some of the content of the session will depend in large part on the nature of your responsibilities, while other parts will be applicable to all employees. In addition, the Company may periodically offer additional training or educational programs. Some programs may be voluntary, while others will be required.
 
-Immigration Law Applicable to All Employees
+## _Immigration Law Applicable to All Employees_
 The Company complies with the Immigration Reform and Control Act of 1986 by employing only U.S. citizens and non-citizens who are authorized to work in the United States. All employees are asked on their first day of work to provide original documents verifying the right to work in the United States and to sign a verification form required by federal law (Form I-9). If you cannot verify your right to work in the United States within three (3) days of hire, the Company is required by law to terminate your employment.
 
 Depending upon business needs, the company may choose to sponsor H1B Visa holders. Foreign, non-immigrant employees hired under an H1B Visa are required to maintain their work authorization and to alert the company immediately if their work authorization is revoked.
 
 
-Ethical Behavior
+## _Ethical Behavior_
 Spytec GPS seeks to promote an environment characterized by mutual respect that is free from conflicts of interest, dishonesty, harassment, gossip and violations of company policy or of the law.  The Company expects ethical behavior on the part of all employees.
 
 Examples of ethical behavior include, but are not limited to:
@@ -314,21 +316,21 @@ Certain ethical violations are considered serious misconduct that may result in 
 
 
 
-Hours of Work
+## _Hours of Work_
 General
 The workweek is generally from Monday through Friday, with employees working within normal operating hours of 9:00 AM to 7:00 PM, with a reasonable break time for lunch. 
 
 Customer Support
 The Customer Support team operates in a 24 X 7 call center environment. The workweek for the Customer Support team is based upon each team member’s individual schedule. While we strive to provide team members with their ideal shifts, schedules are subject change based upon business needs.
 
-Flex Time
+## _Flex Time_
 General
 The Company recognizes that many employees need flexibility in work schedules in order to meet child care and other needs. Core business hours are between 9:00 AM and 7:00 PM and all employees should be at work within those hours. Depending on the nature of your position, you may be required to work specific times (e.g. 9:00 AM-6:00 PM). Some employees may be approved to have flex time, where they are permitted to work any 8 hours as long as the 8 hours overlap most of the normal business hours (e.g. 8:00AM-5:00PM or 10:00AM-7:00PM). Approval of flex time will be at management’s discretion.  
 
 Customer Support
 Due to the nature of our business and the needs of our customers, Customer Support team members are not eligible for flex time. We will, however, make efforts to accommodate team members’ requests for schedule changes wherever possible.  
 
-Telecommuting
+## _Telecommuting_
 The Company also offers some employees the opportunity to telecommute. Supervisors may approve certain types of employees to telecommute, provided that individual performance levels are maintained.Not all jobs are suitable for telecommuting, however. Some positions, such those on the Warehouse and Customer Support teams, are not generally eligible for telecommuting. 
 
 All Company policies, including but not limited to those contained in this handbook also apply to all remote employees while teleworking.
@@ -341,17 +343,17 @@ Employees who are approved to work remotely will be reimbursed for reasonable, a
 
 Injuries sustained while teleworking must still be reported to Human Resources immediately, in accordance with our safety and workers’ compensation policies.
 
-Overtime Hours
+## _Overtime Hours_
 Overtime is paid to non-exempt, hourly employees at 1 ½ times employees’ regular rate of pay for any hours worked over 40 in a workweek. The workweek for payroll purposes runs from Saturday to Friday. All hours worked over 40 hours from Saturday to Friday will be paid at 1 ½ your regular rate of pay. 
 
 Only hours worked count towards overtime hours. Holiday pay, PTO, jury duty, bereavement or any other type of paid time that are not hours worked are not counted in overtime calculations. Paid breaks 20 minutes or less in length (e.g. two 15 minute stretch breaks) are considered compensable work time and that time is included when calculating overtime. 
 
 All overtime must be approved in advance by your supervisor before it is worked. This approval should be in writing (e.g. Slack or email) and not just verbal. If there is an urgent work issue that must be addressed that results in overtime, you must let your supervisor know as soon as possible. Failure to get proper approval prior to working overtime may result in disciplinary action.  
 
-Meal and Rest Periods
+## _Meal and Rest Periods_
 All employees (exempt and non-exempt) are required to take a meal break of at least 30 minutes around noontime. If you work outside of normal business hours or perform shift work, contact your Human Resources Representative for your specific meal break requirements. Employees may not choose to opt out of their required meal breaks. Additional rest periods may be permitted at the discretion of your direct supervisor. Non-exempt employees are required to clock in and out from all meal and rest period breaks via the time and attendance app, TSheets.
  
-Attendance and Punctuality
+## _Attendance and Punctuality_
 It is important for you to report to work on time and to avoid unnecessary absences. The Company recognizes that illness or other circumstances beyond your control may cause you to be absent from work from time to time. However, frequent absenteeism or tardiness may result in disciplinary action up to and including discharge. Excessive absenteeism or frequent tardiness puts an unnecessary strain on your co-workers and can have a negative impact on the success of the Company.  You are expected to report to work when scheduled. 
 
 Whenever you know in advance that you are going to be absent, you should
@@ -402,25 +404,25 @@ Agents are encouraged to “trade shifts” with another agent if there is a pre
 Agents may make up missed time within the same pay period with manager's approval. This is not considered a “shift trade” and the original absence / tardiness would still be documented. 
 
 
-Inclement Weather
+## _Inclement Weather_
 The Company is open for business unless there is a government-declared, weather-related state of emergency or unless you are advised otherwise by your supervisor. There may be times when we will delay opening, and on rare occasions, we may have to close. Use common sense and your best judgment when traveling to work in inclement weather.   In the event that the Company’s facilities are closed by the Company or the government due to inclement weather, employees will be paid for the first day of closure. Subsequent days of closure will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order  If the Company’s facilities are open and you are delayed getting to work or cannot get to work at all because of inclement weather, the absence will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order. You should always use your judgment about your own safety in getting to work.  Salaried employees who have the ability to work remotely, may do so during inclement weather if they are approved to do so by their supervisor.   When severe weather develops or is anticipated to develop during the day and a decision is made by the Company to close before the end of your scheduled workday, you will be compensated as if you had worked to the end of your regularly scheduled hours for that day. If you elect to leave prior to the time the Company closes, you will be required to use paid time off (PTO) in an amount equal to the number of hours between the time you left and the time the office closed.
 
-Dress Code and Public Image
+## _Dress Code and Public Image_
 As an employee of the Company, we expect you to present a clean and professional appearance when you represent us, whether you are in or outside of the workplace. You are, therefore, required to dress in appropriate business attire and to behave in a professional, businesslike manner. It is essential that you act in a professional manner and extend the highest courtesy at all times to co-workers, visitors, customers, vendors and clients. A cheerful and positive attitude is essential to our commitment to extraordinary customer service and exceptional quality.    
 The current Company dress code is casual attire. Generally, clean, neat clothing is acceptable. However, torn jeans or other torn clothing and tee shirts with inappropriate verbiage or pictures are not appropriate casual attire. As always, please use common sense in your choice of business attire.
  It is the intent of this policy to comply with applicable state, local and federal laws prohibiting discrimination on the basis of color, race, religion, sex (including pregnancy, sexual orientation and gender identity), national origin, disability, age, genetic information and any other status protected under such laws.
 
-Work Space
+## _Work Space_
 Employees are responsible for maintaining the workspace assigned to them. A clean, orderly workspace provides an environment conducive to working efficiently. Employees should keep in mind that their workspace is part of a professional environment that portrays the Company’s overall dedication to providing quality service to its customers. Therefore, your workspace should be clean, organized and free of items not required to perform your job. 
 
-Company Equipment
+## _Company Equipment_
 Certain equipment is assigned to staff depending on the needs of the job, such as a headset, personal computer, printer and access to our central computers and servers. This equipment is the property of the Company and cannot be removed from the office without prior approval from your supervisor. It is expected that you will treat this equipment with care and report any malfunctions immediately to staff members equipped to diagnose the problem and take corrective action.
 
 Certain employees who are equipped with laptops or other high-value company property will be required to sign an acknowledgement of receipt. 
 
 Separate employees who telecommute (or who otherwise have company equipment in their possession) must ship back any company-issued equipment, postmarked within 3 business days of separation from employment.
 
-Personnel Records
+## _Personnel Records_
 It is important that the Company maintain accurate personnel records at all times. You are responsible for updating your personal information by logging into Justworks and making any needed changes to your name, email, home address, telephone number, marital status, number of dependents, immigration status, or any other pertinent information. By making any needed updates in a timely manner, you will avoid compromise of your benefit eligibility, the return of W-2 forms, or similar inconvenience. 
 
 The contents of your personnel file are the property of Spytec GPS, Inc. and must be maintained for government and company record keeping purposes. Employees are welcome to view the contents of their personnel files anytime. You will either be able to view the contents of your personnel file in Justworks, or you may view them by requesting access to them from Human Resources.
@@ -433,10 +435,10 @@ Personnel files will be maintained in  accordance with all applicable legal requ
 
   
 
-Performance Reviews, Salary Reviews
+## _Performance Reviews, Salary Reviews_
 At Spytec GPS we value open communication and two-way feedback. It is important to us that you have the tools you need to succeed, and performance reviews are a great way to ensure that both employees and supervisors express their expectations. While more formal performance reviews may take place annually, Spytec GPS strives to have on-going informal communications about your performance. An employee's first formal performance review will generally take place within the first 3 months of employment with the Company (e.g. 30, 60, 90-day reviews). All performance reviews will be completed in writing by your supervisor or manager on the form designated by the Company, and reviewed during a conference with you. Factors considered in your review include the quality of your job performance, your attendance, meeting the requirements of your job description, dependability, attitude, cooperation, compliance with Company employment policies, any disciplinary actions, and year-to-year improvement in overall performance. Compensation increases are not guaranteed, but may be given by the Company at its discretion in consideration of various factors, including your performance review.
 
-Internet Access
+## _Internet Access_
 Access to the Internet is given principally for work-related activities or approved educational / training activities. Incidental and occasional personal use and study use is permitted. This privilege should not be abused and must not affect the employee’s performance of employment-related activities.
 Right to Monitor
 The Company email and Internet system is at all times the property of the Company. By accessing the Internet, Intranet and electronic mail services through facilities provided by the Company, you acknowledge that the Company (by itself or through its Internet Service Provider) may from time to time monitor, log and gather statistics on employee Internet activity and may examine all individual connections and communications. Please note that the Company uses email filters to block spam and computer viruses. These filters may from time to time block legitimate email messages. If required for your access level or job role, you must only access company information via the designated company VPN. 
@@ -445,15 +447,15 @@ Employees may not access, download or distribute material that is illegal, or wh
 Violation of this Policy 
 In all circumstances, use of Internet access and email systems must be consistent with the law and Company policies. Violation of this policy is a serious offense and, subject to the requirements of the law, may result in a range of sanctions, from restriction of access to electronic communication facilities to disciplinary action, up to and including termination. 
 
-Email
+## _Email_
 The email system is the property of the Company. All emails are archived on the server in accordance with our records retention policy, and all emails are subject to review by the Company. You may make limited use of our email system for personal business matters, so long as such use is kept to a minimum and does not interfere with your work.   The Company email system is Company property, and as such, is subject to monitoring. System monitoring is done for your protection and the protection of the rights or property of the provider of these services. Please consider this when conducting personal business using Company hardware and software.   Electronic mail is like any other form of Company communication, and may not be used for harassment or other unlawful purposes. Your email account is a Company-provided privilege, and is Company property. Remember that when you send email from the Company domain, you represent the Company whether your message is business-related or personal.  
 Confidentiality of Electronic Mail
 As noted above, electronic mail is subject at all times to monitoring, and the release of specific information is subject to applicable laws and Company rules, policies and procedures on confidentiality. Existing rules, policies and procedures governing the sharing of confidential information also apply to the sharing of information via commercial software. 
 
-Social Media
+## _Social Media_
 The term “social media” includes all means of communicating or posting information or content of any sort on the Internet, including to your own or someone else’s web log or blog, journal or diary, personal website, social networking or affinity website, web bulletin board, or a chat room, whether or not associated or affiliated with the Company, as well as any other form of electronic communication. The same principles and guidelines found in the Company rules, policies and procedures apply to an employee’s social media activities online.   Any conduct that adversely affects an employee’s job performance or the performance of fellow employees, or otherwise adversely affects the Company’s legitimate business interests, may result in disciplinary action, up to and including termination. Similarly, inappropriate postings, including but not limited to discriminatory remarks, harassment and threats of violence or similar inappropriate or unlawful conduct will not be tolerated and may result in disciplinary action, up to and including termination. However, this restriction will not apply to any postings made in the exercise of any rights granted to an employee by federal law.
 
-Employee Privacy
+## _Employee Privacy_
 In this age of the Internet where privacy has become an increasing concern, we take your privacy very seriously. The privacy and security of your personal data (the “Personal Information”) which we collect from you is important to us. It is equally important that you understand how we handle this data. The Company will not knowingly collect or use Personal Information in any manner not consistent with this policy, as it may be amended from time to time, and applicable laws.  Collection of Information In the course of conducting our business and complying with federal, state, and local government regulations governing such matters as employment, tax, insurance, etc., we must collect Personal Information from you. The nature of the information collected varies somewhat for each employee, depending on your employment responsibilities, the location of the facility where you work, and other factors. We collect Personal Information from you solely for business purposes, including those related directly to your employment with the Company, and those required by governmental agencies.  Use of the Information Collected The primary purposes for collection, storage and/or use of your Personal Information include, but are not limited to:  
 Human Resources Management. We collect, store, analyze, and share (internally) Personal Information in order to attract, retain, and motivate a highly qualified workforce. This includes recruiting, compensation planning, succession planning, reorganization needs, performance assessment, training, employee benefit administration, compliance with applicable legal requirements, and communication with employees and/or their representatives. 
 
@@ -464,10 +466,10 @@ Safety and Security Management. We use such Personal Information as appropriate 
 Communication and Identification. We use your Personal Information to identify you and to communicate with you.
  Limited Disclosure The Company acts to protect your Personal Information and ensure that unauthorized individuals do not have access to such information by using security measures to protect Personal Information. We will not knowingly disclose, sell, or otherwise distribute your Personal Information to any third party without your knowledge and, where appropriate, your express written permission, except where disclosure is reasonably necessary to comply with the law.  Security of Personal Information We employ reasonable security measures and technologies, such as password protection, two-factor authentication, encryption, physical locks, etc., to protect the confidentiality of your Personal Information. Only authorized employees have access to Personal Information. If you are an employee with such authorization it is imperative that you take the appropriate safeguards to protect such information. Paper and other hard copy containing Personal Information (or any other confidential information) should be secured in a locked location when not in use. Computers and other access points should be secured when not in use by logging out or locking. Passwords and user IDs should be guarded and not shared. When no longer necessary for business purposes, paper and hard copies should be immediately destroyed using paper shredders or similar devices. Do not leave copies in unsecured locations waiting to be shredded or otherwise destroyed. Do not make or distribute unauthorized copies of documents or other tangible medium containing Personal Information. Electronic files containing Personal Information should only be stored on secure computers and cloud applications and not copied or otherwise shared with unauthorized individuals within or outside of the Company.  The Company will make reasonable efforts to secure Personal Information stored or transmitted electronically from hackers or other persons who are not authorized to access such information.  Any violation or potential violation of this policy should be reported to your immediate supervisor, designated manager, or the Employee Relations Department. The failure by any employee to follow these privacy policies may result in discipline up to and including discharge of the employee. Any questions or suggestions regarding this policy may also be directed to your immediate supervisor, designated manager, or the Employee Relations Department.
 
-Internet Phones and Cell Phones
+## _Internet Phones and Cell Phones_
 Access to the Company internet phone system is given principally for work-related activities or approved educational / training activities. Incidental and occasional personal use is permitted. This privilege should not be abused and must not affect the employee’s performance of employment-related activities.  Internet phone usage should be based upon cost-effective practices that support the Company’s mission and should comply with applicable rules and regulations.  Not all job roles are permitted to be in possession of personal devices, including cell phones while performing their job duties (e.g. Customer Service team members). Other employees should use common sense and their best judgment when making or receiving personal cellular phone calls at work. To the extent possible, employees should make personal cell phone calls during their breaks or lunch times. The use of cameras on cell phones during work hours is prohibited to protect the privacy of the Company as well as of fellow employees. However, this restriction will not apply to any recordings made in the exercise of any rights granted to an employee by federal law.  The Company’s internet phone system is at all times the property of the Company. By accessing the phone system through facilities provided by the Company, you acknowledge that the Company has the right to monitor its phone system from time to time to ensure that employees are using the system for its intended purposes.   The Company prohibits the use of hand-held cellular devices while driving. Employees are strongly encouraged to use a hands-free cellular device while driving, should the use become a necessity in the course of employment. Sending and/or receiving text messages is expressly prohibited while operating any vehicle.
 
-Smoking
+## _Smoking_
 In order to provide a safe and comfortable working environment for all employees, smoking is strictly prohibited at all times inside any Company building.
 
 Drug-Free Workplace
