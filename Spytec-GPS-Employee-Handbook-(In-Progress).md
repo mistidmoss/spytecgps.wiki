@@ -50,7 +50,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Dress Code and Public Image](#dress-code-and-public-image)  
 &nbsp;&nbsp;[Work Space](#work-space)  
 &nbsp;&nbsp;[Company Equipment](#company-equipment)  
-&nbsp;&nbsp;[Personnel Records](#personal-records)  
+&nbsp;&nbsp;[Personnel Records](#personnel-records)  
 &nbsp;&nbsp;[Performance Reviews, Salary Reviews](#performance-reviews-salary-reviews)  
 &nbsp;&nbsp;[Internet Access](#internet-access)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Right to Monitor](#right-to-monitor)  
