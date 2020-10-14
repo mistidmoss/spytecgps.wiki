@@ -15,116 +15,119 @@ Last Updated on October 8, 2020
 
 About this Handbook  
 **_About Spytec GPS_**  
-&nbsp;&nbsp;&nbsp;&nbsp;_Mission_  
-&nbsp;&nbsp;&nbsp;&nbsp;_Purpose_  
-&nbsp;&nbsp;&nbsp;&nbsp;_Our Story_  
-&nbsp;&nbsp;&nbsp;&nbsp;_Vision_  
-&nbsp;&nbsp;&nbsp;&nbsp;_Values_  
+&nbsp;&nbsp;_Mission_  
+&nbsp;&nbsp;_Purpose_  
+&nbsp;&nbsp;;_Our Story_  
+&nbsp;&nbsp;_Vision_  
+&nbsp;&nbsp;_Values_  
 
 General Employment Policies and Practices  
-&ensp;Equal Employment Opportunity  
-Your Employment Relationship with the Company  
-Recruitment and Hiring  
-Employee Referral Program  
-Employment Classifications  
-Exempt Employees  
-Non-Exempt Employees  
-Full-Time Employee  
-Part-Time Employee  
-Temporary Employee  
-Orientation and Training  
-Immigration Law Applicable to All Employees  
-Serious Misconduct  
-Hours of Work  
-General  
-Customer Support  
-Flex Time  
-General  
-Customer Support  
-Telecommuting  
-Overtime Hours  
-Meal and Rest Periods  
-Attendance and Punctuality  
-Customer Support Team Attendance  
-Inclement Weather  
-Dress Code and Public Image  
-Work Space  
-Company Equipment  
-Personnel Records  
-Performance Reviews, Salary Reviews  
-Internet Access  
-Right to Monitor  
-Responsibilities and Obligations  
-Violation of this Policy  
-Email  
-Confidentiality of Electronic Mail  
-Social Media  
-Employee Privacy  
-Internet Phones and Cell Phones  
-Smoking  
-Drug-Free Workplace  
-Safety and Accident Rules  
-Workplace Violence Prevention Policy  
-Promotions and Transfers  
-Non-Solicitation Policy  
+&nbsp;&nbsp;Equal Employment Opportunity  
+&nbsp;&nbsp;Your Employment Relationship with the Company  
+&nbsp;&nbsp;Recruitment and Hiring  
+&nbsp;&nbsp;&nbsp;&nbsp;Employee Referral Program  
+&nbsp;&nbsp;Employment Classifications  
+&nbsp;&nbsp;&nbsp;&nbsp;Exempt Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Non-Exempt Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Full-Time Employee  
+&nbsp;&nbsp;&nbsp;&nbsp;Part-Time Employee  
+&nbsp;&nbsp;&nbsp;&nbsp;Temporary Employee  
+&nbsp;&nbsp;Orientation and Training  
+&nbsp;&nbsp;Immigration Law Applicable to All Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Serious Misconduct  
+&nbsp;&nbsp;Hours of Work  
+&nbsp;&nbsp;&nbsp;&nbsp;General  
+&nbsp;&nbsp;&nbsp;&nbsp;Customer Support  
+&nbsp;&nbsp;Flex Time  
+&nbsp;&nbsp;&nbsp;&nbsp;General  
+&nbsp;&nbsp;&nbsp;&nbsp;Customer Support  
+&nbsp;&nbsp;Telecommuting  
+&nbsp;&nbsp;Overtime Hours  
+&nbsp;&nbsp;Meal and Rest Periods  
+&nbsp;&nbsp;Attendance and Punctuality  
+&nbsp;&nbsp;&nbsp;&nbsp;Customer Support Team Attendance  
+&nbsp;&nbsp;Inclement Weather  
+&nbsp;&nbsp;Dress Code and Public Image  
+&nbsp;&nbsp;Work Space  
+&nbsp;&nbsp;Company Equipment  
+&nbsp;&nbsp;Personnel Records  
+&nbsp;&nbsp;Performance Reviews, Salary Reviews  
+&nbsp;&nbsp;Internet Access  
+&nbsp;&nbsp;&nbsp;&nbsp;Right to Monitor  
+&nbsp;&nbsp;&nbsp;&nbsp;Responsibilities and Obligations  
+&nbsp;&nbsp;&nbsp;&nbsp;Violation of this Policy  
+&nbsp;&nbsp;Email  
+&nbsp;&nbsp;&nbsp;&nbsp;Confidentiality of Electronic Mail  
+&nbsp;&nbsp;Social Media  
+&nbsp;&nbsp;Employee Privacy  
+&nbsp;&nbsp;Internet Phones and Cell Phones  
+&nbsp;&nbsp;Smoking  
+&nbsp;&nbsp;Drug-Free Workplace  
+&nbsp;&nbsp;Safety and Accident Rules  
+&nbsp;&nbsp;&nbsp;&nbsp;Workplace Violence Prevention Policy  
+&nbsp;&nbsp;Promotions and Transfers  
+&nbsp;&nbsp;Non-Solicitation Policy  
 Company Sponsored Charitable Initiatives and Causes  
+
 Anti-Discrimination & Harassment  
-Discrimination Is Prohibited  
-Americans with Disabilities Act  
-Disabled Defined  
-Reasonable Accommodation  
-Accommodation for Pregnant Employees  
-Lactation Break Facilities and Accommodations  
-Breaks  
-Multi-Purpose Space  
-Accommodation Request Procedure  
-Workplace Harassment  
-Sexual Harassment  
-What Is “Sexual Harassment”?  
-Examples of sexual harassment  
-Retaliation  
-Reporting Sexual Harassment  
-Supervisory Responsibilities  
-Complaint and Investigation of Sexual Harassment  
-Legal Protections and External Remedies  
-Civil Rights Act of 1964  
-NY State Human Rights Law (New York Employees)  
-Local Protections  
-Contact the Local Police Department  
+&nbsp;&nbsp;Discrimination Is Prohibited  
+&nbsp;&nbsp;Americans with Disabilities Act  
+&nbsp;&nbsp;&nbsp;&nbsp;Disabled Defined  
+&nbsp;&nbsp;&nbsp;&nbsp;Reasonable Accommodation  
+&nbsp;&nbsp;Accommodation for Pregnant Employees  
+&nbsp;&nbsp;Lactation Break Facilities and Accommodations  
+&nbsp;&nbsp;&nbsp;&nbsp;Breaks  
+&nbsp;&nbsp;&nbsp;&nbsp;Multi-Purpose Space  
+&nbsp;&nbsp;&nbsp;&nbsp;Accommodation Request Procedure  
+&nbsp;&nbsp;Workplace Harassment  
+&nbsp;&nbsp;&nbsp;&nbsp;Sexual Harassment  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;What Is “Sexual Harassment”?  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Examples of sexual harassment  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retaliation  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reporting Sexual Harassment  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Supervisory Responsibilities  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complaint and Investigation of Sexual Harassment  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Legal Protections and External Remedies  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Civil Rights Act of 1964  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NY State Human Rights Law (New York Employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Local Protections  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact the Local Police Department  
+
 Compensation  
-Equal Pay  
-Payroll Practices  
-Pay Increases  
-Salary Deductions and Withholding  
-Taxes  
-Insurance  
-Direct Deposit  
+&nbsp;&nbsp;Equal Pay  
+&nbsp;&nbsp;Payroll Practices  
+&nbsp;&nbsp;Pay Increases  
+&nbsp;&nbsp;Salary Deductions and Withholding  
+&nbsp;&nbsp;&nbsp;&nbsp;Taxes  
+&nbsp;&nbsp;&nbsp;&nbsp;Insurance  
+&nbsp;&nbsp;Direct Deposit  
+
 Benefits  
-General  
-Employee Contributions  
-Late Applicants  
-Medical Insurance  
-Open Enrollment  
-Special Enrollment  
-Continuation of Health Coverage  
-Health Care Flexible Spending Account (FSA)  
-Dental Insurance  
-Vision Insurance  
-Workers' Compensation Insurance  
-Other Benefits  
-Profit-Sharing and Defined Benefits  
-Fitness Allowance  
-Tax Treatment  
-Approval and Payment Process  
-Charitable Gift Matching  
-Approval Process  
-Educational Assistance Program  
-Qualified Education Expense Criteria  
-Approval and Payment Process  
-Coworking Stipend  
-Eligible Employees  
-Approval and Payment Process  
-Travel, Lodging, and Entertainment  
+&nbsp;&nbsp;General  
+&nbsp;&nbsp;Employee Contributions  
+&nbsp;&nbsp;Late Applicants  
+&nbsp;&nbsp;Medical Insurance  
+&nbsp;&nbsp;Open Enrollment  
+&nbsp;&nbsp;Special Enrollment  
+&nbsp;&nbsp;Continuation of Health Coverage  
+&nbsp;&nbsp;Health Care Flexible Spending Account (FSA)  
+&nbsp;&nbsp;Dental Insurance  
+&nbsp;&nbsp;Vision Insurance  
+&nbsp;&nbsp;Workers' Compensation Insurance  
+&nbsp;&nbsp;Other Benefits  
+&nbsp;&nbsp;Profit-Sharing and Defined Benefits  
+&nbsp;&nbsp;Fitness Allowance  
+&nbsp;&nbsp;&nbsp;&nbsp;Tax Treatment  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
+&nbsp;&nbsp;Charitable Gift Matching  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval Process  
+&nbsp;&nbsp;Educational Assistance Program  
+&nbsp;&nbsp;&nbsp;&nbsp;Qualified Education Expense Criteria  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
+&nbsp;&nbsp;Coworking Stipend  
+&nbsp;&nbsp;&nbsp;&nbsp;Eligible Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
+&nbsp;&nbsp;Travel, Lodging, and Entertainment  
 Holidays, Vacation and Other Leave  
 Religious Observance  
 Holiday Pay  
