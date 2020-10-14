@@ -10,110 +10,72 @@
 
 Last Updated on October 8, 2020
 
-Acknowledgement of Receipt of Spytec GPS, Inc Employee Handbook
-
-I acknowledge that I have received a copy of the Spytec GPS, Inc Employee Handbook (“Handbook”). I understand that I am responsible for reading and abiding by all policies and procedures in this Handbook, as well as other policies and procedures of the Company.  
-
-I also understand that the purpose of this Handbook is to inform me of the Company’s policies and procedures, and it is not a contract of employment. Nothing in this Handbook provides any entitlement to me or to any Company employee, nor is it intended to create contractual obligations of any kind. I understand that the Company has the right to change any provision of this Handbook at any time and that I will be bound by any such changes.
-
-
-
-__________________________________		_______________
-Signature						Date
-
-__________________________________
-Full Name (please print)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### Table of Contents
 
-About this Handbook	7
-About Spytec GPS	7
-Mission	7
-Purpose	8
-Our Story	8
-Vision	8
-Values	8
-General Employment Policies and Practices	9
-Equal Employment Opportunity	9
-Your Employment Relationship with the Company	9
-Recruitment and Hiring	10
-Employee Referral Program	10
-Employment Classifications	10
-Exempt Employees	10
-Non-Exempt Employees	11
-Full-Time Employee	11
-Part-Time Employee	11
-Temporary Employee	11
-Orientation and Training	11
-Immigration Law Applicable to All Employees	11
-Serious Misconduct	13
-Hours of Work	13
-General	13
-Customer Support	13
-Flex Time	13
-General	13
-Customer Support	13
-Telecommuting	14
-Overtime Hours	14
-Meal and Rest Periods	14
-Attendance and Punctuality	15
-Customer Support Team Attendance	16
-Inclement Weather	17
-Dress Code and Public Image	17
-Work Space	18
-Company Equipment	18
-Personnel Records	18
-Performance Reviews, Salary Reviews	19
-Internet Access	19
-Right to Monitor	19
-Responsibilities and Obligations	20
-Violation of this Policy 	20
-Email	20
-Confidentiality of Electronic Mail	20
-Social Media	21
-Employee Privacy	21
-Internet Phones and Cell Phones	23
-Smoking	23
-Drug-Free Workplace	23
-Safety and Accident Rules	24
-Workplace Violence Prevention Policy	24
-Promotions and Transfers	25
-Non-Solicitation Policy	25
-Company Sponsored Charitable Initiatives and Causes	25
-Anti-Discrimination & Harassment	26
-Discrimination Is Prohibited	26
-Americans with Disabilities Act	27
-Disabled Defined	27
-Reasonable Accommodation	27
-Accommodation for Pregnant Employees	28
-Lactation Break Facilities and Accommodations	28
-Breaks	28
-Multi-Purpose Space	29
+About this Handbook  
+About Spytec GPS  
+Mission  
+Purpose  
+Our Story  
+Vision  
+Values  
+General Employment Policies and Practices  
+Equal Employment Opportunity  
+Your Employment Relationship with the Company  
+Recruitment and Hiring  
+Employee Referral Program  
+Employment Classifications  
+Exempt Employees  
+Non-Exempt Employees  
+Full-Time Employee  
+Part-Time Employee  
+Temporary Employee  
+Orientation and Training  
+Immigration Law Applicable to All Employees  
+Serious Misconduct  
+Hours of Work  
+General  
+Customer Support  
+Flex Time  
+General  
+Customer Support  
+Telecommuting  
+Overtime Hours  
+Meal and Rest Periods  
+Attendance and Punctuality  
+Customer Support Team Attendance  
+Inclement Weather  
+Dress Code and Public Image  
+Work Space  
+Company Equipment  
+Personnel Records  
+Performance Reviews, Salary Reviews  
+Internet Access  
+Right to Monitor  
+Responsibilities and Obligations  
+Violation of this Policy  
+Email  
+Confidentiality of Electronic Mail  
+Social Media  
+Employee Privacy  
+Internet Phones and Cell Phones  
+Smoking	23  
+Drug-Free Workplace	23  
+Safety and Accident Rules	24  
+Workplace Violence Prevention Policy	24  
+Promotions and Transfers	25  
+Non-Solicitation Policy	25  
+Company Sponsored Charitable Initiatives and Causes	25  
+Anti-Discrimination & Harassment	26  
+Discrimination Is Prohibited	26  
+Americans with Disabilities Act	27  
+Disabled Defined	27  
+Reasonable Accommodation	27  
+Accommodation for Pregnant Employees	28  
+Lactation Break Facilities and Accommodations	28  
+Breaks	28  
+Multi-Purpose Space	29  
 Accommodation Request Procedure	29
 Workplace Harassment	30
 Sexual Harassment	30
