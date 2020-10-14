@@ -93,7 +93,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Local Protections](#local-protections)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact the Local Police Department](#contact-the-local-police-department)  
 
-**Compensation**  
+[**Compensation**](#compensation)  
 &nbsp;&nbsp;[Equal Pay](#equal-pay)  
 &nbsp;&nbsp;[Payroll Practices](#payroll-practices)  
 &nbsp;&nbsp;[Pay Increases](#pay-increases)  
@@ -102,7 +102,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;[Insurance](#insurance)  
 &nbsp;&nbsp;[Direct Deposit](#direct-deposit)  
 
-**Benefits**  
+[**Benefits**](#benefits)  
 &nbsp;&nbsp;[General](#general)  
 &nbsp;&nbsp;[Employee Contributions](#employee-contributions)  
 &nbsp;&nbsp;[Late Applicants](#late-applicants)  
