@@ -964,9 +964,9 @@ Return-to-Work Policy. When such work is available, the company will attempt to 
 ## _State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)_
 This policy covers the various types of paid and unpaid leave provided to eligible employees. It also provides information on how other benefits such as paid sick leave and vacation apply to different types of leave.
 ### How Paid Family Leave Is Funded
-California Employees
+#### California Employees
 Employees working in California pay into a Paid Family and Medical Leave/Disability Leave benefit via required payroll deduction. The state dictates employee contribution amount, and Spytec GPS is required to withhold and remit that amount to the state. Eligible employees may apply for paid family leave with their respective states, and the benefit is then administered through the state. The amount paid to eligible employees for their paid family leave is determined by the state and is a percentage of an employee’s past earnings up to a maximum weekly benefit amount.
-New York Employees
+#### New York Employees
 New York employers are required to purchase Paid Family Leave/Disability Leave insurance. This benefit is funded through employee payroll contributions that are set each year to match the cost of coverage. The rate of employee contributions is reviewed annually by the New York State Department of Financial Services and is subject to change. Spytec GPS is required to withhold and remit the payroll contributions. Eligible employees may apply for paid family leave through the company’s insurance carrier. The amount paid to eligible employees for their paid family leave is determined by the insurance carrier and is a percentage of an employee’s past earnings up to a maximum weekly benefit amount.
 
 ### Requesting Leave
@@ -974,13 +974,13 @@ Employees should provide their supervisors and HR Representative with at least 3
 Because the eligibility criteria are set by state law, Spytec GPS does not control who is or is not approved for Paid Family Leave or Paid Disability Leave. Spytec GPS also follows federal and state law when determining whose FMLA or CFRA is approved. Our HR Representative will help you navigate the processes with the state or insurance carrier if applicable and will answer any questions you may have.  
 
 ### Eligibility 
-California Employees
+#### California Employees
 To be eligible for unpaid, job-protected family care, medical, and military family leave under the FMLA and CFRA, an employee must (1) have worked for the Company for at least twelve months prior to the date on which the leave is to commence; (2) have worked at least 1,250 hours in the twelve (12) months preceding the leave; and (3) work at an location with 50 employees or more within a 75-mile radius of the Company’s next closest facility. 
 An employee returning from fulfilling his or her National Guard or Reserve military obligation will be credited with the hours of service that would have been performed but for the period of military service in determining the 1,250 hours of service. 
  
 In the case of a pregnancy-related disability or other legally protected disability or medical condition or work-related injury, an employee may not need to satisfy all of the above requirements. In such circumstances, the employee should contact the Human Resources Representative.
 California employees may also qualify for Paid Family Leave if they are a part- or full-time employee who has contributed to the State Disability Insurance program through mandatory payroll deductions at some point during the previous 18 months. There are additional circumstances under which California employees my be eligible, and more information can be obtained from the EDD’s website. California’s paid family leave and paid disability leave do not come with job protection unless an employee is also covered under FMLA or CFRA.  
-New York Employees
+#### New York Employees
 Eligibility for New York employees to take job-protected Paid Family Leave is determined based upon hours worked and length of employment. The below service requirements must be met before employees will be covered under Spytec GPS’s Paid Family Leave insurance.
 20 or more scheduled hours per week: Employees who work a regular schedule of 20 or more hours per week are eligible after 26 consecutive weeks of visits to a health care provider or one visit and a regimen of continuing treatment, or incapacity due to pregnancy, or incapacity due to a chronic condition. Other conditions may meet the definition of continuing treatment. 
 Military Exigency Leave may be requested when there is a qualifying military exigency arising out of the fact that an employee’s spouse, child, or parent is on covered active duty (or has been notified of an impending call or order to covered active duty) in the Armed Forces outside of the United States.  
@@ -1000,14 +1000,14 @@ Military Caregiver Leave may be requested to care for a covered servicemember if
 Less than 20 scheduled hours per week: Employees who work a regular schedule of less than 20 hours per week are eligible after working 175 days, which do not need to be consecutive. Employees are eligible regardless of citizenship and/or immigration status.
 
 ### Entitlement
-New York Employees
+#### New York Employees
 
 Starting in 2019 and before 2021, eligible employees may take up to 10 weeks of leave in a 12-month period under this policy, the first 8 weeks of which are covered under New York Paid Family Leave insurance and the last two weeks of which are paid by Spytec GPS. In 2021, the paid leave entitlement for eligible employees will increase to 12 weeks in a 12-month period, the full 12 weeks of which will be covered under New York Paid Family Leave insurance. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Employees who qualify to receive New York Disability Leave insurance payments may also be entitled to additional paid leave not to exceed 26 weeks for PFL and DBL combined. 
-California Employees
+#### California Employees
 Eligible employees may take up to 10 weeks of PFL leave in a 12 month period under this policy, the first 6 weeks of which are covered under California Paid Family Leave (PFL) and the last four weeks of which are paid by Spytec GPS. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Eligible employees under the CFRA may also be entitled to an additional amount of unpaid, job-protected leave under the CFRA. Employees should work with the Human Resources Representative to determine eligibility and coordinate the various types of leave.
 
 ### Permissible Uses 
-California Employees
+#### California Employees
 California Paid Family Leave  may be requested for (1) the birth or adoption of an employee’s child; (2) the placement of a foster child with the employee; or (3) the serious health condition of an employee’s child, registered domestic partner, spouse, or parent; or (4) an employee’s own serious health condition. 
 •  	A serious health condition is an illness, injury, impairment, or physical or mental condition that involves either (1) the individual being admitted to a medical care facility with the expectation that the or she will remain at least overnight, or (2) continuing treatment by a health care provider for a condition that either prevents the employee from performing the functions of the employee’s job, or prevents the qualified family member from participating in school or other daily activities.
 •  	Subject to certain conditions, the continuing treatment requirement may be met by a period of incapacity of more than three consecutive calendar days combined with at least visits to a health care provider or one visit and a regimen of continuing two treatment, incapacity due to pregnancy, or incapacity due to a chronic condition.
@@ -1022,22 +1022,22 @@ Substitution of Paid Leave
 Employees are only required to substitute paid sick and safe leave for their own medical leaves.  Spytec GPS otherwise does not require employees to use all their vacation and paid sick leave prior to using paid family leave or unpaid family medical leave; however, employees may choose to do so. Employees may elect to substitute sick leave to attend to an illness of a child, parent, spouse or domestic partner of the employee, or for other types of family care leave. 
 
 ### Amount of Leave 
-California Employees
-Family Care, Medical, and Military Exigency Leave 
+#### California Employees
+#### Family Care, Medical, and Military Exigency Leave 
 Provided all the conditions of this policy are met, an employee may take a maximum of 12 weeks of unpaid family care, medical, and military exigency leave in a rolling 12-month period measured backwards from the date the employee’s leave commences. 
  
 Employees who are unable to work due to pregnancy disability will be granted the greater of 12 weeks unpaid leave or the amount of leave to which the employee may be entitled under California state law for a pregnancy-related disability or in connection with childbirth.  Family care leaves for the birth, adoption, or foster care placement of a child must be concluded within one year of the birth, adoption, or placement. 
  
-Military Caregiver Leave 
+#### Military Caregiver Leave 
 Provided all the conditions of this policy are met, an employee may take a maximum of 26 weeks of military caregiver leave in a single 12-month period, inclusive of the time the employee takes for a family care, medical, or military exigency leave during that period. This 12-month period will be measured forward from the first day leave is taken.
  
 Spouses who are both employed by the Company may take a maximum combined total of 26 weeks in the 12-month period for the care of the servicemember and the birth, adoption, or foster care of their child or to care for an ill parent, provided that no more than 12 weeks of this combined 26-week period may be taken for reasons other than to care for the servicemember. 
  
-Intermittent Leave 
+#### Intermittent Leave 
 Medical leave for the employee’s own serious health condition, family care leave for the serious health condition of the employee’s spouse, parent, or child, and military caregiver leave may be taken intermittently or on a reduced schedule when medically necessary. Where the intermittent or reduced schedule leave is for planned medical treatment, the employee must make an attempt to schedule the treatment so as not to disrupt unduly the Company’s operations. Where the family care leave is to be taken in connection with the birth, adoption, or foster placement of a child, the minimum duration for each period of leave is two weeks, except that the employee may request leave of less than two weeks duration on any two occasions.  Exigency leave also may be taken intermittently or on a reduced schedule. 
-California Paid Family Leave
+#### California Paid Family Leave
 California employees also may be entitled to Paid Family Leave (PFL) benefit payments for up to six (6) weeks in any twelve-month period during leaves to care for qualifying family members. To the extent possible, PFL benefits must run concurrently with family care leave and FMLA and do not entitle an employee to take any additional time off.  
-New York Employees
+#### New York Employees
 Paid Family Leave (PFL) benefits phase in over four years, providing up to eight weeks of leave for employees who started Paid Family Leave in 2018; 10 weeks for leave starting in 2019 and 2020, and 12 weeks in 2021. Leave can be taken either all at once or intermittently but must be taken in full-day increments. You may take the maximum time-off benefit in any given 52-week period. To the extent possible, PFL benefits must run concurrently with FMLA and do not entitle an employee to take any additional time off.  
 
 ### Effect on Pay 
