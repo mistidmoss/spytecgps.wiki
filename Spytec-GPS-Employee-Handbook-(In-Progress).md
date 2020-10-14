@@ -57,7 +57,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;[Responsibilities and Obligations](#responsibilities-and-obligations)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Violation of this Policy](#violation-of-this-policy)  
 &nbsp;&nbsp;[Email](#email)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Confidentiality of Electronic Mail](#confidentiality)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Confidentiality of Electronic Mail](#confidentiality-of-electronic-mail)  
 &nbsp;&nbsp;[Social Media](#social-media)  
 &nbsp;&nbsp;[Employee Privacy](#employee-privacy)  
 &nbsp;&nbsp;[Internet Phones and Cell Phones](#internet-phones-and-cell-phones)  
@@ -67,7 +67,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;[Workplace Violence Prevention Policy](#workplace-violence-prevention-policy)  
 &nbsp;&nbsp;[Promotions and Transfers](#promotions-and-transfers)  
 &nbsp;&nbsp;[Non-Solicitation Policy](#non-solicitation-policy)  
-[Company Sponsored Charitable Initiatives and Causes](#company-sponsored-charitable-initiatives)  
+[Company Sponsored Charitable Initiatives and Causes](#company-sponsored-charitable-initiatives-and-causes)  
 
 **Anti-Discrimination & Harassment**  
 &nbsp;&nbsp;Discrimination Is Prohibited  
