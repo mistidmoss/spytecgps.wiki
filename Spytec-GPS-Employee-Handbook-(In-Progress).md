@@ -73,25 +73,25 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Discrimination Is Prohibited](#discrimination-is-prohibited)  
 &nbsp;&nbsp;[Americans with Disabilities Act](#americans-with-disabilities-act)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Disabled Defined](#disabled-defined)  
-&nbsp;&nbsp;&nbsp;&nbsp;Reasonable Accommodation  
-&nbsp;&nbsp;Accommodation for Pregnant Employees  
-&nbsp;&nbsp;Lactation Break Facilities and Accommodations  
-&nbsp;&nbsp;&nbsp;&nbsp;Breaks  
-&nbsp;&nbsp;&nbsp;&nbsp;Multi-Purpose Space  
-&nbsp;&nbsp;&nbsp;&nbsp;Accommodation Request Procedure  
-&nbsp;&nbsp;Workplace Harassment  
-&nbsp;&nbsp;&nbsp;&nbsp;Sexual Harassment  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;What Is “Sexual Harassment”?  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Examples of sexual harassment  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retaliation  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reporting Sexual Harassment  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Supervisory Responsibilities  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complaint and Investigation of Sexual Harassment  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Legal Protections and External Remedies  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Civil Rights Act of 1964  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NY State Human Rights Law (New York Employees)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Local Protections  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact the Local Police Department  
+&nbsp;&nbsp;&nbsp;&nbsp;Reasonable Accommodation](#reasonable-accomodation)  
+&nbsp;&nbsp;Accommodation for Pregnant Employees](#accomodation-for-pregnant-employees)  
+&nbsp;&nbsp;Lactation Break Facilities and Accommodations](#lactation-break-facilities-and-accomodations)  
+&nbsp;&nbsp;&nbsp;&nbsp;Breaks](#breaks)  
+&nbsp;&nbsp;&nbsp;&nbsp;Multi-Purpose Space](#multi-purpose-space)  
+&nbsp;&nbsp;&nbsp;&nbsp;Accommodation Request Procedure](#accomodation-request)  
+&nbsp;&nbsp;Workplace Harassment](#workplace-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;Sexual Harassment](#sexual-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;What Is “Sexual Harassment”?](#what-is-sexual-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Examples of sexual harassment](#examples-of-sexual-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retaliation](#retaliation)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reporting Sexual Harassment](#reporting-sexual-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Supervisory Responsibilities](#supervisor-responsibilities)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Complaint and Investigation of Sexual Harassment](#complaint-and-investigation-of-sexual-harassment)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Legal Protections and External Remedies](#legal-protections-and-remedies)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Civil Rights Act of 1964](#civil-rights-act-of-1964)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NY State Human Rights Law (New York Employees)](#ny-state-human-rights-law)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Local Protections](#local-protections)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact the Local Police Department](#contact-the-local-police)  
 
 **Compensation**  
 &nbsp;&nbsp;Equal Pay  
