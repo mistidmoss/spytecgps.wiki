@@ -14,12 +14,12 @@ Last Updated on October 8, 2020
 ### Table of Contents
 
 About this Handbook  
-About Spytec GPS  
-&nbsp;&nbsp;Mission  
-&nbsp;&nbsp;Purpose  
-&nbsp;&nbsp;Our Story  
-&nbsp;&nbsp;Vision  
-&nbsp;&nbsp;Values  
+**_About Spytec GPS_ **
+&nbsp;&nbsp;&nbsp;&nbsp;_Mission_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Purpose_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Our Story_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Vision_  
+&nbsp;&nbsp;&nbsp;&nbsp;_Values_  
 
 General Employment Policies and Practices  
 Equal Employment Opportunity  
