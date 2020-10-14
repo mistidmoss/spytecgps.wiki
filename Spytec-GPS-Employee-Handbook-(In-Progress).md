@@ -60,103 +60,103 @@ Confidentiality of Electronic Mail
 Social Media  
 Employee Privacy  
 Internet Phones and Cell Phones  
-Smoking	23  
-Drug-Free Workplace	23  
-Safety and Accident Rules	24  
-Workplace Violence Prevention Policy	24  
-Promotions and Transfers	25  
-Non-Solicitation Policy	25  
-Company Sponsored Charitable Initiatives and Causes	25  
-Anti-Discrimination & Harassment	26  
-Discrimination Is Prohibited	26  
-Americans with Disabilities Act	27  
-Disabled Defined	27  
-Reasonable Accommodation	27  
-Accommodation for Pregnant Employees	28  
-Lactation Break Facilities and Accommodations	28  
-Breaks	28  
-Multi-Purpose Space	29  
-Accommodation Request Procedure	29
-Workplace Harassment	30
-Sexual Harassment	30
-What Is “Sexual Harassment”?	31
-Examples of sexual harassment	32
-Retaliation	33
-Reporting Sexual Harassment	34
-Supervisory Responsibilities	34
-Complaint and Investigation of Sexual Harassment	35
-Legal Protections and External Remedies	36
-Civil Rights Act of 1964	36
-NY State Human Rights Law (New York Employees)	37
-Local Protections	37
-Contact the Local Police Department	38
-Compensation	38
-Equal Pay	38
-Payroll Practices	38
-Pay Increases	38
-Salary Deductions and Withholding	39
-Taxes	39
-Insurance	39
-Direct Deposit	39
-Benefits	39
-General	39
-Employee Contributions	39
-Late Applicants	39
-Medical Insurance	40
-Open Enrollment	40
-Special Enrollment	40
-Continuation of Health Coverage	40
-Health Care Flexible Spending Account (FSA)	41
-Dental Insurance	41
-Vision Insurance	41
-Workers' Compensation Insurance	41
-Other Benefits	41
-Profit-Sharing and Defined Benefits	41
-Fitness Allowance	41
-Tax Treatment	42
-Approval and Payment Process	42
-Charitable Gift Matching	42
-Approval Process	42
-Educational Assistance Program	42
-Qualified Education Expense Criteria	42
-Approval and Payment Process	43
-Coworking Stipend	43
-Eligible Employees	43
-Approval and Payment Process	43
-Travel, Lodging, and Entertainment	43
-Holidays, Vacation and Other Leave	44
-Religious Observance	44
-Holiday Pay	44
-Paid Time Off (PTO)	45
-Family and Medical Leave (FMLA)	48
-State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)	49
-How Paid Family Leave Is Funded	49
-California Employees	49
-New York Employees	50
-Requesting Leave	50
-Eligibility	50
-California Employees	50
-New York Employees	51
-Entitlement	53
-New York Employees	53
-California Employees	53
-Permissible Uses	53
-California Employees	53
-Substitution of Paid Leave	54
-Amount of Leave	54
-California Employees	54
-New York Employees	55
-Effect on Pay	56
-Effect on Benefits	56
-Paid Parental Leave (Other States)	57
-Military Service Leave	57
-Break Time for Nursing Mothers	57
-Jury Duty	57
-Voting Leave	58
-Appearance as a Witness	58
-Bereavement	58
-Additional Policies	58
-Separation from Employment	58
+Smoking  
+Drug-Free Workplace  
+Safety and Accident Rules  
+Workplace Violence Prevention Policy  
+Promotions and Transfers  
+Non-Solicitation Policy  
+Company Sponsored Charitable Initiatives and Causes  
+Anti-Discrimination & Harassment  
+Discrimination Is Prohibited  
+Americans with Disabilities Act  
+Disabled Defined  
+Reasonable Accommodation  
+Accommodation for Pregnant Employees  
+Lactation Break Facilities and Accommodations  
+Breaks  
+Multi-Purpose Space  
+Accommodation Request Procedure  
+Workplace Harassment  
+Sexual Harassment  
+What Is “Sexual Harassment”?  
+Examples of sexual harassment  
+Retaliation  
+Reporting Sexual Harassment  
+Supervisory Responsibilities  
+Complaint and Investigation of Sexual Harassment  
+Legal Protections and External Remedies  
+Civil Rights Act of 1964  
+NY State Human Rights Law (New York Employees)  
+Local Protections  
+Contact the Local Police Department  
+Compensation  
+Equal Pay  
+Payroll Practices  
+Pay Increases  
+Salary Deductions and Withholding  
+Taxes  
+Insurance  
+Direct Deposit  
+Benefits  
+General  
+Employee Contributions  
+Late Applicants  
+Medical Insurance  
+Open Enrollment  
+Special Enrollment  
+Continuation of Health Coverage  
+Health Care Flexible Spending Account (FSA)  
+Dental Insurance  
+Vision Insurance  
+Workers' Compensation Insurance  
+Other Benefits  
+Profit-Sharing and Defined Benefits  
+Fitness Allowance  
+Tax Treatment  
+Approval and Payment Process  
+Charitable Gift Matching  
+Approval Process  
+Educational Assistance Program  
+Qualified Education Expense Criteria  
+Approval and Payment Process  
+Coworking Stipend  
+Eligible Employees  
+Approval and Payment Process  
+Travel, Lodging, and Entertainment  
+Holidays, Vacation and Other Leave  
+Religious Observance  
+Holiday Pay  
+Paid Time Off (PTO)  
+Family and Medical Leave (FMLA)  
+State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)  
+How Paid Family Leave Is Funded  
+California Employees  
+New York Employees  
+Requesting Leave  
+Eligibility  
+California Employees  
+New York Employees  
+Entitlement  
+New York Employees  
+California Employees  
+Permissible Uses  
+California Employees  
+Substitution of Paid Leave  
+Amount of Leave  
+California Employees  
+New York Employees  
+Effect on Pay  
+Effect on Benefits  
+Paid Parental Leave (Other States)  
+Military Service Leave  
+Break Time for Nursing Mothers  
+Jury Duty  
+Voting Leave  
+Appearance as a Witness  
+Bereavement  
+Additional Policies  
+Separation from Employment  
 
 
 # About this Handbook
