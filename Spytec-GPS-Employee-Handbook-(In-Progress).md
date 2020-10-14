@@ -22,24 +22,24 @@ Last Updated on October 8, 2020
 &emsp;[_Values_](#values)  
 
 [**_General Employment Policies and Practices_**](#general-employment-policies-and-practices)  
-&nbsp;&nbsp;[Equal Employment Opportunity](#equal-employment-opportunity)  
-&nbsp;&nbsp;[Your Employment Relationship with the Company](#your-employment-relationship-with-the-company)  
-&nbsp;&nbsp;[Recruitment and Hiring](#recruitment-and-hiring)  
-&nbsp;&nbsp;&nbsp;&nbsp;[_Employee Referral Program_](#employee-referral-program)  
-&nbsp;&nbsp;[Employment Classifications](#employment-classifications)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Exempt Employees](#exempt-employees)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Non-Exempt Employees](#non-exempt-employees)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Full-Time Employee](#full-time-employee)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Part-Time Employee](#part-time-employee)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Temporary Employee](#temporary-employee)  
-&nbsp;&nbsp;[Orientation and Training](#orientation-and-training)  
-&nbsp;&nbsp;[Immigration Law Applicable to All Employees](#immigration-law-applicable-to-all-employees)  
-&nbsp;&nbsp;&nbsp;&nbsp;[_Serious Misconduct_](#serious-misconduct)  
-&nbsp;&nbsp;[Hours of Work](#hours-of-work)  
-&nbsp;&nbsp;&nbsp;&nbsp;_General_  
-&nbsp;&nbsp;&nbsp;&nbsp;_Customer Support_  
-&nbsp;&nbsp;[Flex Time](#flex-time)  
-&nbsp;&nbsp;&nbsp;&nbsp;_General_  
+&emsp;[Equal Employment Opportunity](#equal-employment-opportunity)  
+&emsp;[Your Employment Relationship with the Company](#your-employment-relationship-with-the-company)  
+&emsp;[Recruitment and Hiring](#recruitment-and-hiring)  
+&emsp;&emsp;[_Employee Referral Program_](#employee-referral-program)  
+&emsp;[Employment Classifications](#employment-classifications)  
+&emsp;&emsp;[Exempt Employees](#exempt-employees)  
+&emsp;&emsp;[Non-Exempt Employees](#non-exempt-employees)  
+&emsp;&emsp;[Full-Time Employee](#full-time-employee)  
+&emsp;&emsp;[Part-Time Employee](#part-time-employee)  
+&emsp;&emsp;[Temporary Employee](#temporary-employee)  
+&emsp;[Orientation and Training](#orientation-and-training)  
+&emsp;[Immigration Law Applicable to All Employees](#immigration-law-applicable-to-all-employees)  
+&emsp;&emsp;[_Serious Misconduct_](#serious-misconduct)  
+&emsp;[Hours of Work](#hours-of-work)  
+&emsp;&emsp;_General_  
+&emsp;&emsp;_Customer Support_  
+&emsp;[Flex Time](#flex-time)  
+&emsp;&emsp;_General_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Customer Support_  
 &nbsp;&nbsp;[Telecommuting](#telecommuting)  
 &nbsp;&nbsp;[Overtime Hours](#overtime-hours)  
