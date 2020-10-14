@@ -433,8 +433,6 @@ All files connected with an employee are considered strictly confidential, and a
 
 Personnel files will be maintained in  accordance with all applicable legal requirements.
 
-  
-
 ## _Performance Reviews, Salary Reviews_
 At Spytec GPS we value open communication and two-way feedback. It is important to us that you have the tools you need to succeed, and performance reviews are a great way to ensure that both employees and supervisors express their expectations. While more formal performance reviews may take place annually, Spytec GPS strives to have on-going informal communications about your performance. An employee's first formal performance review will generally take place within the first 3 months of employment with the Company (e.g. 30, 60, 90-day reviews). All performance reviews will be completed in writing by your supervisor or manager on the form designated by the Company, and reviewed during a conference with you. Factors considered in your review include the quality of your job performance, your attendance, meeting the requirements of your job description, dependability, attitude, cooperation, compliance with Company employment policies, any disciplinary actions, and year-to-year improvement in overall performance. Compensation increases are not guaranteed, but may be given by the Company at its discretion in consideration of various factors, including your performance review.
 
@@ -472,20 +470,20 @@ Access to the Company internet phone system is given principally for work-relate
 ## _Smoking_
 In order to provide a safe and comfortable working environment for all employees, smoking is strictly prohibited at all times inside any Company building.
 
-Drug-Free Workplace
+## _Drug-Free Workplace_
 The Company recognizes alcohol and drug abuse as potential health, safety and security problems. The Company expects all employees to assist in maintaining a work environment free from the effects of alcohol, drugs or other intoxicating substances. Compliance with this Drug-Free Workplace policy is made a condition of employment, and violations of the policy may lead to discipline and/or discharge.  All employees are prohibited from engaging in the unlawful manufacture, possession, use, distribution or purchase of illicit drugs, alcohol or other intoxicants, as well as the misuse of prescription drugs on Company premises or at any time and any place during working hours. While we cannot control your behavior off the premises on your own time, we certainly encourage you to behave responsibly and appropriately at all times.  All employees are required to report to their jobs in appropriate mental and physical condition, ready to work.   Substance abuse is an illness that can be treated. Employees who have an alcohol or drug abuse problem are encouraged to seek appropriate professional assistance. You may inform your immediate supervisor, designated manager, or the Human Resources Representative for assistance in seeking help to address substance abuse, who can also help you determine coverage available under the Company’s medical insurance plan.    When work performance is impaired, admission to or use of a treatment or other program does not preclude appropriate action by the Company.  Any violator of this Drug-Free Workplace policy will be subject to disciplinary action up to and including termination of employment.
 
-Safety and Accident Rules
+## _Safety and Accident Rules_
 Spytec complies with all federal, state and local laws regarding maintaining a safe work environment for our employees. Safety is a joint venture at the Company. We provide a clean, hazard-free, healthy, safe environment in which to work and make every effort to comply with all relevant federal, state and local occupational health and safety laws, including the federal Occupational Safety and Health Act. As an employee, you have a duty to comply with the safety rules of the Company, and you are expected to take an active part in maintaining this hazard-free environment. You should observe all posted safety rules, adhere to all safety instructions provided by your supervisor and use safety equipment where required. Your workspace should be kept neat, clean and orderly. You are required to report any accidents or injuries – including any breaches of safety – and to promptly report any unsafe equipment, working condition, process or procedure to a supervisor. In addition, if you become ill or get hurt while at work, you must notify your manager immediately. Failure to do so may result in a loss of benefits under the state workers’ compensation law.   Failure to abide by the Company’s safety and accident rules may result in disciplinary action, up to and including termination.  
 Workplace Violence Prevention Policy
 As stated above, the Company is committed to the safety and security of our employees. Workplace violence presents a serious occupational safety hazard to our organization, staff, and clients.  Workplace violence includes any physical assault or act of aggressive behavior occurring where an employee performs any work-related duty in the course of his or her employment including but not limited to an attempt or threat, whether verbal or physical, to inflict physical injury upon an employee; any intentional display of force which would give an employee reason to fear or expect bodily harm; intentional and wrongful physical contact with a person without his or her consent that entails some injury; or stalking an employee with the intent of causing fear of material harm to the physical safety and health of such employee when such stalking has arisen through and in the course of employment.  Acts of violence by or against any of our employees where any work-related duty is performed will be thoroughly investigated and appropriate action will be taken, including involving law enforcement authorities when warranted. All employees are responsible for helping to create an environment of mutual respect for each other as well as clients and visitors, following all policies, procedures and practices, and for assisting in maintaining a safe and secure work environment. Any threats of violence or threatening or suspicious behaviors should be reported to your Supervisor, Manager or Human Resources Representative immediately.   
 
-Promotions and Transfers
+## _Promotions and Transfers_
 In an effort to match you with the job for which you are most suited and/or to meet the business and operational needs of the Company, you may be transferred from your current job. This may be either at your request or as a result of a decision by the Company.  Reasons for transfer may include, but are not necessarily limited to, fluctuations in department workloads or production flow; a desire for more efficient utilization of personnel; increased career opportunities; personality conflicts; health; other personal situations; or other business reasons. Temporary transfers may be made at the discretion of the Company management. 
  
 Any employee is welcome to request a transfer and to be considered for a promotion at any time.Your eligibility for transfer for or promotion is dependent, of course, on your having the needed skills, education, experience and other qualifications that are required for the job.  
 
-Non-Solicitation Policy 	
+## _Non-Solicitation Policy_ 	
 In the spirit of maintaining a work environment free of uncomfortable or inappropriate social pressures Spytec GPS requires that all staff refrain from soliciting for any outside activity or organization during work time. This includes but is not limited to soliciting donations for charitable causes during work time. Spytec GPS further defines solicitation as including verbal or written communication, raffle tickets, for-sale merchandise, e-mail distributions, circulars, handbills, or other kinds of literature. 
 
 Furthermore, staff should not use Company computer and communication systems and materials, including inter-department e-mail, instant messaging, telephone, fax, supplies, or other related company equipment for any purposes not directly related to company business and/or activities without the expressed approval of a supervisor. Posting or distribution of non-work related materials should be limited to non-work areas during non-work times. Non-work times include break periods, meal times, or other specified periods during the workday when staff are not expected to be performing their work tasks.
@@ -495,7 +493,7 @@ From time-to-time, the company may sponsor or lead initiatives by partnering wit
 
 # Anti-Discrimination & Harassment
 
-Discrimination Is Prohibited
+## _Discrimination Is Prohibited_
 The Company is an equal opportunity employer and makes all employment decisions without regard to 
 race or color, 
 religion or creed, 
@@ -519,13 +517,14 @@ This policy applies to all terms and conditions of employment, including but not
 
 The Company will respect and not in any manner intrude upon an employee’s or an employee’s dependents’ reproductive health decisions. As such, the Company will not (1) access an employee’s personal information regarding the employee’s or the employee’s dependents’ reproductive health decision-making, including, but not limited to, the decision to use or access a particular drug, device or medical service, without the employee’s prior informed affirmative written consent; (2) require an employee to sign a waiver or other document which purports to deny the employee the right to make their own reproductive health care decisions, including the use of a particular drug, device or medical service; or (3) discriminate or take any retaliatory action against an employee with respect to compensation, terms, conditions, or privileges of employment regarding the employee’s or the employee’s dependents’ reproductive health decision-making.  Any employee who feels there has been a violation of this policy should report their concern to Human Resources.  If you believe that an employment decision has been made that does not conform with management’s commitment to equal opportunity, you should promptly bring the matter to the attention of your immediate supervisor, designated manager, or the Employee Relations Department. Your complaint will be promptly, thoroughly and impartially investigated. There will be no retaliation against any employee who files a complaint in good faith, even if the result of the investigation produces insufficient evidence to support the complaint.
 
-Americans with Disabilities Act
+## _Americans with Disabilities Act_
 The federal Americans with Disabilities Act (ADA) prohibits discrimination against qualified individuals with disabilities in job application procedures, hiring, firing, advancement, compensation, fringe benefits, job training and other terms, conditions and privileges of employment. The ADA does not alter the Company’s right to hire the best-qualified applicant, but it does prohibit discrimination against a qualified applicant or employee because of his or her disability, or because of a perceived disability. As a matter of Company policy, the Company prohibits discrimination of any kind against people with disabilities.    
 Disabled Defined
 An applicant or employee is considered disabled if he or she (1) has a physical or mental impairment that substantially limits one or more major life activities; (2) has a record or past history of such an impairment; or (3) is regarded or perceived (correctly or incorrectly) as having such impairment.  A qualified employee or applicant with a disability is an individual who satisfies the requisite skill, experience, education and other job-related requirements of the position held or desired, and who, with or without reasonable accommodation, can perform the essential functions of that position. 
 Reasonable Accommodation
 A reasonable accommodation is any change in the work environment (or in the way things are usually done) to help a person with a disability apply for a job, perform the duties of a job, or enjoy the benefits and privileges of employment.   Qualified applicants or employees who are disabled should request reasonable accommodation from the Company in order to allow them to perform a particular job. If you are disabled and you desire such reasonable accommodation, contact your immediate supervisor, designated manager, or Human Resources Representative. On receipt of your request we will meet with you to discuss your disability. We may ask for information from your health care provider(s) regarding the nature of your disability and the nature of your limitations or take other steps necessary to help us determine viable options for reasonable accommodation. We will then work with you to determine whether your disability can be reasonably accommodated, and if it can be accommodated, we will explore alternatives with you and endeavor to implement a mutually agreeable accommodation.    Reasonable accommodation may take many forms and it will vary from one employee to another. Please note that according to the ADA, the Company does not have to provide the exact accommodation you want, and if more than one accommodation works, we may choose which one to provide. Furthermore, the Company does not have to provide an accommodation if doing so would cause undue hardship to the Company.
-Accommodation for Pregnant Employees
+
+## _Accommodation for Pregnant Employees_
 As of January 2016, pregnant employees who work in New York have the  right to reasonable accommodations for any pregnancy-related conditions, including:
 
 occasional breaks to rest or drink water,
@@ -536,7 +535,7 @@ transfers away from hazardous duty.
 
 Employees who take leave due to a pregnancy or a pregnancy-related condition, have the right to return. may not be required to remain on leave until the birth. The Company will hold pregnant employees’ jobs for them to the extent that the Company does so for employees who take leave for other reasons.
 
-Lactation Break Facilities and Accommodations
+## _Lactation Break Facilities and Accommodations_
 Breaks
 Spytec GPS will provide a reasonable amount of time for an employee to express breast milk and will not unreasonably limit the amount of time or the frequency that an employee expresses breast milk.  The employee’s supervisor will speak with the employee to determine a schedule of breaks that reasonably accommodates the pumping needs of the employee.
 
@@ -560,7 +559,7 @@ The supervisor will consult Human Resources and will respond to a request for a 
 
 The company recognizes that employees’ lactation accommodation needs may change over time. Employees may request changes to their existing lactation accommodation at any point.
 
-Workplace Harassment
+## _Workplace Harassment_
 The Company is committed to providing a work environment that provides employees equality, respect and dignity. In keeping with this commitment, the Company has adopted a policy of “zero tolerance” with regard to employee harassment. Harassment is defined under federal law as unwelcome conduct that is based on race, color, religion, sex (including pregnancy, sexual orientation and gender identity), national origin, age (40 or older), disability or genetic information. Harassment becomes unlawful where: (1) enduring the offensive conduct becomes a condition of continued employment; or (2) the conduct is severe or pervasive enough to create a work environment that a reasonable person would consider intimidating, hostile, or abusive.    This policy applies to all terms and conditions of employment. Harassment of any other person, including, without limitation, fellow employees, contractors, visitors, clients or customers, whether at work or outside of work, is grounds for immediate termination. The Company will make every reasonable effort to ensure that its entire community is familiar with this policy and that all employees are aware that every complaint received will be promptly, thoroughly and impartially investigated and resolved appropriately. The Company will not tolerate retaliation against anyone who complains of harassment or who participates in an investigation.  
 Sexual Harassment
 Spytec GPS is committed to maintaining a workplace free from sexual harassment. We are committed to providing a work environment that provides our employees equality, respect and dignity. Sexual harassment is a form of workplace discrimination. All employees are required to work in a manner that prevents sexual harassment in the workplace. This Policy is one component of Spytec GPS’s commitment to a discrimination-free work environment. Sexual harassment is against the law1 and all employees have a legal right to a workplace free from sexual harassment and employees are urged to report sexual harassment by filing a complaint internally with Spytec GPS Employees can also file a complaint with a government agency or in court under federal, state or local antidiscrimination laws. 
@@ -724,17 +723,17 @@ If the harassment involves unwanted physical touching, coerced physical confinem
 
 
 
-Compensation
-Equal Pay
+# Compensation
+## _Equal Pay_
 As part of our commitment to equal opportunity, we believe that all team members should receive equal pay for equal work. This means that all our team members (regardless of their gender or sexual orientation) are paid consistently for performing the same work of equivalent skill. Job performance may still be taken into account when determining pay, as well as, but not limited to, past work experiences, educational experiences, current workload and job responsibilities, etc. Other legitimate business reasons such as the going rates of pay needed to attract talent in different geographic locations may also be taken into consideration.
 
-Payroll Practices
+## _Payroll Practices_
 Employees are paid biweekly, and the workweek runs from Sunday to Saturday, with the payday falling on every other Friday. When a payroll date falls on a holiday, employees will, when possible, be paid on the last business day before the holiday. Otherwise, employees will be paid on the first business day following the scheduled payroll date. 
 
-Pay Increases
+## _Pay Increases_
 Employees may receive pay increases based on a number of factors, such as performance, market changes or changes in job duties and increased responsibilities. Employees who receive a pay increase as part of a promotion will still be eligible to be considered for an annual performance-based pay increase. Pay increases, like bonuses are not guaranteed and are issued at management’s discretion based on company and individual performance.
 
-Salary Deductions and Withholding
+## _Salary Deductions and Withholding_
 The Company will withhold the following from your paycheck:  
 Taxes
 Federal, state and local taxes, as required by law, as well as the required FICA (Social Security and Medicare) payments. 
@@ -746,45 +745,45 @@ Direct Deposit
 Your paycheck will be deposited directly into your bank account via Justoworks. Exceptions may be made as required by state law.
 
 # Benefits
-General
+## _General_
 The Company offers medical insurance to all eligible employees. Details of the plan(s) may be found in the benefit booklets. This Handbook does not constitute such a legal document. The Company offers medical coverage for eligible employees and their eligible dependents. Your Summary Plan Description (SPD) contains more details. In the event of any conflict between the information contained in this Handbook and in the Company’s SPDs, the SPDs shall govern. The plan(s) is subject to change at the Company’s discretion.
 
-Employee Contributions
+## _Employee Contributions_
 The Company’s benefit package is contributory; that is, you are responsible for a portion of the premium for your benefits. A portion of the premium, up to a maximum per month, is contributed by the Company. Your contributory cost is deducted from your paycheck. 
 
-Late Applicants
+## _Late Applicants_
 At the time you are hired, you are given an opportunity to elect certain benefits. If you waive participation in any of these programs for either yourself or your eligible dependents, you will generally be allowed to apply for entry into the various plans only during Open Enrollment. 
 This section describes the fringe benefits provided by the Company and information on your eligibility for benefits. Details regarding each benefit plan are contained in the Company’s Benefit Booklet. Benefit plans governed by the federal Employee Retirement Income Security Act (ERISA) may be further described in formal Summary Plan Descriptions or other legal documents available for your review in the Employee Relations Department.   Employees meeting the eligibility criteria for particular benefits may participate in the various insurance programs offered by the Company. You may review the eligibility criteria for each benefit in the Company’s Benefit Booklet and/or the Summary Plan Description for the particular benefit. Periodically there will be an Open Enrollment period (described below). If you decline to participate in these programs on your initial eligibility date, you may request entry into the plan during Open Enrollment or Special Enrollment (described below).
 
 
 
 
-Medical Insurance
-Open Enrollment
+## Medical Insurance
+## _Open Enrollment_
 The Open Enrollment period allows employees to add or change their benefits coverage. Applications for Medical Plan, Dental Plan, Health Care Flexible Spending Account, Vision Plan, and any other employer-sponsored benefit may be submitted during this period. Changes, additions and other elections made during Open Enrollment will take effect on the effective date following the Open Enrollment period. Once you have made a change, you generally cannot change that selection until the next Open Enrollment period (except in the case of certain life events; see Special Enrollment). 
 
-Special Enrollment
+## _Special Enrollment_
 Special enrollment allows individuals who previously declined coverage to enroll in the plan upon loss of eligibility for other coverage and upon certain life events, such as marriage and the birth, adoption, or placement for adoption of a child. Employees must generally request enrollment within 30 days of the loss of coverage or life event triggering the special enrollment. For specific details regarding special enrollment, please refer to your Summary Plan Description.
 
-Continuation of Health Coverage
+## _Continuation of Health Coverage_
 Federal law generally requires employers with 20 or more employees to give employees, spouses (including same-sex spouses) and dependent children the right to continue group health benefits for limited periods of time under certain circumstances, such as voluntary or some types of involuntary job loss, reduction in hours worked, death, divorce and other life events. Employees ordinarily may continue their health coverage for up to 18 months when their employment is terminated. Separated employees who elect COBRA coverage will pay the employer and employee portions of the premiums as well as a 2% administration fee. 
 
-Health Care Flexible Spending Account (FSA)
+## _Health Care Flexible Spending Account (FSA)_
 The Company offers a health care Flexible Spending Account (FSA) that eligible employees can use to pay for certain out-of-pocket health care costs. Please refer to the health care FSA Summary Plan Description in Justworks for an explanation of benefits and limitations.
 
-Dental Insurance
+## _Dental Insurance_
 The Company offers a dental plan for eligible employees. Please refer to the dental Summary Plan Description in Justworks for an explanation of the plan benefits and limitations.
 
-Vision Insurance
+## _Vision Insurance_
 The Company offers a vision plan for eligible employees. Please refer to the vision Summary Plan Description in Justworks for an explanation of the plan benefits and limitations.
 
-Workers' Compensation Insurance
+## _Workers' Compensation Insurance_
 To provide for payment of your medical expenses and for partial salary continuation in the event of a work-related accident or illness, you are covered by workers’ compensation insurance, provided by the Company and based on state regulations. The amount of benefits payable, as well as the duration of payments, depends upon the nature of your injury or illness. However, all medical expenses incurred in connection with an on-the-job injury or illness and partial salary payments are paid in accordance with applicable state law. If you are injured or become ill on the job, you must immediately report the injury or illness to the Employee Relations Department. This ensures that the Company can help you obtain appropriate medical treatment. Your failure to follow this procedure may delay your benefits or may even jeopardize your receipt of benefits. Questions regarding workers’ compensation insurance should be directed to the Employee Relations Department.
 
 # Other Benefits
-Profit-Sharing and Defined Benefits
+## _Profit-Sharing and Defined Benefits_
 The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or Summary Plan Description on the Human Resources Wiki page for additional details.
-Fitness Allowance
+## _Fitness Allowance_
 The Company will reimburse full-time employees for up to $50.00 per month towards the cost of an employee’s
 gym membership,
 fitness classes,
@@ -797,12 +796,12 @@ Eligible employees must request reimbursement by  submitting receipts to substan
 
 Please note that Spytec GPS will not reimburse for fitness-related activities that involve weapons (real or fake). This means things like paintball and archery would not be approved. 
 
-Charitable Gift Matching
+## _Charitable Gift Matching_
 The Company will match up to $1,000 in charitable giving per full-time, regular employee, per calendar year for employee donations to 501(c)(3) charitable or educational nonprofits. This does not include political, social or other types of nonprofit organizations. 
 Approval Process
 Employees should complete the Charitable Gift Matching Request Form and submit it along with proof of the donation amount made to HR through GoogleForms to request approval. HR will seek approval from the owners and will inform the employee whether or not their request is approved. The Company may, at the owners’ sole discretion, determine that a particular charity is not in keeping with the spirit of this policy and may decline to match donations. 
 
-Educational Assistance Program
+## _Educational Assistance Program_
 The Company reimburses the cost of qualified education expenses up to $1,000 per calendar year per full-time, regular employee. 
 Qualified Education Expense Criteria 
 Qualified education expenses under this Educational Assistance Program include the cost of:
@@ -822,7 +821,7 @@ Prior to incurring the expense, employees should complete the Education Assistan
 This initial approval shows that the company will reimburse the employee for the particular educational assistance requested, as long as the employee adheres to the following expense reimbursement processes: 
 Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must submit receipts to substantiate their requests by emailing them to  payroll@spytec.com with a CC to hr@spytec.com .Payroll will reimburse employees through Justworks payroll, coded as a tax-exempt reimbursement. 
 Education expenses will not be approved prior to the expenses being incurred or prior to the completion of the course, exam, etc. and receipt of a passing score (if applicable). 
-Coworking Stipend 
+## _Coworking Stipend_ 
 The Company also offers certain employees a reimbursement of up to $100 per month towards the cost of renting a coworking space. 
 Eligible Employees
 In order to be eligible to request reimbursement for the cost of a coworking space, employees must meet all of the following criteria. An employee must be
@@ -839,10 +838,10 @@ For information on business travel-related expenditures, mileage reimbursement a
 
 # Holidays, Vacation and Other Leave
 
-Religious Observance
+## _Religious Observance_
 Federal and state equal opportunity laws generally require employers to reasonably accommodate the sincerely held religious beliefs of employees, but do not require them to provide paid leave. The Company respects your religious beliefs, however, and therefore, will provide one (1) day of paid leave to employees who, for religious reasons, must be away from the office on days of normal operation. Employees who require additional time off may use paid time off (PTO). This leave must be requested through the department manager two weeks prior to the event.
 
-Holiday Pay
+## _Holiday Pay_
 Full-Time and Part-Time employees are currently entitled to the following 12 paid holidays: 
 New Year’s Day
 Memorial Day
@@ -862,7 +861,7 @@ Non-exempt employees who work a company-paid holiday will receive double time pa
 
 Holidays that fall on a Saturday will be observed on the preceding Friday, and holidays that fall on a Sunday will be observed the following Monday.
 
-Paid Time Off (PTO)
+## _Paid Time Off (PTO)_
 Rather than allocating employees separate amounts of time off for sick, vacation, and personal days, the Company provides Paid Time Off (PTO) to give employees greater flexibility to meet their personal needs. Eligible employees will be provided PTO days each year to use however they want, up to a certain amount each year. The amount of PTO earned will depend on your length of service with the Company. The Company may require you to use any accrued PTO during unpaid family and medical leave, or any other leave of absence, subject to applicable laws and regulations.  Please note that this policy does not replace the Company’s holiday schedule and employees will continue to have designated paid holidays each year in accordance with this section.  PTO Eligibility & Accrual Employees’ PTO is front-loaded with a starting balance when they first begin work for the Company. PTO is prorated based on the hire date in the first year, and then the balance refreshes at the beginning of each calendar year. Employees may use their PTO for vacation at any time after the first 90 Days of employment. For sick days, PTO may be used prior to completing 90 days of employment. (Employees must have a medical need to use the hours in advance of the 90-day waiting period).    The amount of PTO that an employee is entitled to generally depends upon the career level of the employee’s job role, as well as their length of service. 
        No PTO Rollover Accept where otherwise required by state or local law, PTO is “use it or lose it.” This means that your balance resets at the beginning of each calendar year, and any unused PTO is forfeited as of January 1. It is important for employees to request time off as far in advance as possible so that their requests may be received timely enough to be approved. 
  Procedure Requests for PTO should be submitted through the Company’s Payroll/Benefits System, Justworks. The Human Resources Representative will coordinate with the Supervisor and other stakeholders to determine whether or not the leave may be approved. Both salaried and hourly employees are required to adhere to the company’s time off request procedure.
@@ -925,7 +924,7 @@ any other type of unpaid protected leave.
 No Payout
 Accept where otherwise required by state or local law, PTO has no cash value. Any unused PTO is not paid out upon termination of employment or at the end of the calendar year. 
 
-Family and Medical Leave (FMLA)
+## _Family and Medical Leave (FMLA)_
 Spytec GPS, Inc. complies with the federal Family and Medical Leave Act (FMLA), which requires employers to grant unpaid leaves of absence to qualified workers for certain medical and family-related reasons. The company abides by any state regulated leave laws. The more generous of the two laws will apply to the employee if the employee is eligible under both federal and state laws. 
 
 In addition to entitlements under the FMLA, the Company provides additional protections based upon State and Local laws. Please contact your Human Resources Representative for a full summary of your leave entitlements and leave definitions for your work location. 
@@ -955,7 +954,7 @@ Note: If an employee is unable to return to work after the expiration of federal
   
 Return-to-Work Policy. When such work is available, the company will attempt to provide an employee with a temporary modified or light-duty assignment in accordance with documented medical restrictions.
 
-State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)
+## _State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)_
 This policy covers the various types of paid and unpaid leave provided to eligible employees. It also provides information on how other benefits such as paid sick leave and vacation apply to different types of leave.
 How Paid Family Leave Is Funded
 California Employees
@@ -1037,7 +1036,7 @@ Under certain circumstances, such as the employee failing to return from leave, 
  
 With regard to other employee benefit plans, the Company will continue to pay for the employee’s participation in such plans to the same extent and under the same conditions as apply to other leaves that are not family care, medical and military family leaves.  Family care, medical or military family leaves will not be treated as a break in service and will not result in the loss of seniority or in the loss of any employment benefit that accrued prior to the start of an employee’s leave.  
 
-Paid Parental Leave (Other States)
+## _Paid Parental Leave (Other States)_
 While employees working in Florida, South Carolina and other states may not be entitled to state funded/administered Paid Family Leave (PFL), eligible full-time employees in these states may take up to 10 weeks of leave in a 12-month period under this policy (at management’s discretion) following 90 days of continuous employment (unless afforded a greater benefit under FMLA or state law, which will apply and run concurrently with this Paid Parental Leave Policy and which will allow employees to receive no more than one hundred percent of their base compensation at any time).
 
 Eligible employees may use this paid time off 
@@ -1048,26 +1047,26 @@ to bond with a new baby.
 
 Employees will be paid at their regular rate of pay for 8 hours per day or 40 hours per week of approved PFL absence. Time off must be requested as soon as the need for leave becomes foreseeable, and must be requested via Justworks.
 
-Military Service Leave
+## _Military Service Leave_
 Employees serving in the uniformed services, including the Army, Navy, Marine Corps, Air Force, Coast Guard and Public Health Service commissioned corps, as well as the reserve components of each of these services, may take unpaid military leave, as needed, to enable them to fulfill their obligations as servicemembers. Servicemembers must provide advance written or verbal notice to the Company for all military duty, unless giving notice is impossible, unreasonable, or precluded by military necessity. Employees should provide notice as far in advance as is reasonable under the circumstances. In addition, employees may, but are not required to, use accrued paid time off (PTO) while performing military duty.
 
-Break Time for Nursing Mothers
+## _Break Time for Nursing Mothers_
 The federal Fair Labor Standards Act (FLSA) allows employees to take reasonable, unpaid break time to express breast milk as needed for up to one (1) year after the birth of a child. The Company will provide a place for the employee to express breast milk, other than a bathroom, that is shielded from view and free from intrusion from co-workers and the public. Employees will not be discharged or in any other manner discriminated against in exercising their rights under this policy. 
 
-Jury Duty
+## _Jury Duty_
 The Company encourages employees to fulfill their civic duties. To that end, employees will be allowed leave to serve on a jury, if summoned. We request that you bring in a copy of your summons notice and your proof of time served as soon as you receive it, so that we may keep it on file. If you are called during a particularly busy period, we may ask you to request a postponement. The Company will provide additional documentation in this regard, if necessary, to obtain such postponement.  Jury duty can last from a portion of a single day to several months or more. During this time you will be considered on a leave of absence and will be entitled to continue to participate in insurance and other benefits as if you were working. While serving on jury duty, you are expected to call in to your supervisor periodically to keep him or her apprised of your status.   The Company will compensate full-time employees for the difference between jury duty compensation and your current daily pay for the first 5 days of jury service (or in accordance with applicable law, if different). If additional time is required, it will be granted, but without pay. 
 
-Voting Leave
+## _Voting Leave_
 Spytec GPS recognises that most employees will have ample time outside of regular work hours to vote; however, for those employees who do not have at least 4 consecutive off-duty hours to vote while the polls are open, Spytec GPS will provide up to 2 hours of paid voting leave during work hours at the beginning or end of the employee’s shift. Employees must request to use their voting leave at least 2 but not more than 10 working days in advance.
-Appearance as a Witness
+## _Appearance as a Witness_
 An employee called to appear as a witness will be permitted time off to appear, but without pay. Employees will be permitted to use accrued paid time off (PTO) when appearing as witnesses.
-Bereavement 
+## _Bereavement _
 All employees are eligible for up to 3 additional days of paid bereavement for the death of a close relative. For the purposes of this policy, a close relative is a spouse, parent, sibling, grandparent, child, cousin and aunt or uncle (includes stepparents, stepchildren and  step siblings).
 
 
 # Additional Policies 
 
-Separation from Employment 
+## _Separation from Employment_ 
 Voluntary Separations:
 
 Resignations- An employee may choose to end the employment relationship. This is considered a voluntary resignation. If you wish to resign your employment with the Company, you are requested to notify your manager of your anticipated departure date at least two (2) weeks in advance.  This notice should be in the form of a written note or letter to your manager or your Human Resources Representative.
@@ -1078,7 +1077,7 @@ Failure to Return from Leave- When an employee goes out on medical or personal l
  
 Involuntary Separations:
 
- When employees leave the Company’s employ, and it is the company’s choice to end the employment relationship, it is considered an involuntary separation.
+When employees leave the Company’s employ, and it is the company’s choice to end the employment relationship, it is considered an involuntary separation.
 
 There are a few types of involuntary separation:
 Layoffs- When the company has a temporary downturn in work and needs to suspend employment until work picks back up and the worker can be recalled, it is considered a layoff. 
@@ -1092,7 +1091,9 @@ Logistics: Company will deny access to electronic files and email/FTP accounts a
 
 Return all Company property, keys, files, materials, and equipment at or before your last day. 
 
-The Company appreciates your feedback and asks all employees to participate in an exit interview with their immediate supervisor or Human Resources Representative prior to leaving the Company. This provides an opportunity to return keys and other property and to tie up any loose ends. You will receive preliminary information at that time regarding continuation coverage and any other continuation of benefits for which you may be eligible.  If you leave the Company in good standing, you may be considered for reemployment at a later date. However, in the case of rehiring, you may be considered a new employee with respect to paid time off (PTO), benefits and seniority.  Grievance Procedure
+The Company appreciates your feedback and asks all employees to participate in an exit interview with their immediate supervisor or Human Resources Representative prior to leaving the Company. This provides an opportunity to return keys and other property and to tie up any loose ends. You will receive preliminary information at that time regarding continuation coverage and any other continuation of benefits for which you may be eligible.  If you leave the Company in good standing, you may be considered for reemployment at a later date. However, in the case of rehiring, you may be considered a new employee with respect to paid time off (PTO), benefits and seniority.  
+
+## _Grievance Procedure_
 In a perfect world, every employment relationship would be smooth and harmonious. However, there are, unfortunately, times when employees and employers disagree. These disagreements often arise in the context of involuntary employment termination, but there may be disagreements regarding the right to a promotion, expense reimbursement, or a parade of other things
 
 Although we seek to provide a workplace in which all employees feel that they are an important part of the Company and where employees feel fairly treated, there may be times when you have a dispute with a supervisor or the Company which can best be resolved through a formal procedure for dispute resolution. 
