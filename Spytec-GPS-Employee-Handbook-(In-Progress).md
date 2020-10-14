@@ -46,7 +46,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Meal and Rest Periods](#meal-and-rest-periods)  
 &nbsp;&nbsp;[Attendance and Punctuality](#attendance-and-punctuality)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Customer Support Team Attendance](#customer-support)  
-&nbsp;&nbsp;Inclement Weather](#inclement-weather)  
+&nbsp;&nbsp;[Inclement Weather](#inclement-weather)  
 &nbsp;&nbsp;Dress Code and Public Image](#dress-code-and-public-image)  
 &nbsp;&nbsp;Work Space](#work-space)  
 &nbsp;&nbsp;Company Equipment](#company-equipment)  
