@@ -43,33 +43,33 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;[Customer Support](#customer-support)  
 &nbsp;&nbsp;[Telecommuting](#telecommuting)  
 &nbsp;&nbsp;[Overtime Hours](#overtime-hours)  
-&nbsp;&nbsp;[Meal and Rest Periods  
-&nbsp;&nbsp;[Attendance and Punctuality  
-&nbsp;&nbsp;&nbsp;&nbsp;[Customer Support Team Attendance  
-&nbsp;&nbsp;Inclement Weather  
-&nbsp;&nbsp;Dress Code and Public Image  
-&nbsp;&nbsp;Work Space  
-&nbsp;&nbsp;Company Equipment  
-&nbsp;&nbsp;Personnel Records  
-&nbsp;&nbsp;Performance Reviews, Salary Reviews  
-&nbsp;&nbsp;Internet Access  
-&nbsp;&nbsp;&nbsp;&nbsp;Right to Monitor  
-&nbsp;&nbsp;&nbsp;&nbsp;Responsibilities and Obligations  
-&nbsp;&nbsp;&nbsp;&nbsp;Violation of this Policy  
-&nbsp;&nbsp;Email  
-&nbsp;&nbsp;&nbsp;&nbsp;Confidentiality of Electronic Mail  
-&nbsp;&nbsp;Social Media  
-&nbsp;&nbsp;Employee Privacy  
-&nbsp;&nbsp;Internet Phones and Cell Phones  
-&nbsp;&nbsp;Smoking  
-&nbsp;&nbsp;Drug-Free Workplace  
-&nbsp;&nbsp;Safety and Accident Rules  
-&nbsp;&nbsp;&nbsp;&nbsp;Workplace Violence Prevention Policy  
-&nbsp;&nbsp;Promotions and Transfers  
-&nbsp;&nbsp;Non-Solicitation Policy  
-Company Sponsored Charitable Initiatives and Causes  
+&nbsp;&nbsp;[Meal and Rest Periods](#meal-and-rest-periods)  
+&nbsp;&nbsp;[Attendance and Punctuality](#attendance-and-punctuality)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Customer Support Team Attendance](#customer-support)  
+&nbsp;&nbsp;Inclement Weather](#inclement-weather)  
+&nbsp;&nbsp;Dress Code and Public Image](#dress-code-and-public-image)  
+&nbsp;&nbsp;Work Space](#work-space)  
+&nbsp;&nbsp;Company Equipment](#company-equipment)  
+&nbsp;&nbsp;Personnel Records](#personal-records)  
+&nbsp;&nbsp;Performance Reviews, Salary Reviews](#performance-reviews-salary-reviews)  
+&nbsp;&nbsp;Internet Access](#internet-access)  
+&nbsp;&nbsp;&nbsp;&nbsp;Right to Monitor](#right-to-monitor)  
+&nbsp;&nbsp;&nbsp;&nbsp;Responsibilities and Obligations](#responsibilities-and-obligations)  
+&nbsp;&nbsp;&nbsp;&nbsp;Violation of this Policy](#violation-of-this-policy)  
+&nbsp;&nbsp;Email](#email)  
+&nbsp;&nbsp;&nbsp;&nbsp;Confidentiality of Electronic Mail](#confidentiality)  
+&nbsp;&nbsp;Social Media](#social-media)  
+&nbsp;&nbsp;Employee Privacy](#employee-privacy)  
+&nbsp;&nbsp;Internet Phones and Cell Phones](#internet-phones-and-cell-phones)  
+&nbsp;&nbsp;Smoking](#smoking)  
+&nbsp;&nbsp;Drug-Free Workplace](#drug-free-workplace)  
+&nbsp;&nbsp;Safety and Accident Rules](#safety-and-accident-rules)  
+&nbsp;&nbsp;&nbsp;&nbsp;Workplace Violence Prevention Policy](#workplace-violence-prevention-policy)  
+&nbsp;&nbsp;Promotions and Transfers](#promotions-and-transfers)  
+&nbsp;&nbsp;Non-Solicitation Policy](#non-solicitation-policy)  
+Company Sponsored Charitable Initiatives and Causes](#company-sponsored-charitable-initiatives)  
 
-&#09;**Anti-Discrimination & Harassment**  
+**Anti-Discrimination & Harassment**  
 &nbsp;&nbsp;Discrimination Is Prohibited  
 &nbsp;&nbsp;Americans with Disabilities Act  
 &nbsp;&nbsp;&nbsp;&nbsp;Disabled Defined  
