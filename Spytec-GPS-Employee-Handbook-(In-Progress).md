@@ -49,7 +49,7 @@ Full Name (please print)
 
 
 
-Table of Contents
+### Table of Contents
 
 About this Handbook	7
 About Spytec GPS	7
@@ -246,9 +246,11 @@ We also need to explain that...
 
 ## _Recruitment and Hiring_
 Spytec GPS seeks to hire the highest caliber candidates for our open positions. The Company’s primary goal when recruiting new employees is to fill vacancies with persons who have the best available knowledge, skills, abilities or experience needed to perform the work. Decisions regarding the recruitment, selection and placement of employees are made on the basis of job-related criteria and business needs. 
-Internal Applicants Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our career page, and to let their supervisors know that they have applied.
 
-Employee Referral Program
+### Internal Applicants
+ Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our career page, and to let their supervisors know that they have applied.
+
+### Employee Referral Program
 At Spytec GPS, our greatest asset is our incredible team.   As we continue to grow, we want to ensure that we hire the best talent that will enhance and align with our culture and vision. We know you know great people, and we want to partner with you to help us find the best candidates for our open positions.
 
 If you know someone who would be a good addition to our team and they meet the qualifications of one of our open positions, you may be eligible to receive a referral reward if they are hired. Please see the specific program eligibility, reward amount and instructions Instructions found on the HR Wiki page here: Employee Referral Program Policy and Employee Referral Program Instructions.
@@ -256,19 +258,19 @@ If you know someone who would be a good addition to our team and they meet the q
 ## _Employment Classifications_
 The following terms will be used to describe employment classifications and status:
 
-Exempt Employees
+#### Exempt Employees
 Exempt employees are not subject to the minimum wage or overtime pay provisions of the federal Fair Labor Standards Act (FLSA). An exempt employee is one whose specific job duties and salary meet all of the requirements of the U.S. Department of Labor’s regulations. In general, an exempt employee is one who is paid on a salary basis at not less than $684 per week who holds an administrative, professional, or management position. Certain outside sales people and a few other job categories are also exempt. Where state and / or local laws require a greater salary basis, the salary basis most favorable to the employee will be observed. 
 
-Non-Exempt Employees 
+#### Non-Exempt Employees 
 Salaried employees who are not administrative, professional, or managerial employees (as defined by the U.S. Department of Labor) and many hourly employees are generally not exempt from the FLSA’s minimum wage and overtime provisions.
 
-Full-Time Employee
+#### Full-Time Employee
 Full-time employees are those who are regularly scheduled to work at least 30 hours per week that are not hired on a temporary basis.
 
-Part-Time Employee
+#### Part-Time Employee
 Part-time employees are those who are regularly scheduled to work fewer than 30 hours per week that are not hired on a temporary basis. Part-time employees are not eligible for Company paid benefits, with the exception of the 401(k) plan, except as required by law. (Any employee over age 21 who has worked with the company for at least 3 months may participate in the 401(k) plan). 
 
-Temporary Employee
+#### Temporary Employee
 Employees hired for an interim period of time, usually to fill in for vacations, leaves of absence, or projects of a limited duration. Temporary employees are not eligible for Company paid benefits, except as required by law. 
 
 ## _Orientation and Training_
