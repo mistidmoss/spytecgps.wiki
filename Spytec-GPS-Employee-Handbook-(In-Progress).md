@@ -69,7 +69,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Non-Solicitation Policy](#non-solicitation-policy)  
 [Company Sponsored Charitable Initiatives and Causes](#company-sponsored-charitable-initiatives-and-causes)  
 
-[**Anti-Discrimination & Harassment**](#anti-discrimination-&amp;-harassment)  
+[**Anti-Discrimination & Harassment**](#Anti-Discrimination & Harassment)  
 &nbsp;&nbsp;[Discrimination Is Prohibited](#discrimination-is-prohibited)  
 &nbsp;&nbsp;[Americans with Disabilities Act](#americans-with-disabilities-act)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Disabled Defined](#disabled-defined)  
