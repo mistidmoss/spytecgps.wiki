@@ -334,11 +334,11 @@ Whenever you know in advance that you are going to be absent, you should:
 If your absence is unexpected, you should: 
 * attempt to reach your immediate supervisor as soon as possible, but in no event later than one hour before you are due at work.
     * In the event your immediate supervisor is unavailable, you must speak with a manager. 
-If you must leave a voicemail, you must provide a number where your supervisor may reach you if need be. 
-If possible, you should also still
-make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable and
-review your work calendar and cancel or reschedule any meetings that were planned for the day(s) of your absence.
-For unexpected absences, you must still submit your time off request through Justworks upon your return to work. 
+    * If you must leave a voicemail, you must provide a number where your supervisor may reach you if need be. 
+* If possible, you should also still
+    * make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable and
+    * review your work calendar and cancel or reschedule any meetings that were planned for the day(s) of your absence.
+* For unexpected absences, you must still submit your time off request through Justworks upon your return to work. 
 
 Please note that some, but not all, absences are compensated under the Company’s leave and benefits policies.  You are expected to be at your workstation at the beginning of each business day. If you are delayed, you must call your immediate supervisor to state the reason for the delay. As with absences, you must make every effort to speak directly with a manager. Due to the extreme strain that tardies, unapproved early departures and unapproved absences place on the business, repeated offences may result in termination of employment.
 
@@ -346,32 +346,32 @@ Please note that some, but not all, absences are compensated under the Company�
 Our Customer Support team has a separate attendance policy, which is detailed below.
 Adherence to all scheduled days & shifts is a critical component to delivering a WOW customer experience. Each absence, tardiness, or incomplete shift results in a customer who has to wait longer for a resolution to their problem and the burden of additional workload is absorbed by the other members of the team. Simply put, maintaining sound attendance practices results in a win for the business, our agents, and most importantly, the customers. 
 
-Absences 
-Ample Warning 
+#### Absences 
+_Ample Warning_ 
 We understand that life happens, and you may not be able to make it for your shift. In cases where you are ill or have a personal situation keeping you from clocking in for your shift, we ask that you provide notice at least two hours prior to the start of your shift. Failure to do so puts undue stress on the team with urgent schedule changes and last minute adjustments. 
 
-Documentation 
+_Documentation_ 
 If your absence is due to illness, generally a doctor’s note would not be necessary. If you miss three or more consecutive days, leadership may ask for documentation from a doctor’s office. 
 If you’re working from home, stable resources (i.e. power & internet) are a requirement to conduct the requirements of the job. If your absence is due to technical limitations (i.e. power or internet outages) while working from home, we may require documentation from the service provider acknowledging the outage in your area. 
 
 Special attendance considerations will be made for “State of Emergency” situations (i.e. extreme weather, health pandemics, etc). 
 
-Tardiness / Partial Shift Missed 
-Ample Warning 
+#### Tardiness / Partial Shift Missed 
+_Ample Warning_ 
 Tardiness & Partial Shift Missed are defined as missing more than ten minutes of your shift. Examples include: 
-Starting late 
-Leaving early 
-Returning late from lunch / break 
-Clocking out before your shift ends 
+* Starting late 
+* Leaving early 
+* Returning late from lunch / break 
+* Clocking out before your shift ends 
 
 The nature of these situations are typically different from a full day's absence. Leadership asks that you contact them as soon as you know you may need to miss part of your shift. For example, if there was a traffic incident on your way to work and you will miss the start of your shift, a text message explaining the situation 20-30 minutes before the start of your shift would suffice. 
 
-Acceptable Occurrences 
+_Acceptable Occurrences_ 
 Spytec GPS operates under the belief that, as a professional, you’ll do what’s in the best interest of your health, the business, and our customers. If there is a trend of attendance issues, leadership reserves the right to administer disciplinary action, up to and including separation of employment.
 
-Special Considerations 
-Agents are encouraged to “trade shifts” with another agent if there is a pre-planned absence or special need requiring a partial or fully missed shift. Both parties agreeing to the shift trade must document their approval with an email to leadership. 
-Agents may make up missed time within the same pay period with manager's approval. This is not considered a “shift trade” and the original absence / tardiness would still be documented. 
+_Special Considerations_ 
+* Agents are encouraged to “trade shifts” with another agent if there is a pre-planned absence or special need requiring a partial or fully missed shift. Both parties agreeing to the shift trade must document their approval with an email to leadership. 
+* Agents may make up missed time within the same pay period with manager's approval. This is not considered a “shift trade” and the original absence / tardiness would still be documented. 
 
 
 ## _Inclement Weather_
@@ -388,7 +388,7 @@ Employees are responsible for maintaining the workspace assigned to them. A clea
 ## _Company Equipment_
 Certain equipment is assigned to staff depending on the needs of the job, such as a headset, personal computer, printer and access to our central computers and servers. This equipment is the property of the Company and cannot be removed from the office without prior approval from your supervisor. It is expected that you will treat this equipment with care and report any malfunctions immediately to staff members equipped to diagnose the problem and take corrective action.
 
-Certain employees who are equipped with laptops or other high-value company property will be required to sign an acknowledgement of receipt. 
+Certain employees who are equipped with laptops or other high-value company property will be required to sign an acknowledgement of receipt.  
 
 Separate employees who telecommute (or who otherwise have company equipment in their possession) must ship back any company-issued equipment, postmarked within 3 business days of separation from employment.
 
@@ -434,13 +434,13 @@ In this age of the Internet where privacy has become an increasing concern, we t
 
 ###   Use of the Information Collected
  The primary purposes for collection, storage and/or use of your Personal Information include, but are not limited to:  
-Human Resources Management. We collect, store, analyze, and share (internally) Personal Information in order to attract, retain, and motivate a highly qualified workforce. This includes recruiting, compensation planning, succession planning, reorganization needs, performance assessment, training, employee benefit administration, compliance with applicable legal requirements, and communication with employees and/or their representatives. 
+* Human Resources Management. We collect, store, analyze, and share (internally) Personal Information in order to attract, retain, and motivate a highly qualified workforce. This includes recruiting, compensation planning, succession planning, reorganization needs, performance assessment, training, employee benefit administration, compliance with applicable legal requirements, and communication with employees and/or their representatives. 
 
-Business Processes and Management. Personal Information is used to run our business operations including, for example,  scheduling work assignments, managing Company assets, reporting and/releasing public data (e.g., annual reports, etc.); and populating employee directories. Information may also be used to comply with government regulation.
+* Business Processes and Management. Personal Information is used to run our business operations including, for example,  scheduling work assignments, managing Company assets, reporting and/releasing public data (e.g., annual reports, etc.); and populating employee directories. Information may also be used to comply with government regulation.
 
-Safety and Security Management. We use such Personal Information as appropriate to ensure the safety and protection of employees, assets, resources, and communities. 
+* Safety and Security Management. We use such Personal Information as appropriate to ensure the safety and protection of employees, assets, resources, and communities. 
 
-Communication and Identification. We use your Personal Information to identify you and to communicate with you.
+* Communication and Identification. We use your Personal Information to identify you and to communicate with you.
 
 ###  Limited Disclosure
  The Company acts to protect your Personal Information and ensure that unauthorized individuals do not have access to such information by using security measures to protect Personal Information. We will not knowingly disclose, sell, or otherwise distribute your Personal Information to any third party without your knowledge and, where appropriate, your express written permission, except where disclosure is reasonably necessary to comply with the law.  
@@ -481,23 +481,23 @@ From time-to-time, the company may sponsor or lead initiatives by partnering wit
 
 ## _Discrimination Is Prohibited_
 The Company is an equal opportunity employer and makes all employment decisions without regard to 
-race or color, 
-religion or creed, 
-ethnicity, 
-sex (including pregnancy, sexual orientation and gender identity), 
-national origin, 
-disability or presumed disability,
-age, 
-military service or veteran status, 
-political views, affiliation or activities,
-criminal history (prior arrests or convictions),
-familial status
-domestic victim status,
-genetic information, 
-an employee’s or dependent’s reproductive or sexual decision health-making, 
-protected hair/hairstyle,
-an employee’s status as one who is infected, may be infected, was previously infected, or is presently or was previously in contact with or among individuals infected with COVID-19, or are experiencing any of the signs and symptoms of COVID-19 or 
-any other status protected under applicable federal, state, or local laws. 
+* race or color, 
+* religion or creed, 
+* ethnicity, 
+* sex (including pregnancy, sexual orientation and gender identity), 
+* national origin, 
+* disability or presumed disability,
+* age, 
+* military service or veteran status, 
+* political views, affiliation or activities,
+* criminal history (prior arrests or convictions),
+* familial status
+* domestic victim status,
+* genetic information, 
+* an employee’s or dependent’s reproductive or sexual decision health-making, 
+* protected hair/hairstyle,
+* an employee’s status as one who is infected, may be infected, was previously infected, or is presently or was previously in contact with or among individuals infected with COVID-19, or are experiencing any of the signs and symptoms of COVID-19 or 
+* **any other status protected under applicable federal, state, or local laws.** 
 
 This policy applies to all terms and conditions of employment, including but not limited to, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, benefits, compensation and training. We seek to comply with all applicable federal, state and local laws related to discrimination and will not tolerate the interference with the ability of any of the Company’s employees to perform their job duties.   The Company makes decisions concerning employment based strictly on an individual’s qualifications and ability to perform the job under consideration, the comparative qualifications and abilities of other applicants or employees, and the individual’s past performance within the organization. 
 
