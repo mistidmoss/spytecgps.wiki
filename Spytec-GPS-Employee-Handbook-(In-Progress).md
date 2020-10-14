@@ -1,9 +1,9 @@
-Employee Handbook
+# Employee Handbook
 
-Spytec GPS, Inc.
+# Spytec GPS, Inc.
 
 
-A Guide for Our Employees
+## A Guide for Our Employees
 
 
 
@@ -197,10 +197,10 @@ Additional Policies	58
 Separation from Employment	58
 
 
-About this Handbook
+# About this Handbook
 This Employee Handbook (“Handbook”) is a compilation of personnel policies, practices and procedures currently in effect at Spytec GPS, Inc (“Company”).  The Handbook is designed to introduce you to our Company, familiarize you with Company policies, provide general guidelines on work rules, benefits and other issues related to your employment, and help answer many of the questions that may arise in connection with your employment.   This Employee Handbook is not a contract. Like most American companies, Spytec GPS, Inc generally does not offer individual employees formal employment contracts with the Company. This Handbook does not create a contract, express or implied, guaranteeing you any specific term of employment, nor does it obligate you to continue your employment for a specific period of time. The purpose of the Handbook is simply to provide you with a convenient explanation of present policies and practices at the Company. This Handbook is an overview or a guideline. It cannot cover every matter that might arise in the workplace. For this reason, specific questions regarding the applicability of a particular policy or practice should be addressed to the Human Resources Representative.  The Company reserves the right to modify any of our policies and procedures, including those covered in this Handbook, at any time. We will seek to notify you of such changes by email and/or other appropriate means. However, such a notice is not required for changes to be effective.
 
-About Spytec GPS
+# About Spytec GPS
 Mission
 We relentlessly pursue building the best location-based tools to provide peace of mind to our customers. Spytec GPS is focused on simplifying our customers’ lives by helping them keep track of what’s important to them, whether they’re a parent ensuring their child makes it safely to school or a global enterprise ensuring the security of its fleet.
 
@@ -232,7 +232,7 @@ Integrity - We act with integrity, doing the right thing even if that comes at a
 
 Flexibility - We meet our customers where their needs are. Whether this means designing a malleable architecture for our software to allow for developing novel, customized solutions or traveling across the country to consult prospective clients at their headquarters, our flexibility helps us better understand and serve our customers.
 
-General Employment Policies and Practices
+# General Employment Policies and Practices
 
 Equal Employment Opportunity
 The Company is an equal opportunity employer. We will extend equal opportunity to all individuals without regard to race, religion, color, sex (including pregnancy, sexual orientation and gender identity), national origin, disability, age, genetic information, employee’s or dependent’s reproductive or sexual decision health-making, hair/hairstyle or any other status protected under applicable federal, state, or local laws. Our policy reflects and affirms the Company’s commitment to the principles of fair employment and the elimination of all discriminatory practices. Details of our equal employment opportunity policies are further explained in Anti-Discrimination & Harassment below.
@@ -491,7 +491,7 @@ Company Sponsored Charitable Initiatives and Causes
 
 From time-to-time, the company may sponsor or lead initiatives by partnering with charities and promoting certain causes.  When this happens, employees are encouraged to participate on behalf of the company according to the guidelines provided by management.    Employees who assist with company sponsored initiatives will be compensated at their regular rate of pay for all time spent participating in approved fund-raising campaigns or volunteerism during normal work hours.
 
-Anti-Discrimination & Harassment
+# Anti-Discrimination & Harassment
 
 Discrimination Is Prohibited
 The Company is an equal opportunity employer and makes all employment decisions without regard to 
@@ -743,7 +743,7 @@ Your contribution to health insurance or other insurance premiums for yourself a
 Direct Deposit
 Your paycheck will be deposited directly into your bank account via Justoworks. Exceptions may be made as required by state law.
 
-Benefits
+# Benefits
 General
 The Company offers medical insurance to all eligible employees. Details of the plan(s) may be found in the benefit booklets. This Handbook does not constitute such a legal document. The Company offers medical coverage for eligible employees and their eligible dependents. Your Summary Plan Description (SPD) contains more details. In the event of any conflict between the information contained in this Handbook and in the Company’s SPDs, the SPDs shall govern. The plan(s) is subject to change at the Company’s discretion.
 
@@ -779,7 +779,7 @@ The Company offers a vision plan for eligible employees. Please refer to the vis
 Workers' Compensation Insurance
 To provide for payment of your medical expenses and for partial salary continuation in the event of a work-related accident or illness, you are covered by workers’ compensation insurance, provided by the Company and based on state regulations. The amount of benefits payable, as well as the duration of payments, depends upon the nature of your injury or illness. However, all medical expenses incurred in connection with an on-the-job injury or illness and partial salary payments are paid in accordance with applicable state law. If you are injured or become ill on the job, you must immediately report the injury or illness to the Employee Relations Department. This ensures that the Company can help you obtain appropriate medical treatment. Your failure to follow this procedure may delay your benefits or may even jeopardize your receipt of benefits. Questions regarding workers’ compensation insurance should be directed to the Employee Relations Department.
 
-Other Benefits
+# Other Benefits
 Profit-Sharing and Defined Benefits
 The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or Summary Plan Description on the Human Resources Wiki page for additional details.
 Fitness Allowance
@@ -835,7 +835,7 @@ Eligible employees must request reimbursement by submitting receipts to substant
 Travel, Lodging, and Entertainment
 For information on business travel-related expenditures, mileage reimbursement and other expenses and reimbursements, please reference Spytec GPS’s Expense Policy.
 
-Holidays, Vacation and Other Leave
+# Holidays, Vacation and Other Leave
 
 Religious Observance
 Federal and state equal opportunity laws generally require employers to reasonably accommodate the sincerely held religious beliefs of employees, but do not require them to provide paid leave. The Company respects your religious beliefs, however, and therefore, will provide one (1) day of paid leave to employees who, for religious reasons, must be away from the office on days of normal operation. Employees who require additional time off may use paid time off (PTO). This leave must be requested through the department manager two weeks prior to the event.
@@ -1061,7 +1061,9 @@ Appearance as a Witness
 An employee called to appear as a witness will be permitted time off to appear, but without pay. Employees will be permitted to use accrued paid time off (PTO) when appearing as witnesses.
 Bereavement 
 All employees are eligible for up to 3 additional days of paid bereavement for the death of a close relative. For the purposes of this policy, a close relative is a spouse, parent, sibling, grandparent, child, cousin and aunt or uncle (includes stepparents, stepchildren and  step siblings).
-Additional Policies 
+
+
+# Additional Policies 
 
 Separation from Employment 
 Voluntary Separations:
