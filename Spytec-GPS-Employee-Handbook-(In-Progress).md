@@ -94,40 +94,40 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact the Local Police Department](#contact-the-local-police-department)  
 
 **Compensation**  
-&nbsp;&nbsp;Equal Pay  
-&nbsp;&nbsp;Payroll Practices  
-&nbsp;&nbsp;Pay Increases  
-&nbsp;&nbsp;Salary Deductions and Withholding  
-&nbsp;&nbsp;&nbsp;&nbsp;Taxes  
-&nbsp;&nbsp;&nbsp;&nbsp;Insurance  
-&nbsp;&nbsp;Direct Deposit  
+&nbsp;&nbsp;[Equal Pay](#equal-pay)  
+&nbsp;&nbsp;[Payroll Practices](#payroll-practices)  
+&nbsp;&nbsp;[Pay Increases](#pay-increases)  
+&nbsp;&nbsp;[Salary Deductions and Withholding](#salary-deductions-and-withholding)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Taxes](#taxes)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Insurance](#insurance)  
+&nbsp;&nbsp;[Direct Deposit](#direct-deposit)  
 
 **Benefits**  
-&nbsp;&nbsp;General  
-&nbsp;&nbsp;Employee Contributions  
-&nbsp;&nbsp;Late Applicants  
-&nbsp;&nbsp;Medical Insurance  
-&nbsp;&nbsp;Open Enrollment  
-&nbsp;&nbsp;Special Enrollment  
-&nbsp;&nbsp;Continuation of Health Coverage  
-&nbsp;&nbsp;Health Care Flexible Spending Account (FSA)  
-&nbsp;&nbsp;Dental Insurance  
-&nbsp;&nbsp;Vision Insurance  
-&nbsp;&nbsp;Workers' Compensation Insurance  
-&nbsp;&nbsp;Other Benefits  
-&nbsp;&nbsp;Profit-Sharing and Defined Benefits  
-&nbsp;&nbsp;Fitness Allowance  
-&nbsp;&nbsp;&nbsp;&nbsp;Tax Treatment  
+&nbsp;&nbsp;[General](#general)  
+&nbsp;&nbsp;[Employee Contributions](#employee-contributions)  
+&nbsp;&nbsp;[Late Applicants](#late-applicants)  
+&nbsp;&nbsp;[Medical Insurance](#medical-insurance)  
+&nbsp;&nbsp;[Open Enrollment](#open-enrollment)  
+&nbsp;&nbsp;[Special Enrollment](#special-enrollment)  
+&nbsp;&nbsp;[Continuation of Health Coverage](#continuation-of-health-coverage)  
+&nbsp;&nbsp;[Health Care Flexible Spending Account (FSA)](#health-care-flexible-spending-account-fsa)  
+&nbsp;&nbsp;[Dental Insurance](#dental-insurance)  
+&nbsp;&nbsp;[Vision Insurance](#vision-insurance)  
+&nbsp;&nbsp;[Workers' Compensation Insurance](#workers-compensation-insurance)  
+&nbsp;&nbsp;[Other Benefits](#other-benefits)  
+&nbsp;&nbsp;[Profit-Sharing and Defined Benefits](#profit-sharing-and-defined-benefits)  
+&nbsp;&nbsp;[Fitness Allowance](#fitness-allowance)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Tax Treatment](#tax-treatment)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Approval and Payment Process](#approval-and-payment-process)  
+&nbsp;&nbsp;[Charitable Gift Matching](#charitable-gift-matching)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Approval Process](#approval-process)  
+&nbsp;&nbsp;[Educational Assistance Program](#educational-assistance-program)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Qualified Education Expense Criteria](#qualified-education-expense-criteria)  
 &nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
-&nbsp;&nbsp;Charitable Gift Matching  
-&nbsp;&nbsp;&nbsp;&nbsp;Approval Process  
-&nbsp;&nbsp;Educational Assistance Program  
-&nbsp;&nbsp;&nbsp;&nbsp;Qualified Education Expense Criteria  
-&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
-&nbsp;&nbsp;Coworking Stipend  
-&nbsp;&nbsp;&nbsp;&nbsp;Eligible Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
-&nbsp;&nbsp;Travel, Lodging, and Entertainment  
+&nbsp;&nbsp;[Coworking Stipend](#coworking-stipend)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Eligible Employees](#eligible-employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Approval and Payment Process](#approval-and-payment-process)  
+&nbsp;&nbsp;[Travel, Lodging, and Entertainment](#travel-lodging-and-entertainment)  
 
 **Holidays, Vacation and Other Leave**  
 &nbsp;&nbsp;Religious Observance  
@@ -712,7 +712,7 @@ California-based employees have the right to file a complaint with the Californi
  
 Employees working in other states should consult their state’s department of labor’s website for more information on how to report unlawful harassment to the state.
 
-####Contact the Local Police Department 
+#### Contact the Local Police Department 
  
 If the harassment involves unwanted physical touching, coerced physical confinement or coerced sex acts, the conduct may constitute a crime. Contact the local authorities by calling 911.
 
