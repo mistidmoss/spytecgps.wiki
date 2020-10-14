@@ -220,7 +220,7 @@ Spytec GPS seeks to hire the highest caliber candidates for our open positions. 
 ### Employee Referral Program
 At Spytec GPS, our greatest asset is our incredible team.   As we continue to grow, we want to ensure that we hire the best talent that will enhance and align with our culture and vision. We know you know great people, and we want to partner with you to help us find the best candidates for our open positions.
 
-If you know someone who would be a good addition to our team and they meet the qualifications of one of our open positions, you may be eligible to receive a referral reward if they are hired. Please see the specific program eligibility, reward amount and instructions Instructions found on the HR Wiki page here: Employee Referral Program Policy and Employee Referral Program Instructions.
+If you know someone who would be a good addition to our team and they meet the qualifications of one of our [open positions](https://apply.workable.com/spytecgps/), you may be eligible to receive a referral reward if they are hired. Please see the specific program eligibility, reward amount and instructions Instructions found on the HR Wiki page here: [Employee Referral Program Policy](https://docs.google.com/document/d/14YAndBM5NTGl3svj7eWpqMxJ2bJot5mzhPToBuZqNjY/edit) and [Employee Referral Program Instructions](https://docs.google.com/document/d/1lktTlb8IZAe6QPvxN51lPiO1Fxe1PTbA1KkQw-gx4cE/edit?usp=sharing).
 
 ## _Employment Classifications_
 The following terms will be used to describe employment classifications and status:
@@ -254,29 +254,29 @@ Spytec GPS seeks to promote an environment characterized by mutual respect that 
 
 Examples of ethical behavior include, but are not limited to:
 
-Telling on yourself promptly when you make a mistake;
+* Telling on yourself promptly when you make a mistake;
 
-Supporting and encouraging your coworkers;
+* Supporting and encouraging your coworkers;
 
-Reporting any known or observed policy violations to your supervisor immediately;
+* Reporting any known or observed policy violations to your supervisor immediately;
 
-Adhering to the company’s attendance policy;
+* Adhering to the company’s attendance policy;
 
-Working directly with a coworker to politely resolve a misunderstanding or conflict with the coworker;
+* Working directly with a coworker to politely resolve a misunderstanding or conflict with the coworker;
 
-Accurately recording all hours worked;
+* Accurately recording all hours worked;
 
-Accurately and honestly completing paperwork, applications, online forms, etc. 
+* Accurately and honestly completing paperwork, applications, online forms, etc. 
 
-Disclosing any potential conflicts of interest (e.g. ownership, employment or stock in a competing company, family relationship with a vendor, etc.)
+* Disclosing any potential conflicts of interest (e.g. ownership, employment or stock in a competing company, family relationship with a vendor, etc.)
 
-Honestly answering any lawful questions and complying with all lawful requests made by your supervisor or management;
+* Honestly answering any lawful questions and complying with all lawful requests made by your supervisor or management;
 
-Reporting any known or observed safety hazard or employee injury immediately (or as soon as is safely possible);
+* Reporting any known or observed safety hazard or employee injury immediately (or as soon as is safely possible);
 
-Doing your part to ensure the workplace is free from harassment by refraining from inappropriate or discriminatory behavior;
+* Doing your part to ensure the workplace is free from harassment by refraining from inappropriate or discriminatory behavior;
 
- Conducting yourself in a manner that does not violate any laws, regulations or company policies.
+* Conducting yourself in a manner that does not violate any laws, regulations or company policies.
 
 Failure to adhere to the above standards or to any part of this handbook will be considered a violation of this policy..
 
@@ -315,24 +315,25 @@ Injuries sustained while teleworking must still be reported to Human Resources i
 ## _Overtime Hours_
 Overtime is paid to non-exempt, hourly employees at 1 ½ times employees’ regular rate of pay for any hours worked over 40 in a workweek. The workweek for payroll purposes runs from Saturday to Friday. All hours worked over 40 hours from Saturday to Friday will be paid at 1 ½ your regular rate of pay. 
 
-Only hours worked count towards overtime hours. Holiday pay, PTO, jury duty, bereavement or any other type of paid time that are not hours worked are not counted in overtime calculations. Paid breaks 20 minutes or less in length (e.g. two 15 minute stretch breaks) are considered compensable work time and that time is included when calculating overtime. 
+Only hours **worked** count towards overtime hours. Holiday pay, PTO, jury duty, bereavement or any other type of paid time that are not hours worked are not counted in overtime calculations. Paid breaks 20 minutes or less in length (e.g. two 15 minute stretch breaks) are considered compensable work time and that time is included when calculating overtime. 
 
 All overtime must be approved in advance by your supervisor before it is worked. This approval should be in writing (e.g. Slack or email) and not just verbal. If there is an urgent work issue that must be addressed that results in overtime, you must let your supervisor know as soon as possible. Failure to get proper approval prior to working overtime may result in disciplinary action.  
 
 ## _Meal and Rest Periods_
-All employees (exempt and non-exempt) are required to take a meal break of at least 30 minutes around noontime. If you work outside of normal business hours or perform shift work, contact your Human Resources Representative for your specific meal break requirements. Employees may not choose to opt out of their required meal breaks. Additional rest periods may be permitted at the discretion of your direct supervisor. Non-exempt employees are required to clock in and out from all meal and rest period breaks via the time and attendance app, TSheets.
+All employees (exempt and non-exempt) are required to take a meal break of at least 30 minutes around noontime. If you work outside of normal business hours or perform shift work, contact your Human Resources Representative for your specific meal break requirements. Employees may not choose to opt out of their required meal breaks. Additional rest periods may be permitted at the discretion of your direct supervisor. Non-exempt employees are required to clock in and out from all meal and rest period breaks via the time and attendance app, [TSheets](https://www.tsheets.com/).
  
 ## _Attendance and Punctuality_
 It is important for you to report to work on time and to avoid unnecessary absences. The Company recognizes that illness or other circumstances beyond your control may cause you to be absent from work from time to time. However, frequent absenteeism or tardiness may result in disciplinary action up to and including discharge. Excessive absenteeism or frequent tardiness puts an unnecessary strain on your co-workers and can have a negative impact on the success of the Company.  You are expected to report to work when scheduled. 
 
-Whenever you know in advance that you are going to be absent, you should
-notify your immediate supervisor or the designated manager,
-submit a time off request through the Company’s Payroll/benefits system, Justworks,
-make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable, and
-review your work calendar and cancel or reschedule any meetings that were planned for the day(s) of your absence.  
-If your absence is unexpected, you should 
-attempt to reach your immediate supervisor as soon as possible, but in no event later than one hour before you are due at work.
-In the event your immediate supervisor is unavailable, you must speak with a manager. 
+Whenever you know in advance that you are going to be absent, you should:
+* notify your immediate supervisor or the designated manager,
+* submit a time off request through the Company’s Payroll/benefits system, [Justworks](https://secure.justworks.com),
+* make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable, and
+* review your work calendar and cancel or reschedule any meetings that were planned for the day(s) of your absence.  
+
+If your absence is unexpected, you should: 
+* attempt to reach your immediate supervisor as soon as possible, but in no event later than one hour before you are due at work.
+** In the event your immediate supervisor is unavailable, you must speak with a manager. 
 If you must leave a voicemail, you must provide a number where your supervisor may reach you if need be. 
 If possible, you should also still
 make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable and
