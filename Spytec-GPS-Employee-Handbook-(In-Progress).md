@@ -14,7 +14,7 @@ Last Updated on October 8, 2020
 ### Table of Contents
 
 About this Handbook  
-**_About Spytec GPS_ **
+**_About Spytec GPS_**  
 &nbsp;&nbsp;&nbsp;&nbsp;_Mission_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Purpose_  
 &nbsp;&nbsp;&nbsp;&nbsp;_Our Story_  
