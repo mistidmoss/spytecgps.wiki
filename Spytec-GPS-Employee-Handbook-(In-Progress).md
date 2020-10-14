@@ -215,7 +215,7 @@ We also need to explain that...
 Spytec GPS seeks to hire the highest caliber candidates for our open positions. The Company’s primary goal when recruiting new employees is to fill vacancies with persons who have the best available knowledge, skills, abilities or experience needed to perform the work. Decisions regarding the recruitment, selection and placement of employees are made on the basis of job-related criteria and business needs. 
 
 ### Internal Applicants
- Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our [career page](#https://apply.workable.com/spytecgps/), and to let their supervisors know that they have applied.
+ Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our [career page](https://apply.workable.com/spytecgps/), and to let their supervisors know that they have applied.
 
 ### Employee Referral Program
 At Spytec GPS, our greatest asset is our incredible team.   As we continue to grow, we want to ensure that we hire the best talent that will enhance and align with our culture and vision. We know you know great people, and we want to partner with you to help us find the best candidates for our open positions.
