@@ -15,11 +15,11 @@ Last Updated on October 8, 2020
 
 [About this Handbook](#about-this-handbook)  
 [**_About Spytec GPS_**](#about-spytec-gps)  
-&nbsp;&nbsp;[_Mission_](#mission)  
-&nbsp;&nbsp;[_Purpose_](#purpose)  
-&nbsp;&nbsp;[_Our Story_](#our-story)  
-&nbsp;&nbsp;[_Vision_](#vision)  
-&nbsp;&nbsp;[_Values_](#values)  
+&emsp;[_Mission_](#mission)  
+&emsp;[_Purpose_](#purpose)  
+&emsp;[_Our Story_](#our-story)  
+&emsp;[_Vision_](#vision)  
+&emsp;[_Values_](#values)  
 
 [**_General Employment Policies and Practices_**](#general-employment-policies-and-practices)  
 &nbsp;&nbsp;[Equal Employment Opportunity](#equal-employment-opportunity)  
