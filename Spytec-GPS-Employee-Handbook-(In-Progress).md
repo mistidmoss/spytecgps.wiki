@@ -118,7 +118,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Profit-Sharing and Defined Benefits](#profit-sharing-and-defined-benefits)  
 &nbsp;&nbsp;[Fitness Allowance](#fitness-allowance)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Tax Treatment](#tax-treatment)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Approval and Payment Process](#approval-and-payment-process)  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process 
 &nbsp;&nbsp;[Charitable Gift Matching](#charitable-gift-matching)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Approval Process](#approval-process)  
 &nbsp;&nbsp;[Educational Assistance Program](#educational-assistance-program)  
@@ -126,29 +126,29 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
 &nbsp;&nbsp;[Coworking Stipend](#coworking-stipend)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Eligible Employees](#eligible-employees)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Approval and Payment Process](#approval-and-payment-process)  
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
 &nbsp;&nbsp;[Travel, Lodging, and Entertainment](#travel-lodging-and-entertainment)  
 
-**Holidays, Vacation and Other Leave**  
-&nbsp;&nbsp;Religious Observance  
-&nbsp;&nbsp;Holiday Pay  
-&nbsp;&nbsp;Paid Time Off (PTO)  
-&nbsp;&nbsp;Family and Medical Leave (FMLA)  
-&nbsp;&nbsp;State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California &nbsp;&nbsp;Employees Only)  
-&nbsp;&nbsp;&nbsp;&nbsp;How Paid Family Leave Is Funded  
+[**Holidays, Vacation and Other Leave**](#holidays-vacation-and-other-leave)  
+&nbsp;&nbsp;[Religious Observance](#religious-observance)  
+&nbsp;&nbsp;[Holiday Pay](#holiday-pay)  
+&nbsp;&nbsp;[Paid Time Off (PTO)](#paid-time-off-pto)  
+&nbsp;&nbsp;[Family and Medical Leave (FMLA)](#family-and-medical-leave-fmla)  
+&nbsp;&nbsp;[State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)](#state-mandated-paid-family-leave-and-other-unpaid-family-care-medical-and-military-family-leave-new-york-and-california-employees-only)  
+&nbsp;&nbsp;&nbsp;&nbsp;[How Paid Family Leave Is Funded](#how-paid-family-leave-is-funded)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Requesting Leave  
-&nbsp;&nbsp;&nbsp;&nbsp;Eligibility  
+&nbsp;&nbsp;&nbsp;&nbsp;[Requesting Leave](#requesting-leave)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Eligibility](#eligibility)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Entitlement  
+&nbsp;&nbsp;&nbsp;&nbsp;[Entitlement](#entitlement)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Permissible Uses  
+&nbsp;&nbsp;&nbsp;&nbsp;[Permissible Uses](#permissible-uses)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Substitution of Paid Leave  
-&nbsp;&nbsp;&nbsp;&nbsp;Amount of Leave  
+&nbsp;&nbsp;&nbsp;&nbsp;[Substitution of Paid Leave](#substitution-of-paid-leave)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Amount of Leave](#amount-of-leave)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;Effect on Pay  
