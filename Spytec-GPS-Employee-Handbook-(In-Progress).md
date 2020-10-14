@@ -25,7 +25,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Equal Employment Opportunity](#equal-employment-opportunity)  
 &nbsp;&nbsp;[Your Employment Relationship with the Company](#your-employment-relationship-with-the-company)  
 &nbsp;&nbsp;[Recruitment and Hiring](#recruitment-and-hiring)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Employee Referral Program](#employee-referral-program)  
+&nbsp;&nbsp;&nbsp;&nbsp;[_Employee Referral Program_](#employee-referral-program)  
 &nbsp;&nbsp;[Employment Classifications](#employment-classifications)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Exempt Employees](#exempt-employees)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Non-Exempt Employees](#non-exempt-employees)  
