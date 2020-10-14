@@ -333,7 +333,7 @@ Whenever you know in advance that you are going to be absent, you should:
 
 If your absence is unexpected, you should: 
 * attempt to reach your immediate supervisor as soon as possible, but in no event later than one hour before you are due at work.
-** In the event your immediate supervisor is unavailable, you must speak with a manager. 
+- In the event your immediate supervisor is unavailable, you must speak with a manager. 
 If you must leave a voicemail, you must provide a number where your supervisor may reach you if need be. 
 If possible, you should also still
 make sure your out of the office (OOO) Slack and email notifications are turned on, if applicable and
