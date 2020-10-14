@@ -15,11 +15,11 @@ Last Updated on October 8, 2020
 
 About this Handbook  
 About Spytec GPS  
-Mission  
-Purpose  
-Our Story  
-Vision  
-Values  
+  Mission  
+  Purpose  
+  Our Story  
+  Vision  
+  Values  
 General Employment Policies and Practices  
 Equal Employment Opportunity  
 Your Employment Relationship with the Company  
