@@ -85,13 +85,13 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Examples of sexual harassment](#examples-of-sexual-harassment)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Retaliation](#retaliation)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Reporting Sexual Harassment](#reporting-sexual-harassment)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supervisory Responsibilities](#supervisor-responsibilities)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supervisory Responsibilities](#supervisory-responsibilities)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Complaint and Investigation of Sexual Harassment](#complaint-and-investigation-of-sexual-harassment)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Legal Protections and External Remedies](#legal-protections-and-remedies)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Legal Protections and External Remedies](#legal-protections-and-external-remedies)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Civil Rights Act of 1964](#civil-rights-act-of-1964)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NY State Human Rights Law (New York Employees)](#ny-state-human-rights-law)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NY State Human Rights Law (New York Employees)](#ny-state-human-rights-law-new-york-employees)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Local Protections](#local-protections)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact the Local Police Department](#contact-the-local-police)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact the Local Police Department](#contact-the-local-police-department)  
 
 **Compensation**  
 &nbsp;&nbsp;Equal Pay  
