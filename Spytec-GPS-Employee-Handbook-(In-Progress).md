@@ -313,23 +313,23 @@ Doing your part to ensure the workplace is free from harassment by refraining fr
 
 Failure to adhere to the above standards or to any part of this handbook will be considered a violation of this policy..
 
-Serious Misconduct
+### Serious Misconduct
 Certain ethical violations are considered serious misconduct that may result in immediate termination of employment. Serious misconduct includes but is not limited to: Theft, assault, harassment, dishonesty, fraud, falsifying time records, destroying company property or deliberately causing financial harm to the company or a customer of the company.
 
 
 
 ## _Hours of Work_
-General
+### General
 The workweek is generally from Monday through Friday, with employees working within normal operating hours of 9:00 AM to 7:00 PM, with a reasonable break time for lunch. 
 
-Customer Support
+### Customer Support
 The Customer Support team operates in a 24 X 7 call center environment. The workweek for the Customer Support team is based upon each team member’s individual schedule. While we strive to provide team members with their ideal shifts, schedules are subject change based upon business needs.
 
 ## _Flex Time_
-General
+### General
 The Company recognizes that many employees need flexibility in work schedules in order to meet child care and other needs. Core business hours are between 9:00 AM and 7:00 PM and all employees should be at work within those hours. Depending on the nature of your position, you may be required to work specific times (e.g. 9:00 AM-6:00 PM). Some employees may be approved to have flex time, where they are permitted to work any 8 hours as long as the 8 hours overlap most of the normal business hours (e.g. 8:00AM-5:00PM or 10:00AM-7:00PM). Approval of flex time will be at management’s discretion.  
 
-Customer Support
+### Customer Support
 Due to the nature of our business and the needs of our customers, Customer Support team members are not eligible for flex time. We will, however, make efforts to accommodate team members’ requests for schedule changes wherever possible.  
 
 ## _Telecommuting_
@@ -374,7 +374,7 @@ For unexpected absences, you must still submit your time off request through Jus
 
 Please note that some, but not all, absences are compensated under the Company’s leave and benefits policies.  You are expected to be at your workstation at the beginning of each business day. If you are delayed, you must call your immediate supervisor to state the reason for the delay. As with absences, you must make every effort to speak directly with a manager. Due to the extreme strain that tardies, unapproved early departures and unapproved absences place on the business, repeated offences may result in termination of employment.
 
-Customer Support Team Attendance
+### Customer Support Team Attendance
 Our Customer Support team has a separate attendance policy, which is detailed below.
 Adherence to all scheduled days & shifts is a critical component to delivering a WOW customer experience. Each absence, tardiness, or incomplete shift results in a customer who has to wait longer for a resolution to their problem and the burden of additional workload is absorbed by the other members of the team. Simply put, maintaining sound attendance practices results in a win for the business, our agents, and most importantly, the customers. 
 
@@ -440,23 +440,32 @@ At Spytec GPS we value open communication and two-way feedback. It is important 
 
 ## _Internet Access_
 Access to the Internet is given principally for work-related activities or approved educational / training activities. Incidental and occasional personal use and study use is permitted. This privilege should not be abused and must not affect the employee’s performance of employment-related activities.
-Right to Monitor
+### Right to Monitor
 The Company email and Internet system is at all times the property of the Company. By accessing the Internet, Intranet and electronic mail services through facilities provided by the Company, you acknowledge that the Company (by itself or through its Internet Service Provider) may from time to time monitor, log and gather statistics on employee Internet activity and may examine all individual connections and communications. Please note that the Company uses email filters to block spam and computer viruses. These filters may from time to time block legitimate email messages. If required for your access level or job role, you must only access company information via the designated company VPN. 
-Responsibilities and Obligations
+
+### Responsibilities and Obligations
 Employees may not access, download or distribute material that is illegal, or which others may find offensive or objectionable, such as material that is pornographic, discriminatory, harassing, or an incitement to violence.   You must respect and comply with copyright laws and intellectual property rights of both the Company and other parties at all times. When using web-based sources, you must provide appropriate attribution and citation of information to the websites. Software must not be downloaded from the Internet without the prior approval of qualified persons within the Company. Employees must follow IT’s policy on only maintaining their passwords via 1Password, the company’s designated password management tool.
-Violation of this Policy 
+
+### Violation of this Policy 
 In all circumstances, use of Internet access and email systems must be consistent with the law and Company policies. Violation of this policy is a serious offense and, subject to the requirements of the law, may result in a range of sanctions, from restriction of access to electronic communication facilities to disciplinary action, up to and including termination. 
 
 ## _Email_
-The email system is the property of the Company. All emails are archived on the server in accordance with our records retention policy, and all emails are subject to review by the Company. You may make limited use of our email system for personal business matters, so long as such use is kept to a minimum and does not interfere with your work.   The Company email system is Company property, and as such, is subject to monitoring. System monitoring is done for your protection and the protection of the rights or property of the provider of these services. Please consider this when conducting personal business using Company hardware and software.   Electronic mail is like any other form of Company communication, and may not be used for harassment or other unlawful purposes. Your email account is a Company-provided privilege, and is Company property. Remember that when you send email from the Company domain, you represent the Company whether your message is business-related or personal.  
-Confidentiality of Electronic Mail
+The email system is the property of the Company. All emails are archived on the server in accordance with our records retention policy, and all emails are subject to review by the Company. You may make limited use of our email system for personal business matters, so long as such use is kept to a minimum and does not interfere with your work.   The Company email system is Company property, and as such, is subject to monitoring. System monitoring is done for your protection and the protection of the rights or property of the provider of these services. Please consider this when conducting personal business using Company hardware and software.   Electronic mail is like any other form of Company communication, and may not be used for harassment or other unlawful purposes. Your email account is a Company-provided privilege, and is Company property. Remember that when you send email from the Company domain, you represent the Company whether your message is business-related or personal. 
+ 
+### Confidentiality of Electronic Mail
 As noted above, electronic mail is subject at all times to monitoring, and the release of specific information is subject to applicable laws and Company rules, policies and procedures on confidentiality. Existing rules, policies and procedures governing the sharing of confidential information also apply to the sharing of information via commercial software. 
 
 ## _Social Media_
 The term “social media” includes all means of communicating or posting information or content of any sort on the Internet, including to your own or someone else’s web log or blog, journal or diary, personal website, social networking or affinity website, web bulletin board, or a chat room, whether or not associated or affiliated with the Company, as well as any other form of electronic communication. The same principles and guidelines found in the Company rules, policies and procedures apply to an employee’s social media activities online.   Any conduct that adversely affects an employee’s job performance or the performance of fellow employees, or otherwise adversely affects the Company’s legitimate business interests, may result in disciplinary action, up to and including termination. Similarly, inappropriate postings, including but not limited to discriminatory remarks, harassment and threats of violence or similar inappropriate or unlawful conduct will not be tolerated and may result in disciplinary action, up to and including termination. However, this restriction will not apply to any postings made in the exercise of any rights granted to an employee by federal law.
 
 ## _Employee Privacy_
-In this age of the Internet where privacy has become an increasing concern, we take your privacy very seriously. The privacy and security of your personal data (the “Personal Information”) which we collect from you is important to us. It is equally important that you understand how we handle this data. The Company will not knowingly collect or use Personal Information in any manner not consistent with this policy, as it may be amended from time to time, and applicable laws.  Collection of Information In the course of conducting our business and complying with federal, state, and local government regulations governing such matters as employment, tax, insurance, etc., we must collect Personal Information from you. The nature of the information collected varies somewhat for each employee, depending on your employment responsibilities, the location of the facility where you work, and other factors. We collect Personal Information from you solely for business purposes, including those related directly to your employment with the Company, and those required by governmental agencies.  Use of the Information Collected The primary purposes for collection, storage and/or use of your Personal Information include, but are not limited to:  
+In this age of the Internet where privacy has become an increasing concern, we take your privacy very seriously. The privacy and security of your personal data (the “Personal Information”) which we collect from you is important to us. It is equally important that you understand how we handle this data. The Company will not knowingly collect or use Personal Information in any manner not consistent with this policy, as it may be amended from time to time, and applicable laws.
+
+###   Collection of Information
+ In the course of conducting our business and complying with federal, state, and local government regulations governing such matters as employment, tax, insurance, etc., we must collect Personal Information from you. The nature of the information collected varies somewhat for each employee, depending on your employment responsibilities, the location of the facility where you work, and other factors. We collect Personal Information from you solely for business purposes, including those related directly to your employment with the Company, and those required by governmental agencies.
+
+###   Use of the Information Collected
+ The primary purposes for collection, storage and/or use of your Personal Information include, but are not limited to:  
 Human Resources Management. We collect, store, analyze, and share (internally) Personal Information in order to attract, retain, and motivate a highly qualified workforce. This includes recruiting, compensation planning, succession planning, reorganization needs, performance assessment, training, employee benefit administration, compliance with applicable legal requirements, and communication with employees and/or their representatives. 
 
 Business Processes and Management. Personal Information is used to run our business operations including, for example,  scheduling work assignments, managing Company assets, reporting and/releasing public data (e.g., annual reports, etc.); and populating employee directories. Information may also be used to comply with government regulation.
@@ -464,7 +473,12 @@ Business Processes and Management. Personal Information is used to run our busin
 Safety and Security Management. We use such Personal Information as appropriate to ensure the safety and protection of employees, assets, resources, and communities. 
 
 Communication and Identification. We use your Personal Information to identify you and to communicate with you.
- Limited Disclosure The Company acts to protect your Personal Information and ensure that unauthorized individuals do not have access to such information by using security measures to protect Personal Information. We will not knowingly disclose, sell, or otherwise distribute your Personal Information to any third party without your knowledge and, where appropriate, your express written permission, except where disclosure is reasonably necessary to comply with the law.  Security of Personal Information We employ reasonable security measures and technologies, such as password protection, two-factor authentication, encryption, physical locks, etc., to protect the confidentiality of your Personal Information. Only authorized employees have access to Personal Information. If you are an employee with such authorization it is imperative that you take the appropriate safeguards to protect such information. Paper and other hard copy containing Personal Information (or any other confidential information) should be secured in a locked location when not in use. Computers and other access points should be secured when not in use by logging out or locking. Passwords and user IDs should be guarded and not shared. When no longer necessary for business purposes, paper and hard copies should be immediately destroyed using paper shredders or similar devices. Do not leave copies in unsecured locations waiting to be shredded or otherwise destroyed. Do not make or distribute unauthorized copies of documents or other tangible medium containing Personal Information. Electronic files containing Personal Information should only be stored on secure computers and cloud applications and not copied or otherwise shared with unauthorized individuals within or outside of the Company.  The Company will make reasonable efforts to secure Personal Information stored or transmitted electronically from hackers or other persons who are not authorized to access such information.  Any violation or potential violation of this policy should be reported to your immediate supervisor, designated manager, or the Employee Relations Department. The failure by any employee to follow these privacy policies may result in discipline up to and including discharge of the employee. Any questions or suggestions regarding this policy may also be directed to your immediate supervisor, designated manager, or the Employee Relations Department.
+
+###  Limited Disclosure
+ The Company acts to protect your Personal Information and ensure that unauthorized individuals do not have access to such information by using security measures to protect Personal Information. We will not knowingly disclose, sell, or otherwise distribute your Personal Information to any third party without your knowledge and, where appropriate, your express written permission, except where disclosure is reasonably necessary to comply with the law.  
+
+### Security of Personal Information
+ We employ reasonable security measures and technologies, such as password protection, two-factor authentication, encryption, physical locks, etc., to protect the confidentiality of your Personal Information. Only authorized employees have access to Personal Information. If you are an employee with such authorization it is imperative that you take the appropriate safeguards to protect such information. Paper and other hard copy containing Personal Information (or any other confidential information) should be secured in a locked location when not in use. Computers and other access points should be secured when not in use by logging out or locking. Passwords and user IDs should be guarded and not shared. When no longer necessary for business purposes, paper and hard copies should be immediately destroyed using paper shredders or similar devices. Do not leave copies in unsecured locations waiting to be shredded or otherwise destroyed. Do not make or distribute unauthorized copies of documents or other tangible medium containing Personal Information. Electronic files containing Personal Information should only be stored on secure computers and cloud applications and not copied or otherwise shared with unauthorized individuals within or outside of the Company.  The Company will make reasonable efforts to secure Personal Information stored or transmitted electronically from hackers or other persons who are not authorized to access such information.  Any violation or potential violation of this policy should be reported to your immediate supervisor, designated manager, or the Employee Relations Department. The failure by any employee to follow these privacy policies may result in discipline up to and including discharge of the employee. Any questions or suggestions regarding this policy may also be directed to your immediate supervisor, designated manager, or the Employee Relations Department.
 
 ## _Internet Phones and Cell Phones_
 Access to the Company internet phone system is given principally for work-related activities or approved educational / training activities. Incidental and occasional personal use is permitted. This privilege should not be abused and must not affect the employee’s performance of employment-related activities.  Internet phone usage should be based upon cost-effective practices that support the Company’s mission and should comply with applicable rules and regulations.  Not all job roles are permitted to be in possession of personal devices, including cell phones while performing their job duties (e.g. Customer Service team members). Other employees should use common sense and their best judgment when making or receiving personal cellular phone calls at work. To the extent possible, employees should make personal cell phone calls during their breaks or lunch times. The use of cameras on cell phones during work hours is prohibited to protect the privacy of the Company as well as of fellow employees. However, this restriction will not apply to any recordings made in the exercise of any rights granted to an employee by federal law.  The Company’s internet phone system is at all times the property of the Company. By accessing the phone system through facilities provided by the Company, you acknowledge that the Company has the right to monitor its phone system from time to time to ensure that employees are using the system for its intended purposes.   The Company prohibits the use of hand-held cellular devices while driving. Employees are strongly encouraged to use a hands-free cellular device while driving, should the use become a necessity in the course of employment. Sending and/or receiving text messages is expressly prohibited while operating any vehicle.
@@ -476,8 +490,9 @@ In order to provide a safe and comfortable working environment for all employees
 The Company recognizes alcohol and drug abuse as potential health, safety and security problems. The Company expects all employees to assist in maintaining a work environment free from the effects of alcohol, drugs or other intoxicating substances. Compliance with this Drug-Free Workplace policy is made a condition of employment, and violations of the policy may lead to discipline and/or discharge.  All employees are prohibited from engaging in the unlawful manufacture, possession, use, distribution or purchase of illicit drugs, alcohol or other intoxicants, as well as the misuse of prescription drugs on Company premises or at any time and any place during working hours. While we cannot control your behavior off the premises on your own time, we certainly encourage you to behave responsibly and appropriately at all times.  All employees are required to report to their jobs in appropriate mental and physical condition, ready to work.   Substance abuse is an illness that can be treated. Employees who have an alcohol or drug abuse problem are encouraged to seek appropriate professional assistance. You may inform your immediate supervisor, designated manager, or the Human Resources Representative for assistance in seeking help to address substance abuse, who can also help you determine coverage available under the Company’s medical insurance plan.    When work performance is impaired, admission to or use of a treatment or other program does not preclude appropriate action by the Company.  Any violator of this Drug-Free Workplace policy will be subject to disciplinary action up to and including termination of employment.
 
 ## _Safety and Accident Rules_
-Spytec complies with all federal, state and local laws regarding maintaining a safe work environment for our employees. Safety is a joint venture at the Company. We provide a clean, hazard-free, healthy, safe environment in which to work and make every effort to comply with all relevant federal, state and local occupational health and safety laws, including the federal Occupational Safety and Health Act. As an employee, you have a duty to comply with the safety rules of the Company, and you are expected to take an active part in maintaining this hazard-free environment. You should observe all posted safety rules, adhere to all safety instructions provided by your supervisor and use safety equipment where required. Your workspace should be kept neat, clean and orderly. You are required to report any accidents or injuries – including any breaches of safety – and to promptly report any unsafe equipment, working condition, process or procedure to a supervisor. In addition, if you become ill or get hurt while at work, you must notify your manager immediately. Failure to do so may result in a loss of benefits under the state workers’ compensation law.   Failure to abide by the Company’s safety and accident rules may result in disciplinary action, up to and including termination.  
-Workplace Violence Prevention Policy
+Spytec complies with all federal, state and local laws regarding maintaining a safe work environment for our employees. Safety is a joint venture at the Company. We provide a clean, hazard-free, healthy, safe environment in which to work and make every effort to comply with all relevant federal, state and local occupational health and safety laws, including the federal Occupational Safety and Health Act. As an employee, you have a duty to comply with the safety rules of the Company, and you are expected to take an active part in maintaining this hazard-free environment. You should observe all posted safety rules, adhere to all safety instructions provided by your supervisor and use safety equipment where required. Your workspace should be kept neat, clean and orderly. You are required to report any accidents or injuries – including any breaches of safety – and to promptly report any unsafe equipment, working condition, process or procedure to a supervisor. In addition, if you become ill or get hurt while at work, you must notify your manager immediately. Failure to do so may result in a loss of benefits under the state workers’ compensation law.   Failure to abide by the Company’s safety and accident rules may result in disciplinary action, up to and including termination. 
+ 
+### Workplace Violence Prevention Policy
 As stated above, the Company is committed to the safety and security of our employees. Workplace violence presents a serious occupational safety hazard to our organization, staff, and clients.  Workplace violence includes any physical assault or act of aggressive behavior occurring where an employee performs any work-related duty in the course of his or her employment including but not limited to an attempt or threat, whether verbal or physical, to inflict physical injury upon an employee; any intentional display of force which would give an employee reason to fear or expect bodily harm; intentional and wrongful physical contact with a person without his or her consent that entails some injury; or stalking an employee with the intent of causing fear of material harm to the physical safety and health of such employee when such stalking has arisen through and in the course of employment.  Acts of violence by or against any of our employees where any work-related duty is performed will be thoroughly investigated and appropriate action will be taken, including involving law enforcement authorities when warranted. All employees are responsible for helping to create an environment of mutual respect for each other as well as clients and visitors, following all policies, procedures and practices, and for assisting in maintaining a safe and secure work environment. Any threats of violence or threatening or suspicious behaviors should be reported to your Supervisor, Manager or Human Resources Representative immediately.   
 
 ## _Promotions and Transfers_
@@ -489,7 +504,8 @@ Any employee is welcome to request a transfer and to be considered for a promoti
 In the spirit of maintaining a work environment free of uncomfortable or inappropriate social pressures Spytec GPS requires that all staff refrain from soliciting for any outside activity or organization during work time. This includes but is not limited to soliciting donations for charitable causes during work time. Spytec GPS further defines solicitation as including verbal or written communication, raffle tickets, for-sale merchandise, e-mail distributions, circulars, handbills, or other kinds of literature. 
 
 Furthermore, staff should not use Company computer and communication systems and materials, including inter-department e-mail, instant messaging, telephone, fax, supplies, or other related company equipment for any purposes not directly related to company business and/or activities without the expressed approval of a supervisor. Posting or distribution of non-work related materials should be limited to non-work areas during non-work times. Non-work times include break periods, meal times, or other specified periods during the workday when staff are not expected to be performing their work tasks.
-Company Sponsored Charitable Initiatives and Causes
+
+### Company Sponsored Charitable Initiatives and Causes
 
 From time-to-time, the company may sponsor or lead initiatives by partnering with charities and promoting certain causes.  When this happens, employees are encouraged to participate on behalf of the company according to the guidelines provided by management.    Employees who assist with company sponsored initiatives will be compensated at their regular rate of pay for all time spent participating in approved fund-raising campaigns or volunteerism during normal work hours.
 
@@ -520,10 +536,12 @@ This policy applies to all terms and conditions of employment, including but not
 The Company will respect and not in any manner intrude upon an employee’s or an employee’s dependents’ reproductive health decisions. As such, the Company will not (1) access an employee’s personal information regarding the employee’s or the employee’s dependents’ reproductive health decision-making, including, but not limited to, the decision to use or access a particular drug, device or medical service, without the employee’s prior informed affirmative written consent; (2) require an employee to sign a waiver or other document which purports to deny the employee the right to make their own reproductive health care decisions, including the use of a particular drug, device or medical service; or (3) discriminate or take any retaliatory action against an employee with respect to compensation, terms, conditions, or privileges of employment regarding the employee’s or the employee’s dependents’ reproductive health decision-making.  Any employee who feels there has been a violation of this policy should report their concern to Human Resources.  If you believe that an employment decision has been made that does not conform with management’s commitment to equal opportunity, you should promptly bring the matter to the attention of your immediate supervisor, designated manager, or the Employee Relations Department. Your complaint will be promptly, thoroughly and impartially investigated. There will be no retaliation against any employee who files a complaint in good faith, even if the result of the investigation produces insufficient evidence to support the complaint.
 
 ## _Americans with Disabilities Act_
-The federal Americans with Disabilities Act (ADA) prohibits discrimination against qualified individuals with disabilities in job application procedures, hiring, firing, advancement, compensation, fringe benefits, job training and other terms, conditions and privileges of employment. The ADA does not alter the Company’s right to hire the best-qualified applicant, but it does prohibit discrimination against a qualified applicant or employee because of his or her disability, or because of a perceived disability. As a matter of Company policy, the Company prohibits discrimination of any kind against people with disabilities.    
-Disabled Defined
+The federal Americans with Disabilities Act (ADA) prohibits discrimination against qualified individuals with disabilities in job application procedures, hiring, firing, advancement, compensation, fringe benefits, job training and other terms, conditions and privileges of employment. The ADA does not alter the Company’s right to hire the best-qualified applicant, but it does prohibit discrimination against a qualified applicant or employee because of his or her disability, or because of a perceived disability. As a matter of Company policy, the Company prohibits discrimination of any kind against people with disabilities. 
+
+### Disabled Defined
 An applicant or employee is considered disabled if he or she (1) has a physical or mental impairment that substantially limits one or more major life activities; (2) has a record or past history of such an impairment; or (3) is regarded or perceived (correctly or incorrectly) as having such impairment.  A qualified employee or applicant with a disability is an individual who satisfies the requisite skill, experience, education and other job-related requirements of the position held or desired, and who, with or without reasonable accommodation, can perform the essential functions of that position. 
-Reasonable Accommodation
+
+### Reasonable Accommodation
 A reasonable accommodation is any change in the work environment (or in the way things are usually done) to help a person with a disability apply for a job, perform the duties of a job, or enjoy the benefits and privileges of employment.   Qualified applicants or employees who are disabled should request reasonable accommodation from the Company in order to allow them to perform a particular job. If you are disabled and you desire such reasonable accommodation, contact your immediate supervisor, designated manager, or Human Resources Representative. On receipt of your request we will meet with you to discuss your disability. We may ask for information from your health care provider(s) regarding the nature of your disability and the nature of your limitations or take other steps necessary to help us determine viable options for reasonable accommodation. We will then work with you to determine whether your disability can be reasonably accommodated, and if it can be accommodated, we will explore alternatives with you and endeavor to implement a mutually agreeable accommodation.    Reasonable accommodation may take many forms and it will vary from one employee to another. Please note that according to the ADA, the Company does not have to provide the exact accommodation you want, and if more than one accommodation works, we may choose which one to provide. Furthermore, the Company does not have to provide an accommodation if doing so would cause undue hardship to the Company.
 
 ## _Accommodation for Pregnant Employees_
@@ -538,11 +556,12 @@ transfers away from hazardous duty.
 Employees who take leave due to a pregnancy or a pregnancy-related condition, have the right to return. may not be required to remain on leave until the birth. The Company will hold pregnant employees’ jobs for them to the extent that the Company does so for employees who take leave for other reasons.
 
 ## _Lactation Break Facilities and Accommodations_
-Breaks
+### Breaks
 Spytec GPS will provide a reasonable amount of time for an employee to express breast milk and will not unreasonably limit the amount of time or the frequency that an employee expresses breast milk.  The employee’s supervisor will speak with the employee to determine a schedule of breaks that reasonably accommodates the pumping needs of the employee.
 
 An employee who uses their break time to express breast milk will be compensated to the same extent and in the same way that other employees are compensated for break time.
-Multi-Purpose Space
+
+### Multi-Purpose Space
 Spytec GPS has at least one designated office space  at each location that serves as a lactation room when employees are using the room to express breast milk. The Company will notify other employees that the room will be prioritized as a lactation room and may only be used for expressing breast milk during the time[s] when employees need the space and will post proper signage to ensure that it is free from intrusion and shielded from view of others while being used as a lactation room. The employees who need the room for pumping will be given priority use of the room and their pumping needs will determine the availability of the room for other purposes. 
 
 The Company will ensure that the multi-purpose room can be locked from the inside so that the employee pumping can do so without intrusion. The Company will ensure that the multi-purpose room is clean, free from intrusion, and meets as many of the following requirements as possible: contains at least one electrical outlet, a surface to place a pump and other personal items, and a chair;  and is near running water and a refrigerator to store breast milk. 
@@ -552,7 +571,8 @@ When more than one employee needs to use the multi-purpose room to express breas
 If the multi-purpose room is unavailable for use as a lactation room when an employee needs it, the Company will provide an alternative space for temporary use as a lactation room.
 
 Even if the multi-purpose room is available, an employee who wishes to pump at their usual workspace will be permitted to do this so long as it does not create an undue hardship for the Company. 
-Accommodation Request Procedure
+
+### Accommodation Request Procedure
 Before an employee returns from parental leave, the HR Representative will resend this policy to the employee in writing (electronically or by mail) and request information from the employee regarding the need for a reasonable accommodation to express breast milk at work.
 
 Employees may also independently request a lactation accommodation by contacting the Human Resources Representative. A request may be made orally or in writing to the employee’s direct supervisor and should indicate that the employee will need accommodations for expressing breast milk at work. 
@@ -562,11 +582,12 @@ The supervisor will consult Human Resources and will respond to a request for a 
 The company recognizes that employees’ lactation accommodation needs may change over time. Employees may request changes to their existing lactation accommodation at any point.
 
 ## _Workplace Harassment_
-The Company is committed to providing a work environment that provides employees equality, respect and dignity. In keeping with this commitment, the Company has adopted a policy of “zero tolerance” with regard to employee harassment. Harassment is defined under federal law as unwelcome conduct that is based on race, color, religion, sex (including pregnancy, sexual orientation and gender identity), national origin, age (40 or older), disability or genetic information. Harassment becomes unlawful where: (1) enduring the offensive conduct becomes a condition of continued employment; or (2) the conduct is severe or pervasive enough to create a work environment that a reasonable person would consider intimidating, hostile, or abusive.    This policy applies to all terms and conditions of employment. Harassment of any other person, including, without limitation, fellow employees, contractors, visitors, clients or customers, whether at work or outside of work, is grounds for immediate termination. The Company will make every reasonable effort to ensure that its entire community is familiar with this policy and that all employees are aware that every complaint received will be promptly, thoroughly and impartially investigated and resolved appropriately. The Company will not tolerate retaliation against anyone who complains of harassment or who participates in an investigation.  
-Sexual Harassment
+The Company is committed to providing a work environment that provides employees equality, respect and dignity. In keeping with this commitment, the Company has adopted a policy of “zero tolerance” with regard to employee harassment. Harassment is defined under federal law as unwelcome conduct that is based on race, color, religion, sex (including pregnancy, sexual orientation and gender identity), national origin, age (40 or older), disability or genetic information. Harassment becomes unlawful where: (1) enduring the offensive conduct becomes a condition of continued employment; or (2) the conduct is severe or pervasive enough to create a work environment that a reasonable person would consider intimidating, hostile, or abusive.    This policy applies to all terms and conditions of employment. Harassment of any other person, including, without limitation, fellow employees, contractors, visitors, clients or customers, whether at work or outside of work, is grounds for immediate termination. The Company will make every reasonable effort to ensure that its entire community is familiar with this policy and that all employees are aware that every complaint received will be promptly, thoroughly and impartially investigated and resolved appropriately. The Company will not tolerate retaliation against anyone who complains of harassment or who participates in an investigation. 
+ 
+### Sexual Harassment
 Spytec GPS is committed to maintaining a workplace free from sexual harassment. We are committed to providing a work environment that provides our employees equality, respect and dignity. Sexual harassment is a form of workplace discrimination. All employees are required to work in a manner that prevents sexual harassment in the workplace. This Policy is one component of Spytec GPS’s commitment to a discrimination-free work environment. Sexual harassment is against the law1 and all employees have a legal right to a workplace free from sexual harassment and employees are urged to report sexual harassment by filing a complaint internally with Spytec GPS Employees can also file a complaint with a government agency or in court under federal, state or local antidiscrimination laws. 
  
-Policy:  
+### Policy:  
  Spytec GPS’s policy applies to all employees, applicants for employment, interns, whether paid or unpaid, contractors and persons conducting business, regardless of immigration status, with Spytec GPS. In the remainder of this document, the term “employees” refers to this collective group. 
  Sexual harassment will not be tolerated. Any employee or individual covered by this policy who engages in sexual harassment or retaliation will be subject to remedial and/or disciplinary action (e.g., counseling, suspension, termination). 
 Retaliation Prohibition: No person covered by this Policy shall be subject to adverse action because the employee reports an incident of sexual harassment, provides information, or otherwise assists in any investigation of a sexual harassment complaint. Spytec GPS will not tolerate such retaliation against anyone who, in good faith, reports or provides information about suspected sexual harassment. Any employee of Spytec GPS who retaliates against anyone involved in a sexual harassment investigation will be subjected to disciplinary action, up to and including termination. All employees, paid or unpaid interns, or non-employees working in the workplace who believe they have been subject to such retaliation should inform a supervisor, manager, or HR representative. All employees, paid or unpaid interns or non-employees who believe they have been a target of such retaliation may also seek relief in other available forums, as explained below in the section on Legal Protections. 
@@ -574,8 +595,9 @@ Sexual harassment is offensive, is a violation of our policies, is unlawful, and
 Spytec GPS will conduct a prompt and thorough investigation that ensures due process for all parties, whenever management receives a complaint about sexual harassment, or otherwise knows of possible sexual harassment occurring. Spytec GPS will keep the investigation confidential to the extent possible. Effective corrective action will be taken whenever sexual harassment is found to have occurred. All employees, including managers and supervisors, are required to cooperate with any internal investigation of sexual harassment. 
 All employees are encouraged to report any harassment or behaviors that violate this policy. Spytec GPS will provide all employees a complaint form for employees to report harassment and file complaints. 
 Managers and supervisors are required to report any complaint that they receive, or any harassment that they observe or become aware of, to the HR Representative. 
-This policy applies to all employees, paid or unpaid interns, and non-employees and all must follow and uphold this policy. This policy must be provided to all employees and should be posted prominently in all work locations to the extent practicable (for example, in a main office, not an offsite work location) and be provided to employees upon hiring.  
-What Is “Sexual Harassment”?
+This policy applies to all employees, paid or unpaid interns, and non-employees and all must follow and uphold this policy. This policy must be provided to all employees and should be posted prominently in all work locations to the extent practicable (for example, in a main office, not an offsite work location) and be provided to employees upon hiring. 
+ 
+### What Is “Sexual Harassment”?
 Sexual harassment is a form of sex discrimination and is unlawful under federal, state, and (where applicable) local law. Sexual harassment includes harassment on the basis of sex, sexual orientation, self-identified or perceived sex, gender expression, gender identity and the status of being transgender. 
 
 Sexual harassment includes unwelcome conduct which is either of a sexual nature, or which is directed at an individual because of that individual’s sex when: 
@@ -587,7 +609,8 @@ Such conduct has the purpose or effect of unreasonably interfering with an indiv
 A sexually harassing hostile work environment includes, but is not limited to, words, signs, jokes, pranks, intimidation or physical violence which are of a sexual nature, or which are directed at an Individual because of that individual’s sex. Sexual harassment also consists of any unwanted verbal or physical advances, sexually explicit derogatory statements or sexually discriminatory remarks made by someone which are offensive or objectionable to the recipient, which cause the recipient discomfort or humiliation, which interfere with the recipient’s job performance. 
  
 Sexual harassment also occurs when a person in authority tries to trade job benefits for sexual favors. This can include hiring, promotion, continued employment or any other terms, conditions or privileges of employment. This is also called “quid pro quo” harassment.  Any employee who feels harassed should report so that any violation of this policy can be corrected promptly. Any harassing conduct, even a single incident, can be addressed under this policy. 
-Examples of sexual harassment 
+
+### Examples of sexual harassment 
 The following describes some of the types of acts that may be unlawful sexual harassment and that are strictly prohibited: 
  
 •  Physical acts of a sexual nature, such as: 
@@ -611,12 +634,13 @@ o   Interfering with, destroying or damaging a person’s workstation, tools or 
 o   Sabotaging an individual’s work; 
 o   Bullying, yelling, name-calling 
 
-Who can be a target of sexual harassment?  
+#### Who can be a target of sexual harassment?  
 Sexual harassment can occur between any individuals, regardless of their sex or gender. New York Law protects employees, paid or unpaid interns, and non-employees, including independent contractors, and those employed by companies contracting to provide services in the workplace. Harassers can be a superior, a subordinate, a coworker or anyone in the workplace including an independent contractor, contract worker, vendor, client, customer or visitor. 
 
-Where can sexual harassment occur?  
+#### Where can sexual harassment occur?  
 Unlawful sexual harassment is not limited to the physical workplace itself. It can occur while employees are traveling for business or at employer sponsored events or parties. Calls, texts, emails, and social media usage by employees can constitute unlawful workplace harassment, even if they occur away from the workplace premises, on personal devices or during non-work hours. 
-Retaliation
+
+### Retaliation
  
 Unlawful retaliation can be any action that could discourage a worker from coming forward to make or support a sexual harassment claim. Adverse action need not be job-related or occur in the workplace to constitute unlawful retaliation (e.g., threats of physical violence outside of work hours). 
 
@@ -633,21 +657,21 @@ Such retaliation is unlawful under federal, state, and (where applicable) local 
 •  encouraged a fellow employee to report harassment. 
  
 Even if the alleged harassment does not turn out to rise to the level of a violation of law, the individual is protected from retaliation if the person had a good faith belief that the practices were unlawful. However, the retaliation provision is not intended to protect persons making intentionally false charges of harassment.  
-Reporting Sexual Harassment
- 
+
+### Reporting Sexual Harassment
 Preventing sexual harassment is everyone’s responsibility. Spytec GPS cannot prevent or remedy sexual harassment unless it knows about it. Any employee paid or unpaid intern or non-employee who has been subjected to behavior that may constitute sexual harassment is encouraged to report such behavior to a supervisor, manager or HR Representative. 
 Anyone who witnesses or becomes aware of potential instances of sexual harassment should report such behavior to a supervisor, manager or HR Representative. 
  
 Reports of sexual harassment may be made verbally or in writing. A form for submission of a written complaint is located on the Company’s HR Wiki page, and all employees are encouraged to use this complaint form. Employees who are reporting sexual harassment on behalf of other employees should use the complaint form and note that it is on another employee’s behalf.  Employees, paid or unpaid interns or non-employees who believe they have been a target of sexual harassment may also seek assistance in other available forums, as explained below in the section on Legal Protections. 
-Supervisory Responsibilities
- 
+
+### Supervisory Responsibilities 
 All supervisors and managers who receive a complaint or information about suspected sexual harassment, observe what may be sexually harassing behavior or for any reason suspect that sexual harassment is occurring, are required to report such suspected sexual harassment to HR Representative.
  
 In addition to being subject to discipline if they engaged in sexually harassing conduct themselves, supervisors and managers will be subject to discipline for failing to report suspected sexual harassment or otherwise knowingly allowing sexual harassment to continue. 
 
 Supervisors and managers will also be subject to discipline for engaging in any retaliation. 
  
-Complaint and Investigation of Sexual Harassment
+### Complaint and Investigation of Sexual Harassment
  
 All complaints or information about sexual harassment will be investigated, whether that information was reported in verbal or written form. Investigations will be conducted in a timely manner and will be confidential to the extent possible. 
  
@@ -678,7 +702,7 @@ o   A summary of prior relevant incidents, reported or unreported; and  o The ba
  
 •  Inform the individual who reported of the right to file a complaint or charge externally as outlined in the next section. 
  
-Legal Protections and External Remedies
+### Legal Protections and External Remedies
  
 Sexual harassment is not only prohibited by Spytec GPS but is also prohibited by state, federal, and, where applicable, local law. 
 
@@ -737,11 +761,12 @@ Employees may receive pay increases based on a number of factors, such as perfor
 
 ## _Salary Deductions and Withholding_
 The Company will withhold the following from your paycheck:  
-Taxes
+### Taxes
 Federal, state and local taxes, as required by law, as well as the required FICA (Social Security and Medicare) payments. 
-Insurance
+### Insurance
 Your contribution to health insurance or other insurance premiums for yourself and any eligible family members or to other contributory benefit programs. 
- Other Deductions  Other deductions which you authorize, including 401K, FSA, Commuter Benefits, Federal or State Garnishments (as required). 
+###  Other Deductions
+  Other deductions which you authorize, including 401K, FSA, Commuter Benefits, Federal or State Garnishments (as required). 
 
 Direct Deposit
 Your paycheck will be deposited directly into your bank account via Justoworks. Exceptions may be made as required by state law.
@@ -791,21 +816,25 @@ gym membership,
 fitness classes,
 sports leagues or
 personal trainer.
-Tax Treatment
+
+### Tax Treatment
 This is a taxable reimbursement, and employees who receive this benefit will be required to pay taxes on this benefit. The reimbursements will be added to payroll, included in gross income and will show up on tax form W2.
-Approval and Payment Process
+
+### Approval and Payment Process
 Eligible employees must request reimbursement by  submitting receipts to substantiate their requests to  payroll@spytec.com with a CC to hr@spytec.com . Payroll will reimburse employees by Justworks payroll, coded as a taxable reimbursement. Only one $50.00 reimbursement per month per employee may be approved. 
 
 Please note that Spytec GPS will not reimburse for fitness-related activities that involve weapons (real or fake). This means things like paintball and archery would not be approved. 
 
 ## _Charitable Gift Matching_
 The Company will match up to $1,000 in charitable giving per full-time, regular employee, per calendar year for employee donations to 501(c)(3) charitable or educational nonprofits. This does not include political, social or other types of nonprofit organizations. 
-Approval Process
+
+### Approval Process
 Employees should complete the Charitable Gift Matching Request Form and submit it along with proof of the donation amount made to HR through GoogleForms to request approval. HR will seek approval from the owners and will inform the employee whether or not their request is approved. The Company may, at the owners’ sole discretion, determine that a particular charity is not in keeping with the spirit of this policy and may decline to match donations. 
 
 ## _Educational Assistance Program_
 The Company reimburses the cost of qualified education expenses up to $1,000 per calendar year per full-time, regular employee. 
-Qualified Education Expense Criteria 
+
+### Qualified Education Expense Criteria 
 Qualified education expenses under this Educational Assistance Program include the cost of:
 Job-related courses, certifications, licenses and professional memberships that are earned in support of the business.
 Must be able to explain the relevance of the expense to the employee’s job/employer’s business.
@@ -817,7 +846,7 @@ Must show proof of a passing score on the employee’s transcript
 Includes the cost of books, equipment, fees, supplies, and tuition
 Does not need to be job-related
 
-Approval and Payment Process
+### Approval and Payment Process
 Prior to incurring the expense, employees should complete the Education Assistance Request Form and submit it to HR through GoogleForms. HR will seek approval from the owners and will inform the employee whether the request was approved. 
 
 This initial approval shows that the company will reimburse the employee for the particular educational assistance requested, as long as the employee adheres to the following expense reimbursement processes: 
@@ -825,17 +854,17 @@ Upon successful completion of the course, program, exam, membership enrollment o
 Education expenses will not be approved prior to the expenses being incurred or prior to the completion of the course, exam, etc. and receipt of a passing score (if applicable). 
 ## _Coworking Stipend_ 
 The Company also offers certain employees a reimbursement of up to $100 per month towards the cost of renting a coworking space. 
-Eligible Employees
+### Eligible Employees
 In order to be eligible to request reimbursement for the cost of a coworking space, employees must meet all of the following criteria. An employee must be
 classified as a full-time, regular employee,
 classified as exempt under the FLSA (i.e. salaried employees),
 not be required by management to work from a regular company office location (e.g. New York Office) and
 not living within a commutable distance from a regular company office location.
 This includes employees who may be temporarily living in a location that is not a commutable distance from a regular company office location, as long as the temporary work arrangement has been approved in advance, in writing by the CEO or COO. 
-Approval and Payment Process
+### Approval and Payment Process
 Eligible employees must request reimbursement by submitting receipts to substantiate their requests via email to payroll@spytec.com with a CC to hr@spytec.com . Payroll will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
 
-Travel, Lodging, and Entertainment
+### Travel, Lodging, and Entertainment
 For information on business travel-related expenditures, mileage reimbursement and other expenses and reimbursements, please reference Spytec GPS’s Expense Policy.
 
 # Holidays, Vacation and Other Leave
@@ -864,17 +893,24 @@ Non-exempt employees who work a company-paid holiday will receive double time pa
 Holidays that fall on a Saturday will be observed on the preceding Friday, and holidays that fall on a Sunday will be observed the following Monday.
 
 ## _Paid Time Off (PTO)_
-Rather than allocating employees separate amounts of time off for sick, vacation, and personal days, the Company provides Paid Time Off (PTO) to give employees greater flexibility to meet their personal needs. Eligible employees will be provided PTO days each year to use however they want, up to a certain amount each year. The amount of PTO earned will depend on your length of service with the Company. The Company may require you to use any accrued PTO during unpaid family and medical leave, or any other leave of absence, subject to applicable laws and regulations.  Please note that this policy does not replace the Company’s holiday schedule and employees will continue to have designated paid holidays each year in accordance with this section.  PTO Eligibility & Accrual Employees’ PTO is front-loaded with a starting balance when they first begin work for the Company. PTO is prorated based on the hire date in the first year, and then the balance refreshes at the beginning of each calendar year. Employees may use their PTO for vacation at any time after the first 90 Days of employment. For sick days, PTO may be used prior to completing 90 days of employment. (Employees must have a medical need to use the hours in advance of the 90-day waiting period).    The amount of PTO that an employee is entitled to generally depends upon the career level of the employee’s job role, as well as their length of service. 
-       No PTO Rollover Accept where otherwise required by state or local law, PTO is “use it or lose it.” This means that your balance resets at the beginning of each calendar year, and any unused PTO is forfeited as of January 1. It is important for employees to request time off as far in advance as possible so that their requests may be received timely enough to be approved. 
- Procedure Requests for PTO should be submitted through the Company’s Payroll/Benefits System, Justworks. The Human Resources Representative will coordinate with the Supervisor and other stakeholders to determine whether or not the leave may be approved. Both salaried and hourly employees are required to adhere to the company’s time off request procedure.
+Rather than allocating employees separate amounts of time off for sick, vacation, and personal days, the Company provides Paid Time Off (PTO) to give employees greater flexibility to meet their personal needs. Eligible employees will be provided PTO days each year to use however they want, up to a certain amount each year. The amount of PTO earned will depend on your length of service with the Company. The Company may require you to use any accrued PTO during unpaid family and medical leave, or any other leave of absence, subject to applicable laws and regulations.  Please note that this policy does not replace the Company’s holiday schedule and employees will continue to have designated paid holidays each year in accordance with this section. 
 
-Vacation
+###   PTO Eligibility & Accrual
+ Employees’ PTO is front-loaded with a starting balance when they first begin work for the Company. PTO is prorated based on the hire date in the first year, and then the balance refreshes at the beginning of each calendar year. Employees may use their PTO for vacation at any time after the first 90 Days of employment. For sick days, PTO may be used prior to completing 90 days of employment. (Employees must have a medical need to use the hours in advance of the 90-day waiting period).    The amount of PTO that an employee is entitled to generally depends upon the career level of the employee’s job role, as well as their length of service. 
+
+### No PTO Rollover 
+Accept where otherwise required by state or local law, PTO is “use it or lose it.” This means that your balance resets at the beginning of each calendar year, and any unused PTO is forfeited as of January 1. It is important for employees to request time off as far in advance as possible so that their requests may be received timely enough to be approved. 
+
+###  Procedure 
+Requests for PTO should be submitted through the Company’s Payroll/Benefits System, Justworks. The Human Resources Representative will coordinate with the Supervisor and other stakeholders to determine whether or not the leave may be approved. Both salaried and hourly employees are required to adhere to the company’s time off request procedure.
+
+#### _Vacation_
 If time off is needed for a vacation or for any other foreseeable personal, non-medical issue, the company generally requires at least 30 days' advance notice, particularly for vacations more than 3 days in duration. 
 
-Personal
+#### _Personal_
 For unforeseeable personal time off needed, approval will be determined on a case-by-case basis according to the circumstances and business need. In all cases, the request for personal time off should be made as soon as the need for leave becomes foreseeable. 
 
-Paid Sick and Safe Leave
+#### _Paid Sick and Safe Leave_
 General Procedure
 For medical-related requests for planned procedures, the company requires at least 7 days' notice. For other medical-related requests, the company requires as much advance notice as is reasonable/possible for the situation. At no time should an employee call out less than 2 hours before the employee’s scheduled shift. Employees who use more than 3 consecutive workdays’ worth of paid sick leave may be required to provide certification from their healthcare provider. Prior to the use of 3 consecutive workdays’ worth of paid sick and safe leave, employees may be required to sign a self-certification, verifying that they are using the paid sick and safe leave for a covered reason, based on their work location’s requirements. 
 
@@ -902,7 +938,7 @@ Reasonable accommodations for a victim of domestic violence, sexual assault, or 
 Employees in Other States
 Employees working in other states may or may not be entitled to “protected” sick leave under state and / or local law. In all cases, the company will adhere to federal, state and / or local requirements (whichever is more favorable to the employee).
 
-Approvals
+### Approvals
 PTO requests are approved by your immediate supervisor and are generally granted on a first-come, first-served basis. Other factors that may be taken into considerations when deciding which employees’ requests are approved include
 the Company’s staffing needs during the relevant period,
 the individual performance of each requestor,
@@ -910,7 +946,7 @@ the amount and frequency with which each requestor has already taken time off,
 the requestor’s current workload and ability to find suitable coverage and
 the time of year relative to the needs of the business and requestor’s job responsibilities.
 
-PTO Usage
+### PTO Usage
 PTO for personal or vacation must be requested and used in a minimum of 4-hour increments. PTO requested for paid sick and safe leave purposes may be taken in smaller increments if needed for a covered reason. Requests to use PTO for fewer than 4 hours in one day will not be approved.  
 
 Requests to use unpaid time off
@@ -923,7 +959,7 @@ FMLA,
 ADA or 
 any other type of unpaid protected leave.
 
-No Payout
+### No Payout
 Accept where otherwise required by state or local law, PTO has no cash value. Any unused PTO is not paid out upon termination of employment or at the end of the calendar year. 
 
 ## _Family and Medical Leave (FMLA)_
@@ -958,15 +994,17 @@ Return-to-Work Policy. When such work is available, the company will attempt to 
 
 ## _State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)_
 This policy covers the various types of paid and unpaid leave provided to eligible employees. It also provides information on how other benefits such as paid sick leave and vacation apply to different types of leave.
-How Paid Family Leave Is Funded
+### How Paid Family Leave Is Funded
 California Employees
 Employees working in California pay into a Paid Family and Medical Leave/Disability Leave benefit via required payroll deduction. The state dictates employee contribution amount, and Spytec GPS is required to withhold and remit that amount to the state. Eligible employees may apply for paid family leave with their respective states, and the benefit is then administered through the state. The amount paid to eligible employees for their paid family leave is determined by the state and is a percentage of an employee’s past earnings up to a maximum weekly benefit amount.
 New York Employees
 New York employers are required to purchase Paid Family Leave/Disability Leave insurance. This benefit is funded through employee payroll contributions that are set each year to match the cost of coverage. The rate of employee contributions is reviewed annually by the New York State Department of Financial Services and is subject to change. Spytec GPS is required to withhold and remit the payroll contributions. Eligible employees may apply for paid family leave through the company’s insurance carrier. The amount paid to eligible employees for their paid family leave is determined by the insurance carrier and is a percentage of an employee’s past earnings up to a maximum weekly benefit amount.
-Requesting Leave
+
+### Requesting Leave
 Employees should provide their supervisors and HR Representative with at least 30 days’ notice of the need to take any type of leave or as much notice as possible. “As much notice as possible” generally means that you should inform your supervisor and the HR Representative as soon as the need for leave becomes foreseeable. For paid family leave, once notified of an employee’s request to apply for leave, the Spytec GPS HR Representative will complete the company’s portion of any required paperwork and provide it to the employee. For FMLA or CFRA, the HR Representative will provide the employee with the required notices and, if applicable, the paperwork that needs to be completed by the employee and the healthcare provider.
 Because the eligibility criteria are set by state law, Spytec GPS does not control who is or is not approved for Paid Family Leave or Paid Disability Leave. Spytec GPS also follows federal and state law when determining whose FMLA or CFRA is approved. Our HR Representative will help you navigate the processes with the state or insurance carrier if applicable and will answer any questions you may have.  
-Eligibility 
+
+### Eligibility 
 California Employees
 To be eligible for unpaid, job-protected family care, medical, and military family leave under the FMLA and CFRA, an employee must (1) have worked for the Company for at least twelve months prior to the date on which the leave is to commence; (2) have worked at least 1,250 hours in the twelve (12) months preceding the leave; and (3) work at an location with 50 employees or more within a 75-mile radius of the Company’s next closest facility. 
 An employee returning from fulfilling his or her National Guard or Reserve military obligation will be credited with the hours of service that would have been performed but for the period of military service in determining the 1,250 hours of service. 
@@ -991,13 +1029,15 @@ to attend to family support, assistance programs, or informational briefings rel
 •  	Additional activities where the employee may take leave to address other events that arise out of the call to active duty as the Company and the employee may agree as to both timing and duration.
 Military Caregiver Leave may be requested to care for a covered servicemember if the employee is the covered service member’s spouse, child, parent, or next of kin. For purposes of this leave, a covered servicemember is: (1) a current member of the Armed Forces, including a member of the National Guard or Reserves who is undergoing medical treatment, recuperation, or therapy, is otherwise in outpatient status, or is otherwise on the temporary disability retired list, for a serious injury or illness, or (2) a covered veteran who is undergoing medical treatment, recuperation, or therapy, for a serious injury or illness. 
 Less than 20 scheduled hours per week: Employees who work a regular schedule of less than 20 hours per week are eligible after working 175 days, which do not need to be consecutive. Employees are eligible regardless of citizenship and/or immigration status.
-Entitlement
+
+### Entitlement
 New York Employees
 
 Starting in 2019 and before 2021, eligible employees may take up to 10 weeks of leave in a 12-month period under this policy, the first 8 weeks of which are covered under New York Paid Family Leave insurance and the last two weeks of which are paid by Spytec GPS. In 2021, the paid leave entitlement for eligible employees will increase to 12 weeks in a 12-month period, the full 12 weeks of which will be covered under New York Paid Family Leave insurance. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Employees who qualify to receive New York Disability Leave insurance payments may also be entitled to additional paid leave not to exceed 26 weeks for PFL and DBL combined. 
 California Employees
 Eligible employees may take up to 10 weeks of PFL leave in a 12 month period under this policy, the first 6 weeks of which are covered under California Paid Family Leave (PFL) and the last four weeks of which are paid by Spytec GPS. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Eligible employees under the CFRA may also be entitled to an additional amount of unpaid, job-protected leave under the CFRA. Employees should work with the Human Resources Representative to determine eligibility and coordinate the various types of leave.
-Permissible Uses 
+
+### Permissible Uses 
 California Employees
 California Paid Family Leave  may be requested for (1) the birth or adoption of an employee’s child; (2) the placement of a foster child with the employee; or (3) the serious health condition of an employee’s child, registered domestic partner, spouse, or parent; or (4) an employee’s own serious health condition. 
 •  	A serious health condition is an illness, injury, impairment, or physical or mental condition that involves either (1) the individual being admitted to a medical care facility with the expectation that the or she will remain at least overnight, or (2) continuing treatment by a health care provider for a condition that either prevents the employee from performing the functions of the employee’s job, or prevents the qualified family member from participating in school or other daily activities.
@@ -1011,7 +1051,8 @@ Continuing treatment or continuing supervision by a health care provider.
 Military Active Service Deployment: You can take Paid Family Leave to assist with family situations arising when your spouse, domestic partner, child, or parent is deployed abroad on active military service or has been notified of an impending military deployment abroad. You cannot use Paid Family Leave for your own qualifying military event.
 Substitution of Paid Leave 
 Employees are only required to substitute paid sick and safe leave for their own medical leaves.  Spytec GPS otherwise does not require employees to use all their vacation and paid sick leave prior to using paid family leave or unpaid family medical leave; however, employees may choose to do so. Employees may elect to substitute sick leave to attend to an illness of a child, parent, spouse or domestic partner of the employee, or for other types of family care leave. 
-Amount of Leave 
+
+### Amount of Leave 
 California Employees
 Family Care, Medical, and Military Exigency Leave 
 Provided all the conditions of this policy are met, an employee may take a maximum of 12 weeks of unpaid family care, medical, and military exigency leave in a rolling 12-month period measured backwards from the date the employee’s leave commences. 
@@ -1029,9 +1070,11 @@ California Paid Family Leave
 California employees also may be entitled to Paid Family Leave (PFL) benefit payments for up to six (6) weeks in any twelve-month period during leaves to care for qualifying family members. To the extent possible, PFL benefits must run concurrently with family care leave and FMLA and do not entitle an employee to take any additional time off.  
 New York Employees
 Paid Family Leave (PFL) benefits phase in over four years, providing up to eight weeks of leave for employees who started Paid Family Leave in 2018; 10 weeks for leave starting in 2019 and 2020, and 12 weeks in 2021. Leave can be taken either all at once or intermittently but must be taken in full-day increments. You may take the maximum time-off benefit in any given 52-week period. To the extent possible, PFL benefits must run concurrently with FMLA and do not entitle an employee to take any additional time off.  
-Effect on Pay 
+
+### Effect on Pay 
 Except to the extent that other paid leave is substituted for family care, medical, and military family leave, leave under the FMLA and the CFRA is unpaid. However, employees may be entitled to California State Disability Insurance (SDI) or New York City Paid Sick Leave when leave is taken for their own serious health condition. New York and California Paid Family Leave (PFL) are paid by the state or by the employer’s insurance carrier, according to each states’ respective requirements.   
-Effect on Benefits 
+
+### Effect on Benefits 
 During an employee’s leave under this policy, the Company will continue to pay for the employee’s participation in group health plans to the same extent and under the same terms and conditions as would apply had the employee not taken leave. Thus, the employee must continue to pay his or her share of the health plan premiums during the leave. If paid leave is substituted for the unpaid leave, such payments will be deducted from the employee’s pay through the regular payroll deductions. Otherwise, the employee must make other arrangements with the Company.
  
 Under certain circumstances, such as the employee failing to return from leave, the Company may be able to recover any health plan premiums paid by the Company on the employee’s behalf during any periods of the leave. 
