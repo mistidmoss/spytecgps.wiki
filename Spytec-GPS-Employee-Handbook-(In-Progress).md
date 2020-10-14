@@ -160,7 +160,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Voting Leave](#voting-leave)  
 &nbsp;&nbsp;[Appearance as a Witness](#appearance-as-a-witness)  
 &nbsp;&nbsp;[_Bereavement_](#bereavement)  
-[**Additional Policies**](#additional-policies)  
+[**_Additional Policies_**](#additional-policies)  
 &nbsp;&nbsp;[Separation from Employment](#separation-from-employment)  
 
 
