@@ -89,7 +89,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Complaint and Investigation of Sexual Harassment](#complaint-and-investigation-of-sexual-harassment)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Legal Protections and External Remedies](#legal-protections-and-external-remedies)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Civil Rights Act of 1964](#civil-rights-act-of-1964)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NY State Human Rights Law (New York Employees)](#ny-state-human-rights-law-new-york-employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NY State Human Rights Law - New York Employees](#ny-state-human-rights-law-new-york-employees)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Local Protections](#local-protections)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Contact the Local Police Department](#contact-the-local-police-department)  
 
@@ -677,7 +677,7 @@ Aside from the internal process at Spytec GPS employees may also choose to pursu
  
 The following sections outline a few (but not all) of the applicable labor laws:
 
-Civil Rights Act of 1964  
+#### Civil Rights Act of 1964  
  
 The United States Equal Employment Opportunity Commission (EEOC) enforces federal anti-discrimination laws, including Title VII of the 1964 federal Civil Rights Act (codified as 42 U.S.C. § 2000e et seq.). An individual can file a complaint with the EEOC anytime within
 300 days from the harassment. There is no cost to file a complaint with the EEOC. The EEOC will investigate the complaint and determine whether there is reasonable cause to believe that discrimination has occurred, at which point the EEOC will issue a Right to Sue letter permitting the individual to file a complaint in federal court. 
@@ -687,7 +687,8 @@ The EEOC does not hold hearings or award relief but may take other action includ
 An employee alleging discrimination at work can file a “Charge of Discrimination.” The EEOC has district, area, and field offices where complaints can be filed. Contact the EEOC by calling 1-800-669-4000 (TTY: 1-800-669-6820), visiting their website at www.eeoc.gov or via email at info@eeoc.gov. 
  
 If an individual filed an administrative complaint with DHR, DHR will file the complaint with the EEOC to preserve the right to proceed in federal court. 
-NY State Human Rights Law (New York Employees)
+
+#### NY State Human Rights Law (New York Employees)
  
 The Human Rights Law (HRL), codified as N.Y. Executive Law, art. 15, § 290 et seq., applies to all employers in New York State with regard to sexual harassment, and protects employees, paid or unpaid interns and non-employees, regardless of immigration status. A complaint alleging violation of the Human Rights Law may be filed either with the Division of Human Rights (DHR) or in New York State Supreme Court. 
 
@@ -703,14 +704,15 @@ DHR’s main office contact information is: NYS Division of Human Rights, One Fo
  
 Contact DHR at (888) 392-3644 or visit dhr.ny.gov/complaint for more information about filing a complaint. The website has a complaint form that can be downloaded, filled out, notarized and mailed to DHR. The website also contains contact information for DHR’s regional offices across New York State. 
 
-Local Protections 
+#### Local Protections 
  
 Many localities enforce laws protecting individuals from sexual harassment and discrimination. An individual should contact the county, city or town in which they live to find out if such a law exists. For example, employees who work in New York City may file complaints of sexual harassment with the New York City Commission on Human Rights. Contact their main office at Law Enforcement Bureau of the NYC Commission on Human Rights, 40 Rector Street, 10th Floor, New York, New York; call 311 or (212) 306-7450; or visit www.nyc.gov/html/cchr/html/home/home.shtml.  
 
 California-based employees have the right to file a complaint with the California Department of Fair  Employment and Housing (DFEH) at 800-884-1684 (voice), 800-700-2320 (TTY) or California’s Relay Service at 711, or by emailing them at contact.center@dfeh.ca.gov. 
  
 Employees working in other states should consult their state’s department of labor’s website for more information on how to report unlawful harassment to the state.
-Contact the Local Police Department 
+
+####Contact the Local Police Department 
  
 If the harassment involves unwanted physical touching, coerced physical confinement or coerced sex acts, the conduct may constitute a crime. Contact the local authorities by calling 911.
 
