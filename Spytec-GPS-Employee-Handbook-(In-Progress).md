@@ -21,7 +21,7 @@ About this Handbook
 &nbsp;&nbsp;_Vision_  
 &nbsp;&nbsp;_Values_  
 
-General Employment Policies and Practices  
+**General Employment Policies and Practices**  
 &nbsp;&nbsp;Equal Employment Opportunity  
 &nbsp;&nbsp;Your Employment Relationship with the Company  
 &nbsp;&nbsp;Recruitment and Hiring  
@@ -69,7 +69,7 @@ General Employment Policies and Practices
 &nbsp;&nbsp;Non-Solicitation Policy  
 Company Sponsored Charitable Initiatives and Causes  
 
-Anti-Discrimination & Harassment  
+**Anti-Discrimination & Harassment**  
 &nbsp;&nbsp;Discrimination Is Prohibited  
 &nbsp;&nbsp;Americans with Disabilities Act  
 &nbsp;&nbsp;&nbsp;&nbsp;Disabled Defined  
@@ -93,7 +93,7 @@ Anti-Discrimination & Harassment
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Local Protections  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact the Local Police Department  
 
-Compensation  
+**Compensation**  
 &nbsp;&nbsp;Equal Pay  
 &nbsp;&nbsp;Payroll Practices  
 &nbsp;&nbsp;Pay Increases  
@@ -102,7 +102,7 @@ Compensation
 &nbsp;&nbsp;&nbsp;&nbsp;Insurance  
 &nbsp;&nbsp;Direct Deposit  
 
-Benefits  
+**Benefits**  
 &nbsp;&nbsp;General  
 &nbsp;&nbsp;Employee Contributions  
 &nbsp;&nbsp;Late Applicants  
@@ -128,39 +128,40 @@ Benefits
 &nbsp;&nbsp;&nbsp;&nbsp;Eligible Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
 &nbsp;&nbsp;Travel, Lodging, and Entertainment  
-Holidays, Vacation and Other Leave  
-Religious Observance  
-Holiday Pay  
-Paid Time Off (PTO)  
-Family and Medical Leave (FMLA)  
-State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)  
-How Paid Family Leave Is Funded  
-California Employees  
-New York Employees  
-Requesting Leave  
-Eligibility  
-California Employees  
-New York Employees  
-Entitlement  
-New York Employees  
-California Employees  
-Permissible Uses  
-California Employees  
-Substitution of Paid Leave  
-Amount of Leave  
-California Employees  
-New York Employees  
-Effect on Pay  
-Effect on Benefits  
-Paid Parental Leave (Other States)  
-Military Service Leave  
-Break Time for Nursing Mothers  
-Jury Duty  
-Voting Leave  
-Appearance as a Witness  
-Bereavement  
-Additional Policies  
-Separation from Employment  
+
+**Holidays, Vacation and Other Leave**  
+&nbsp;&nbsp;Religious Observance  
+&nbsp;&nbsp;Holiday Pay  
+&nbsp;&nbsp;Paid Time Off (PTO)  
+&nbsp;&nbsp;Family and Medical Leave (FMLA)  
+&nbsp;&nbsp;State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California &nbsp;&nbsp;Employees Only)  
+&nbsp;&nbsp;&nbsp;&nbsp;How Paid Family Leave Is Funded  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Requesting Leave  
+&nbsp;&nbsp;&nbsp;&nbsp;Eligibility  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Entitlement  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Permissible Uses  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Substitution of Paid Leave  
+&nbsp;&nbsp;&nbsp;&nbsp;Amount of Leave  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
+&nbsp;&nbsp;&nbsp;&nbsp;Effect on Pay  
+&nbsp;&nbsp;&nbsp;&nbsp;Effect on Benefits  
+&nbsp;&nbsp;Paid Parental Leave (Other States)  
+&nbsp;&nbsp;Military Service Leave  
+&nbsp;&nbsp;Break Time for Nursing Mothers  
+&nbsp;&nbsp;Jury Duty  
+&nbsp;&nbsp;Voting Leave  
+&nbsp;&nbsp;Appearance as a Witness  
+&nbsp;&nbsp;Bereavement  
+**Additional Policies**  
+&nbsp;&nbsp;Separation from Employment  
 
 
 # About this Handbook
