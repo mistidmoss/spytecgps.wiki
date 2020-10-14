@@ -151,17 +151,17 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;&nbsp;&nbsp;[Amount of Leave](#amount-of-leave)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;California Employees  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;New York Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Effect on Pay  
-&nbsp;&nbsp;&nbsp;&nbsp;Effect on Benefits  
-&nbsp;&nbsp;Paid Parental Leave (Other States)  
-&nbsp;&nbsp;Military Service Leave  
-&nbsp;&nbsp;Break Time for Nursing Mothers  
-&nbsp;&nbsp;Jury Duty  
-&nbsp;&nbsp;Voting Leave  
-&nbsp;&nbsp;Appearance as a Witness  
-&nbsp;&nbsp;Bereavement  
-**Additional Policies**  
-&nbsp;&nbsp;Separation from Employment  
+&nbsp;&nbsp;&nbsp;&nbsp;[Effect on Pay](#effect-on-pay)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Effect on Benefits](#effect-on-benefits)  
+&nbsp;&nbsp;[Paid Parental Leave (Other States)](#paid-parental-leave-other-states)  
+&nbsp;&nbsp;[Military Service Leave](#military-service-leave)  
+&nbsp;&nbsp;[Break Time for Nursing Mothers](#break-time-for-nursing-mothers)  
+&nbsp;&nbsp;[Jury Duty](#jury-duty)  
+&nbsp;&nbsp;[Voting Leave](#voting-leave)  
+&nbsp;&nbsp;[Appearance as a Witness](#appearance-as-a-witness)  
+&nbsp;&nbsp;[Bereavement](#bereavement)  
+[**Additional Policies**](#additional-policies)  
+&nbsp;&nbsp;[Separation from Employment](#separation-from-employment)  
 
 
 # About this Handbook
@@ -883,7 +883,7 @@ For unforeseeable personal time off needed, approval will be determined on a cas
 General Procedure
 For medical-related requests for planned procedures, the company requires at least 7 days' notice. For other medical-related requests, the company requires as much advance notice as is reasonable/possible for the situation. At no time should an employee call out less than 2 hours before the employee’s scheduled shift. Employees who use more than 3 consecutive workdays’ worth of paid sick leave may be required to provide certification from their healthcare provider. Prior to the use of 3 consecutive workdays’ worth of paid sick and safe leave, employees may be required to sign a self-certification, verifying that they are using the paid sick and safe leave for a covered reason, based on their work location’s requirements. 
 
-New York City Employees
+#### New York City Employees
 The following procedure for medical-related time off requests applies to all employees working in New York City. Paid sick and safe leave is included in PTO (40 hours front-loaded, no roll-over; increasing to 56 hours in 2021), but to be counted as job-protected paid sick and safe leave may only be used for the following purposes:
 The employee’s mental or physical illness, injury, or health condition
 The employee’s need for medical diagnosis, care, or treatment of a mental or physical illness, injury, or health condition
@@ -1001,7 +1001,6 @@ Less than 20 scheduled hours per week: Employees who work a regular schedule of 
 
 ### Entitlement
 #### New York Employees
-
 Starting in 2019 and before 2021, eligible employees may take up to 10 weeks of leave in a 12-month period under this policy, the first 8 weeks of which are covered under New York Paid Family Leave insurance and the last two weeks of which are paid by Spytec GPS. In 2021, the paid leave entitlement for eligible employees will increase to 12 weeks in a 12-month period, the full 12 weeks of which will be covered under New York Paid Family Leave insurance. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Employees who qualify to receive New York Disability Leave insurance payments may also be entitled to additional paid leave not to exceed 26 weeks for PFL and DBL combined. 
 #### California Employees
 Eligible employees may take up to 10 weeks of PFL leave in a 12 month period under this policy, the first 6 weeks of which are covered under California Paid Family Leave (PFL) and the last four weeks of which are paid by Spytec GPS. Employees may choose to supplement their payments from the insurance carrier with available PTO; however, it is not required. Eligible employees under the CFRA may also be entitled to an additional amount of unpaid, job-protected leave under the CFRA. Employees should work with the Human Resources Representative to determine eligibility and coordinate the various types of leave.
