@@ -69,7 +69,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Non-Solicitation Policy](#non-solicitation-policy)  
 [Company Sponsored Charitable Initiatives and Causes](#company-sponsored-charitable-initiatives-and-causes)  
 
-[**Anti-Discrimination & Harassment**](#Anti-Discrimination & Harassment)  
+[**Anti-Discrimination & Harassment**](#anti-discrimination-and-harassment)  
 &nbsp;&nbsp;[Discrimination Is Prohibited](#discrimination-is-prohibited)  
 &nbsp;&nbsp;[Americans with Disabilities Act](#americans-with-disabilities-act)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Disabled Defined](#disabled-defined)  
@@ -476,7 +476,7 @@ Furthermore, staff should not use Company computer and communication systems and
 
 From time-to-time, the company may sponsor or lead initiatives by partnering with charities and promoting certain causes.  When this happens, employees are encouraged to participate on behalf of the company according to the guidelines provided by management.    Employees who assist with company sponsored initiatives will be compensated at their regular rate of pay for all time spent participating in approved fund-raising campaigns or volunteerism during normal work hours.
 
-# Anti-Discrimination & Harassment
+# Anti-Discrimination and Harassment
 
 ## _Discrimination Is Prohibited_
 The Company is an equal opportunity employer and makes all employment decisions without regard to 
