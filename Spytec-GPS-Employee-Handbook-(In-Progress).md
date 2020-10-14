@@ -22,9 +22,9 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[_Values_](#values)  
 
 [**_General Employment Policies and Practices_**](#general-employment-policies-and-practices)  
-&nbsp;&nbsp;[Equal Employment Opportunity](#employment-opportunity)  
+&nbsp;&nbsp;[Equal Employment Opportunity](#equal-employment-opportunity)  
 &nbsp;&nbsp;[Your Employment Relationship with the Company](#your-employment-relationship-with-the-company)  
-&nbsp;&nbsp;[Recruitment and Hiring](#recruiting-and-hiring)  
+&nbsp;&nbsp;[Recruitment and Hiring](#recruitment-and-hiring)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Employee Referral Program](#employee-referral-program)  
 &nbsp;&nbsp;[Employment Classifications](#employment-classifications)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Exempt Employees](#exempt-employees)  
