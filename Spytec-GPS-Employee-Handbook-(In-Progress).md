@@ -185,19 +185,19 @@ As a GPS tracking company we are more heavily shaped by the problems we solve th
 ## _Values_
 We whole-heartedly embrace and promote these seven core values in all aspects of our business:
 
-1. Customer-focus - We keep a minimal distance between ourselves and our customers. We walk in our customers’ shoes. Constant research and applying feedback across our organization ensures we focus on what and who are most important to our business.
+**1. Customer-focus** - We keep a minimal distance between ourselves and our customers. We walk in our customers’ shoes. Constant research and applying feedback across our organization ensures we focus on what and who are most important to our business.
 
-2. Expertise - We aren’t just experts in our products, brand, or technology. We are experts around the entire domain of our customers’ problems and potential solutions.
+**2. Expertise** - We aren’t just experts in our products, brand, or technology. We are experts around the entire domain of our customers’ problems and potential solutions.
 
-3. Simplicity - We only show the customer what is most valuable to them. While very complex work goes on behind the scenes, we take extra steps to package only the most relevant information in an easily digestible manner.
+**3. Simplicity** - We only show the customer what is most valuable to them. While very complex work goes on behind the scenes, we take extra steps to package only the most relevant information in an easily digestible manner.
 
-4. Empathy - We don’t just sell gadgets to a faceless audience. We provide solutions for problems that deserve careful attention and sensitivity, whether business or personal, and this instills in us a certain responsibility.
+**4. Empathy** - We don’t just sell gadgets to a faceless audience. We provide solutions for problems that deserve careful attention and sensitivity, whether business or personal, and this instills in us a certain responsibility.
 
-5. Progress - Leadership in our industry doesn’t come from following a set of rules. We do not rely on our competition to guide us. Rather, we move forward by listening to our customers and  constantly working on improving all aspects of our business.
+**5. Progress** - Leadership in our industry doesn’t come from following a set of rules. We do not rely on our competition to guide us. Rather, we move forward by listening to our customers and  constantly working on improving all aspects of our business.
 
-6. Integrity - We act with integrity, doing the right thing even if that comes at a short-term loss. We gain our customers’ trust not by telling them to trust us, but by showing them how they can trust us.
+**6. Integrity** - We act with integrity, doing the right thing even if that comes at a short-term loss. We gain our customers’ trust not by telling them to trust us, but by showing them how they can trust us.
 
-7. Flexibility - We meet our customers where their needs are. Whether this means designing a malleable architecture for our software to allow for developing novel, customized solutions or traveling across the country to consult prospective clients at their headquarters, our flexibility helps us better understand and serve our customers.
+**7. Flexibility** - We meet our customers where their needs are. Whether this means designing a malleable architecture for our software to allow for developing novel, customized solutions or traveling across the country to consult prospective clients at their headquarters, our flexibility helps us better understand and serve our customers.
 
 # General Employment Policies and Practices
 
@@ -215,7 +215,7 @@ We also need to explain that...
 Spytec GPS seeks to hire the highest caliber candidates for our open positions. The Company’s primary goal when recruiting new employees is to fill vacancies with persons who have the best available knowledge, skills, abilities or experience needed to perform the work. Decisions regarding the recruitment, selection and placement of employees are made on the basis of job-related criteria and business needs. 
 
 ### Internal Applicants
- Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our career page, and to let their supervisors know that they have applied.
+ Because we hire and train the best, we like to promote from within whenever possible. When positions become available, qualified current employees are encouraged and are welcome to apply for open positions via our [career page](#https://apply.workable.com/spytecgps/), and to let their supervisors know that they have applied.
 
 ### Employee Referral Program
 At Spytec GPS, our greatest asset is our incredible team.   As we continue to grow, we want to ensure that we hire the best talent that will enhance and align with our culture and vision. We know you know great people, and we want to partner with you to help us find the best candidates for our open positions.
