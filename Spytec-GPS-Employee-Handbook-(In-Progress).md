@@ -21,31 +21,31 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[_Vision_](#vision)  
 &nbsp;&nbsp;[_Values_](#values)  
 
-**General Employment Policies and Practices**  
-&nbsp;&nbsp;Equal Employment Opportunity  
-&nbsp;&nbsp;Your Employment Relationship with the Company  
-&nbsp;&nbsp;Recruitment and Hiring  
-&nbsp;&nbsp;&nbsp;&nbsp;Employee Referral Program  
-&nbsp;&nbsp;Employment Classifications  
-&nbsp;&nbsp;&nbsp;&nbsp;Exempt Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Non-Exempt Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Full-Time Employee  
-&nbsp;&nbsp;&nbsp;&nbsp;Part-Time Employee  
-&nbsp;&nbsp;&nbsp;&nbsp;Temporary Employee  
-&nbsp;&nbsp;Orientation and Training  
-&nbsp;&nbsp;Immigration Law Applicable to All Employees  
-&nbsp;&nbsp;&nbsp;&nbsp;Serious Misconduct  
-&nbsp;&nbsp;Hours of Work  
-&nbsp;&nbsp;&nbsp;&nbsp;General  
-&nbsp;&nbsp;&nbsp;&nbsp;Customer Support  
-&nbsp;&nbsp;Flex Time  
-&nbsp;&nbsp;&nbsp;&nbsp;General  
-&nbsp;&nbsp;&nbsp;&nbsp;Customer Support  
-&nbsp;&nbsp;Telecommuting  
-&nbsp;&nbsp;Overtime Hours  
-&nbsp;&nbsp;Meal and Rest Periods  
-&nbsp;&nbsp;Attendance and Punctuality  
-&nbsp;&nbsp;&nbsp;&nbsp;Customer Support Team Attendance  
+[**_General Employment Policies and Practices_**](#general-employment-policies-and-practices)  
+&nbsp;&nbsp;[Equal Employment Opportunity](#employment-opportunity)  
+&nbsp;&nbsp;[Your Employment Relationship with the Company](#your-employment-relationship-with-the-company)  
+&nbsp;&nbsp;[Recruitment and Hiring](#recruiting-and-hiring)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Employee Referral Program](#employee-referral-program)  
+&nbsp;&nbsp;[Employment Classifications](#employment-classifications)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Exempt Employees](#exempt-employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Non-Exempt Employees](#non-exempt-employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Full-Time Employee](#full-time-employee)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Part-Time Employee](#part-time-employee)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Temporary Employee](#temporary-employee)  
+&nbsp;&nbsp;[Orientation and Training](#orientation-and-training)  
+&nbsp;&nbsp;[Immigration Law Applicable to All Employees](#immigration-law-applicable-to-all-employees)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Serious Misconduct](#serious-misconduct)  
+&nbsp;&nbsp;[Hours of Work](#hours-of-work)  
+&nbsp;&nbsp;&nbsp;&nbsp;[General](#general)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Customer Support](#customer-support)  
+&nbsp;&nbsp;[Flex Time](#flex-time)  
+&nbsp;&nbsp;&nbsp;&nbsp;[General](#general)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Customer Support](#customer-support)  
+&nbsp;&nbsp;[Telecommuting](#telecommuting)  
+&nbsp;&nbsp;[Overtime Hours](#overtime-hours)  
+&nbsp;&nbsp;[Meal and Rest Periods  
+&nbsp;&nbsp;[Attendance and Punctuality  
+&nbsp;&nbsp;&nbsp;&nbsp;[Customer Support Team Attendance  
 &nbsp;&nbsp;Inclement Weather  
 &nbsp;&nbsp;Dress Code and Public Image  
 &nbsp;&nbsp;Work Space  
