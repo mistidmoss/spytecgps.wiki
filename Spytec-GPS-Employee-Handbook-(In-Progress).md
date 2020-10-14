@@ -22,7 +22,7 @@ About this Handbook
 &nbsp;&nbsp;&nbsp;&nbsp;_Values_  
 
 General Employment Policies and Practices  
-Equal Employment Opportunity  
+&ensp;Equal Employment Opportunity  
 Your Employment Relationship with the Company  
 Recruitment and Hiring  
 Employee Referral Program  
