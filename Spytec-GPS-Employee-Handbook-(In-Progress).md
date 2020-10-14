@@ -118,7 +118,7 @@ Last Updated on October 8, 2020
 &nbsp;&nbsp;[Profit-Sharing and Defined Benefits](#profit-sharing-and-defined-benefits)  
 &nbsp;&nbsp;[Fitness Allowance](#fitness-allowance)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Tax Treatment](#tax-treatment)  
-&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process 
+&nbsp;&nbsp;&nbsp;&nbsp;Approval and Payment Process  
 &nbsp;&nbsp;[Charitable Gift Matching](#charitable-gift-matching)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Approval Process](#approval-process)  
 &nbsp;&nbsp;[Educational Assistance Program](#educational-assistance-program)  
