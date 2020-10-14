@@ -515,11 +515,11 @@ A reasonable accommodation is any change in the work environment (or in the way 
 ## _Accommodation for Pregnant Employees_
 As of January 2016, pregnant employees who work in New York have the  right to reasonable accommodations for any pregnancy-related conditions, including:
 
-occasional breaks to rest or drink water,
-a modified work schedule,
-leave for related medical needs,
-available light duty assignments, and
-transfers away from hazardous duty.
+* occasional breaks to rest or drink water,
+* a modified work schedule,
+* leave for related medical needs,
+* available light duty assignments, and
+* transfers away from hazardous duty.
 
 Employees who take leave due to a pregnancy or a pregnancy-related condition, have the right to return. may not be required to remain on leave until the birth. The Company will hold pregnant employees’ jobs for them to the extent that the Company does so for employees who take leave for other reasons.
 
@@ -562,7 +562,7 @@ Retaliation Prohibition: No person covered by this Policy shall be subject to ad
 Sexual harassment is offensive, is a violation of our policies, is unlawful, and may subject Spytec GPS to liability for harm to targets of sexual harassment. Harassers may also be individually subject to liability. Employees of every level, who engage in sexual harassment, including managers and supervisors who engage in sexual harassment or who allow such behavior to continue, will be penalized for such misconduct. 
 Spytec GPS will conduct a prompt and thorough investigation that ensures due process for all parties, whenever management receives a complaint about sexual harassment, or otherwise knows of possible sexual harassment occurring. Spytec GPS will keep the investigation confidential to the extent possible. Effective corrective action will be taken whenever sexual harassment is found to have occurred. All employees, including managers and supervisors, are required to cooperate with any internal investigation of sexual harassment. 
 All employees are encouraged to report any harassment or behaviors that violate this policy. Spytec GPS will provide all employees a complaint form for employees to report harassment and file complaints. 
-Managers and supervisors are required to report any complaint that they receive, or any harassment that they observe or become aware of, to the HR Representative. 
+Managers and supervisors are **required** to report any complaint that they receive, or any harassment that they observe or become aware of, to the HR Representative. 
 This policy applies to all employees, paid or unpaid interns, and non-employees and all must follow and uphold this policy. This policy must be provided to all employees and should be posted prominently in all work locations to the extent practicable (for example, in a main office, not an offsite work location) and be provided to employees upon hiring. 
  
 ### What Is “Sexual Harassment”?
@@ -581,26 +581,26 @@ Sexual harassment also occurs when a person in authority tries to trade job bene
 ### Examples of sexual harassment 
 The following describes some of the types of acts that may be unlawful sexual harassment and that are strictly prohibited: 
  
-•  Physical acts of a sexual nature, such as: 
-o   Touching, pinching, patting, kissing, hugging, grabbing, brushing against another employee’s body or poking another employee’s body; 
-o   Rape, sexual battery, molestation or attempts to commit these assaults. 
+* Physical acts of a sexual nature, such as: 
+    * Touching, pinching, patting, kissing, hugging, grabbing, brushing against another employee’s body or poking another employee’s body; 
+    * Rape, sexual battery, molestation or attempts to commit these assaults. 
  
-•  Unwanted sexual advances or propositions, such as:          
-o   Requests for sexual favors accompanied by implied or overt threats concerning the target’s job performance evaluation, a promotion or other job benefits or detriments; 
-o   Subtle or obvious pressure for unwelcome sexual activities. 
+* Unwanted sexual advances or propositions, such as:          
+    * Requests for sexual favors accompanied by implied or overt threats concerning the target’s job performance evaluation, a promotion or other job benefits or detriments; 
+    * Subtle or obvious pressure for unwelcome sexual activities. 
  
-•  Sexually oriented gestures, noises, remarks or jokes, or comments about a         	     person’s sexuality or sexual experience, which create a hostile work environment. 
+* Sexually oriented gestures, noises, remarks or jokes, or comments about a         	     person’s sexuality or sexual experience, which create a hostile work environment. 
  
-•  Sex stereotyping occurs when conduct or personality traits are considered    inappropriate simply because they may not conform to other people's ideas or perceptions about how individuals of a particular sex should act or look. 
+* Sex stereotyping occurs when conduct or personality traits are considered    inappropriate simply because they may not conform to other people's ideas or perceptions about how individuals of a particular sex should act or look. 
  
-•  Sexual or discriminatory displays or publications anywhere in the workplace, such as: 
-o   Displaying pictures, posters, calendars, graffiti, objects, promotional material, reading materials or other materials that are sexually demeaning or pornographic. This includes such sexual displays on workplace computers or cell phones and sharing such displays while in the workplace. 
+* Sexual or discriminatory displays or publications anywhere in the workplace, such as: 
+    * Displaying pictures, posters, calendars, graffiti, objects, promotional material, reading materials or other materials that are sexually demeaning or pornographic. This includes such sexual displays on workplace computers or cell phones and sharing such displays while in the workplace. 
         	 
-•  Hostile actions taken against an individual because of that individual’s sex, sexual orientation, gender identity and the status of being transgender, such as: 
+    * Hostile actions taken against an individual because of that individual’s sex, sexual orientation, gender identity and the status of being transgender, such as: 
  
-o   Interfering with, destroying or damaging a person’s workstation, tools or equipment, or otherwise interfering with the individual’s ability to perform the job;
-o   Sabotaging an individual’s work; 
-o   Bullying, yelling, name-calling 
+    * Interfering with, destroying or damaging a person’s workstation, tools or equipment, or otherwise interfering with the individual’s ability to perform the job;
+    * Sabotaging an individual’s work; 
+    * Bullying, yelling, name-calling 
 
 #### Who can be a target of sexual harassment?  
 Sexual harassment can occur between any individuals, regardless of their sex or gender. New York Law protects employees, paid or unpaid interns, and non-employees, including independent contractors, and those employed by companies contracting to provide services in the workplace. Harassers can be a superior, a subordinate, a coworker or anyone in the workplace including an independent contractor, contract worker, vendor, client, customer or visitor. 
@@ -614,26 +614,26 @@ Unlawful retaliation can be any action that could discourage a worker from comin
 
 Such retaliation is unlawful under federal, state, and (where applicable) local law. The New York State Human Rights Law protects any individual who has engaged in “protected activity.” Protected activity occurs when a person has: 
  
-•  made a complaint of sexual harassment, either internally or with any anti-discrimination agency; 
+* made a complaint of sexual harassment, either internally or with any anti-discrimination agency; 
  
-•  testified or assisted in a proceeding involving sexual harassment under the Human   	  	Rights Law or other anti-discrimination law;  
+* testified or assisted in a proceeding involving sexual harassment under the Human   	  	Rights Law or other anti-discrimination law;  
  
-•  opposed sexual harassment by making a verbal or informal complaint to management, or by simply informing a supervisor or manager of harassment; 
+* opposed sexual harassment by making a verbal or informal complaint to management, or by simply informing a supervisor or manager of harassment; 
  
-•  reported that another employee has been sexually harassed; or 
+* reported that another employee has been sexually harassed; or 
  
-•  encouraged a fellow employee to report harassment. 
+* encouraged a fellow employee to report harassment. 
  
 Even if the alleged harassment does not turn out to rise to the level of a violation of law, the individual is protected from retaliation if the person had a good faith belief that the practices were unlawful. However, the retaliation provision is not intended to protect persons making intentionally false charges of harassment.  
 
 ### Reporting Sexual Harassment
-Preventing sexual harassment is everyone’s responsibility. Spytec GPS cannot prevent or remedy sexual harassment unless it knows about it. Any employee paid or unpaid intern or non-employee who has been subjected to behavior that may constitute sexual harassment is encouraged to report such behavior to a supervisor, manager or HR Representative. 
+**Preventing sexual harassment is everyone’s responsibility.** Spytec GPS cannot prevent or remedy sexual harassment unless it knows about it. Any employee paid or unpaid intern or non-employee who has been subjected to behavior that may constitute sexual harassment is encouraged to report such behavior to a supervisor, manager or HR Representative. 
 Anyone who witnesses or becomes aware of potential instances of sexual harassment should report such behavior to a supervisor, manager or HR Representative. 
  
-Reports of sexual harassment may be made verbally or in writing. A form for submission of a written complaint is located on the Company’s HR Wiki page, and all employees are encouraged to use this complaint form. Employees who are reporting sexual harassment on behalf of other employees should use the complaint form and note that it is on another employee’s behalf.  Employees, paid or unpaid interns or non-employees who believe they have been a target of sexual harassment may also seek assistance in other available forums, as explained below in the section on Legal Protections. 
+Reports of sexual harassment may be made verbally or in writing. A form for submission of a written complaint is located on the Company’s HR [Wiki page](https://github.com/mistidmoss/spytecgps/wiki/Human-Resources), and all employees are encouraged to use this complaint form. Employees who are reporting sexual harassment on behalf of other employees should use the complaint form and note that it is on another employee’s behalf.  Employees, paid or unpaid interns or non-employees who believe they have been a target of sexual harassment may also seek assistance in other available forums, as explained below in the section on Legal Protections. 
 
 ### Supervisory Responsibilities 
-All supervisors and managers who receive a complaint or information about suspected sexual harassment, observe what may be sexually harassing behavior or for any reason suspect that sexual harassment is occurring, are required to report such suspected sexual harassment to HR Representative.
+All supervisors and managers who receive a complaint or information about suspected sexual harassment, observe what may be sexually harassing behavior or for any reason suspect that sexual harassment is occurring, **are required** to report such suspected sexual harassment to HR Representative.
  
 In addition to being subject to discipline if they engaged in sexually harassing conduct themselves, supervisors and managers will be subject to discipline for failing to report suspected sexual harassment or otherwise knowingly allowing sexual harassment to continue. 
 
@@ -641,7 +641,7 @@ Supervisors and managers will also be subject to discipline for engaging in any 
  
 ### Complaint and Investigation of Sexual Harassment
  
-All complaints or information about sexual harassment will be investigated, whether that information was reported in verbal or written form. Investigations will be conducted in a timely manner and will be confidential to the extent possible. 
+**All** complaints or information about sexual harassment will be investigated, whether that information was reported in verbal or written form. Investigations will be conducted in a timely manner and will be confidential to the extent possible. 
  
 An investigation of any complaint, information or knowledge of suspected sexual harassment will be prompt and thorough, commenced immediately and completed as soon as possible. The investigation will be kept confidential to the extent possible. All persons involved, including complainants, witnesses and alleged harassers will be accorded due process, as outlined below, to protect their rights to a fair and impartial investigation. 
  
@@ -649,26 +649,26 @@ Any employee may be required to cooperate as needed in an investigation of suspe
  
 While the process may vary from case to case, investigations should be done in accordance with the following steps: 
  
-•  Upon receipt of complaint, the HR Representative will conduct an immediate review of the allegations, and take any interim actions (e.g., instructing the respondent to refrain from communications with the complainant), as appropriate. If complaint is verbal, encourage the individual to complete the “Complaint Form” (located on the Company’s HR Wiki page and in Justworks) in writing. If he or she refuses, prepare a Complaint Form based on the verbal reporting. 
-•  If documents, emails or phone records are relevant to the investigation, take steps to obtain and preserve them. 
+* Upon receipt of complaint, the HR Representative will conduct an immediate review of the allegations, and take any interim actions (e.g., instructing the respondent to refrain from communications with the complainant), as appropriate. If complaint is verbal, encourage the individual to complete the “Complaint Form” (located on the Company’s HR Wiki page and in Justworks) in writing. If he or she refuses, prepare a Complaint Form based on the verbal reporting. 
+* If documents, emails or phone records are relevant to the investigation, take steps to obtain and preserve them. 
  
-•  Request and review all relevant documents, including all electronic communications. 
+* Request and review all relevant documents, including all electronic communications. 
  
-•  Interview all parties involved, including any relevant witnesses; 
+* Interview all parties involved, including any relevant witnesses; 
  
-•  Create a written documentation of the investigation (such as a letter, memo or email), which contains the following: 
+* Create a written documentation of the investigation (such as a letter, memo or email), which contains the following: 
  
-o   A list of all documents reviewed, along with a detailed summary of relevant documents; 
-o   A list of names of those interviewed, along with a detailed summary of their statements; 
-o   A timeline of events; 
-o   A summary of prior relevant incidents, reported or unreported; and  o The basis for the decision and final resolution of the complaint, together with any corrective action(s). 
+   * A list of all documents reviewed, along with a detailed summary of relevant documents; 
+   * A list of names of those interviewed, along with a detailed summary of their statements; 
+   * A timeline of events; 
+   * A summary of prior relevant incidents, reported or unreported; and  o The basis for the decision and final resolution of the complaint, together with any corrective action(s). 
   	 
  
-•  Keep the written documentation and associated documents in a secure and confidential location. 
+* Keep the written documentation and associated documents in a secure and confidential location. 
  
-•  Promptly notify the individual who reported and the individual(s) about whom the complaint was made of the final determination and implement any corrective actions identified in the written document. 
+* Promptly notify the individual who reported and the individual(s) about whom the complaint was made of the final determination and implement any corrective actions identified in the written document. 
  
-•  Inform the individual who reported of the right to file a complaint or charge externally as outlined in the next section. 
+* Inform the individual who reported of the right to file a complaint or charge externally as outlined in the next section. 
  
 ### Legal Protections and External Remedies
  
@@ -693,7 +693,7 @@ If an individual filed an administrative complaint with DHR, DHR will file the c
  
 The Human Rights Law (HRL), codified as N.Y. Executive Law, art. 15, § 290 et seq., applies to all employers in New York State with regard to sexual harassment, and protects employees, paid or unpaid interns and non-employees, regardless of immigration status. A complaint alleging violation of the Human Rights Law may be filed either with the Division of Human Rights (DHR) or in New York State Supreme Court. 
 
-Complaints with DHR may be filed any time within three years of the harassment. If an individual did not file at DHR, they can sue directly in state court under the HRL, within three years of the alleged sexual harassment. An individual may not file with DHR if they have already filed a HRL complaint in state court. 
+Complaints with DHR may be filed any time **within three years** of the harassment. If an individual did not file at DHR, they can sue directly in state court under the HRL, **within three years** of the alleged sexual harassment. An individual may not file with DHR if they have already filed a HRL complaint in state court. 
  
 Complaining internally to Spytec GPS does not extend your time to file with DHR or in court. The one year or three years is counted from date of the most recent incident of harassment. 
  
