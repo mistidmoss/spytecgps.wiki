@@ -329,7 +329,9 @@ All overtime must be approved in advance by your supervisor before it is worked.
 All employees (exempt and non-exempt) are required to take a meal break of at least 30 minutes around noontime. If you work outside of normal business hours or perform shift work, contact your Human Resources Representative for your specific meal break requirements. Employees may not choose to opt out of their required meal breaks. Additional rest periods may be permitted at the discretion of your direct supervisor. Non-exempt employees are required to clock in and out from all meal and rest period breaks via the time and attendance app, [TSheets](https://www.tsheets.com/).
  
 ## _Attendance and Punctuality_
-It is important for you to report to work on time and to avoid unnecessary absences. The Company recognizes that illness or other circumstances beyond your control may cause you to be absent from work from time to time. However, frequent absenteeism or tardiness may result in disciplinary action up to and including discharge. Excessive absenteeism or frequent tardiness puts an unnecessary strain on your co-workers and can have a negative impact on the success of the Company.  You are expected to report to work when scheduled. 
+It is important for you to report to work on time and to avoid unnecessary absences. The Company recognizes that illness or other circumstances beyond your control may cause you to be absent from work from time to time. However, frequent absenteeism or tardiness may result in disciplinary action up to and including discharge. Excessive absenteeism or frequent tardiness puts an unnecessary strain on your co-workers and can have a negative impact on the success of the Company.    
+
+You are expected to report to work when scheduled. 
 
 Whenever you know in advance that you are going to be absent, you should:
 * notify your immediate supervisor or the designated manager,
