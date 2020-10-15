@@ -38,7 +38,7 @@ Last Updated on October 8, 2020
 &emsp;&emsp;[_General_](#general)  
 &emsp;&emsp;_Customer Support_  
 &emsp;[Flex Time](#flex-time)  
-&emsp;&emsp;[_General_](#general)  
+&emsp;&emsp;[_General_](#general-1)  
 &emsp;&emsp;_Customer Support_  
 &emsp;[Telecommuting](#telecommuting)  
 &emsp;[Overtime Hours](#overtime-hours)  
