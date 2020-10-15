@@ -804,7 +804,7 @@ Your contribution to health insurance or other insurance premiums for yourself a
 ###  Other Deductions
   Other deductions which you authorize, including 401K, FSA, Commuter Benefits, Federal or State Garnishments (as required). 
 
-Direct Deposit
+## _Direct Deposit_
 Your paycheck will be deposited directly into your bank account via Justoworks. Exceptions may be made as required by state law.
 
 # Benefits
