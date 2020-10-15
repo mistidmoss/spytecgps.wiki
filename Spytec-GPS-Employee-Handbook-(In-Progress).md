@@ -992,7 +992,7 @@ PTO for personal or vacation must be requested and used in a minimum of 4-hour i
 #### Requests to use unpaid time off
 If approved by your supervisor, you may opt to take time off unpaid instead of using your PTO balance for the following reasons:
 * Personal 
-* Vacation
+* Vacation  
 If the paid sick leave balance portion of PTO already has been exhausted, employees may not opt to use unpaid time off in lieu of accrued, unused PTO for any absences due to reasons covered under 
 * paid sick and safety leave, 
 * FMLA, 
