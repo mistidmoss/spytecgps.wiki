@@ -1145,13 +1145,17 @@ Employees serving in the uniformed services, including the Army, Navy, Marine Co
 The federal Fair Labor Standards Act (FLSA) allows employees to take reasonable, unpaid break time to express breast milk as needed for up to one (1) year after the birth of a child. The Company will provide a place for the employee to express breast milk, other than a bathroom, that is shielded from view and free from intrusion from co-workers and the public. Employees will not be discharged or in any other manner discriminated against in exercising their rights under this policy. 
 
 ## _Jury Duty_
-The Company encourages employees to fulfill their civic duties. To that end, employees will be allowed leave to serve on a jury, if summoned. We request that you bring in a copy of your summons notice and your proof of time served as soon as you receive it, so that we may keep it on file. If you are called during a particularly busy period, we may ask you to request a postponement. The Company will provide additional documentation in this regard, if necessary, to obtain such postponement.  Jury duty can last from a portion of a single day to several months or more. During this time you will be considered on a leave of absence and will be entitled to continue to participate in insurance and other benefits as if you were working. While serving on jury duty, you are expected to call in to your supervisor periodically to keep him or her apprised of your status.   The Company will compensate full-time employees for the difference between jury duty compensation and your current daily pay for the first 5 days of jury service (or in accordance with applicable law, if different). If additional time is required, it will be granted, but without pay. 
+The Company encourages employees to fulfill their civic duties. To that end, employees will be allowed leave to serve on a jury, if summoned. We request that you bring in a copy of your summons notice and your proof of time served as soon as you receive it, so that we may keep it on file. If you are called during a particularly busy period, we may ask you to request a postponement. The Company will provide additional documentation in this regard, if necessary, to obtain such postponement.    
+
+Jury duty can last from a portion of a single day to several months or more. During this time you will be considered on a leave of absence and will be entitled to continue to participate in insurance and other benefits as if you were working. While serving on jury duty, you are expected to call in to your supervisor periodically to keep him or her apprised of your status.    
+
+The Company will compensate full-time employees for the difference between jury duty compensation and your current daily pay for the first 5 days of jury service (or in accordance with applicable law, if different). If additional time is required, it will be granted, but without pay. 
 
 ## _Voting Leave_
 Spytec GPS recognises that most employees will have ample time outside of regular work hours to vote; however, for those employees who do not have at least 4 consecutive off-duty hours to vote while the polls are open, Spytec GPS will provide up to 2 hours of paid voting leave during work hours at the beginning or end of the employee’s shift. Employees must request to use their voting leave at least 2 but not more than 10 working days in advance.
 ## _Appearance as a Witness_
 An employee called to appear as a witness will be permitted time off to appear, but without pay. Employees will be permitted to use accrued paid time off (PTO) when appearing as witnesses.
-## _Bereavement _
+## _Bereavement_
 All employees are eligible for up to 3 additional days of paid bereavement for the death of a close relative. For the purposes of this policy, a close relative is a spouse, parent, sibling, grandparent, child, cousin and aunt or uncle (includes stepparents, stepchildren and  step siblings).
 
 
