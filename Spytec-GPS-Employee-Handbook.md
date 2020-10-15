@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Banner"/></div>
+<div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPS_Logo_ColorK.jpg" alt="Spytec GPS Logo"/></div>
 
 # Employee Handbook
 ## Spytec GPS, Inc.
