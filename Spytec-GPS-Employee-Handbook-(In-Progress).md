@@ -779,7 +779,7 @@ To provide for payment of your medical expenses and for partial salary continuat
 
 # Other Benefits
 ## _Profit-Sharing and Defined Benefits_
-The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or Summary Plan Description on the Human Resources Wiki page for additional details.
+The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or [Summary Plan Description](https://drive.google.com/file/d/1MOY0ASMZ9hPfWWOGTFcFombD3RmE-1CB/view?usp=sharing) on the Human Resources Wiki page for additional details.
 ## _Fitness Allowance_
 The Company will reimburse full-time employees for up to $50.00 per month towards the cost of an employee’s
 gym membership,
@@ -799,25 +799,25 @@ Please note that Spytec GPS will not reimburse for fitness-related activities th
 The Company will match up to $1,000 in charitable giving per full-time, regular employee, per calendar year for employee donations to 501(c)(3) charitable or educational nonprofits. This does not include political, social or other types of nonprofit organizations. 
 
 ### Approval Process
-Employees should complete the Charitable Gift Matching Request Form and submit it along with proof of the donation amount made to HR through GoogleForms to request approval. HR will seek approval from the owners and will inform the employee whether or not their request is approved. The Company may, at the owners’ sole discretion, determine that a particular charity is not in keeping with the spirit of this policy and may decline to match donations. 
+Employees should complete the [Charitable Gift Matching Request Form](https://docs.google.com/forms/d/e/1FAIpQLSevDbeq1rSkge_v6AvB_R_PJvAVEeyn03HwCketzbkisSD2kw/viewform?usp=sf_link) and submit it along with proof of the donation amount made to HR through GoogleForms to request approval. HR will seek approval from the owners and will inform the employee whether or not their request is approved. The Company may, at the owners’ sole discretion, determine that a particular charity is not in keeping with the spirit of this policy and may decline to match donations. 
 
 ## _Educational Assistance Program_
 The Company reimburses the cost of qualified education expenses up to $1,000 per calendar year per full-time, regular employee. 
 
 ### Qualified Education Expense Criteria 
 Qualified education expenses under this Educational Assistance Program include the cost of:
-Job-related courses, certifications, licenses and professional memberships that are earned in support of the business.
-Must be able to explain the relevance of the expense to the employee’s job/employer’s business.
+* Job-related courses, certifications, licenses and professional memberships that are earned in support of the business.
+    * Must be able to explain the relevance of the expense to the employee’s job/employer’s business.
 
 OR
 
-Courses that are part of an undergraduate or graduate degree program at an accredited university (online or brick-and-mortar). 
-Must show proof of a passing score on the employee’s transcript
-Includes the cost of books, equipment, fees, supplies, and tuition
-Does not need to be job-related
+* Courses that are part of an undergraduate or graduate degree program at an accredited university (online or brick-and-mortar). 
+    * Must show proof of a passing score on the employee’s transcript
+    * Includes the cost of books, equipment, fees, supplies, and tuition
+    * Does not need to be job-related
 
 ### Approval and Payment Process
-Prior to incurring the expense, employees should complete the Education Assistance Request Form and submit it to HR through GoogleForms. HR will seek approval from the owners and will inform the employee whether the request was approved. 
+Prior to incurring the expense, employees should complete the [Education Assistance Request Form](https://docs.google.com/forms/d/e/1FAIpQLScIvBAr0e3pX-RYag25TRFlTA7tU9_xHeNqp9sCwefGSuhPrA/viewform?usp=sf_link) and submit it to HR through GoogleForms. HR will seek approval from the owners and will inform the employee whether the request was approved. 
 
 This initial approval shows that the company will reimburse the employee for the particular educational assistance requested, as long as the employee adheres to the following expense reimbursement processes: 
 Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must submit receipts to substantiate their requests by emailing them to  payroll@spytec.com with a CC to hr@spytec.com .Payroll will reimburse employees through Justworks payroll, coded as a tax-exempt reimbursement. 
@@ -825,12 +825,13 @@ Education expenses will not be approved prior to the expenses being incurred or 
 ## _Coworking Stipend_ 
 The Company also offers certain employees a reimbursement of up to $100 per month towards the cost of renting a coworking space. 
 ### Eligible Employees
-In order to be eligible to request reimbursement for the cost of a coworking space, employees must meet all of the following criteria. An employee must be
-classified as a full-time, regular employee,
-classified as exempt under the FLSA (i.e. salaried employees),
-not be required by management to work from a regular company office location (e.g. New York Office) and
-not living within a commutable distance from a regular company office location.
-This includes employees who may be temporarily living in a location that is not a commutable distance from a regular company office location, as long as the temporary work arrangement has been approved in advance, in writing by the CEO or COO. 
+In order to be eligible to request reimbursement for the cost of a coworking space, employees must meet **all** of the following criteria. An employee must be
+* classified as a full-time, regular employee,
+* classified as exempt under the FLSA (i.e. salaried employees),
+* not be required by management to work from a regular company office location (e.g. New York Office) and
+* not living within a commutable distance from a regular company office location.
+    * This includes employees who may be temporarily living in a location that is not a commutable distance from a regular company office location, as long as the temporary work arrangement has been approved in advance, in writing by the CEO or COO. 
+
 ### Approval and Payment Process
 Eligible employees must request reimbursement by submitting receipts to substantiate their requests via email to payroll@spytec.com with a CC to hr@spytec.com . Payroll will reimburse employees by check or direct deposit either outside of payroll or through payroll, coded as a tax-exempt reimbursement. 
 
@@ -844,17 +845,17 @@ Federal and state equal opportunity laws generally require employers to reasonab
 
 ## _Holiday Pay_
 Full-Time and Part-Time employees are currently entitled to the following 12 paid holidays: 
-New Year’s Day
-Memorial Day
-Juneteenth
-Independence Day
-Labor Day
-Thanksgiving Day
-Christmas Day
-New Year’s Eve
-Christmas Eve
-2 Floating Holidays
-Your Birthday
+* New Year’s Day
+* Memorial Day
+* Juneteenth
+* Independence Day
+* Labor Day
+* Thanksgiving Day
+* Christmas Day
+* New Year’s Eve
+* Christmas Eve
+* 2 Floating Holidays
+* Your Birthday
 
 Holidays are paid at 8 hours for full-time employees and 4 hours for part-time employees. Half days are paid at 4 hours for full-time employees and 2 hours for part-time employees.
 
@@ -872,62 +873,62 @@ Rather than allocating employees separate amounts of time off for sick, vacation
 Accept where otherwise required by state or local law, PTO is “use it or lose it.” This means that your balance resets at the beginning of each calendar year, and any unused PTO is forfeited as of January 1. It is important for employees to request time off as far in advance as possible so that their requests may be received timely enough to be approved. 
 
 ###  Procedure 
-Requests for PTO should be submitted through the Company’s Payroll/Benefits System, Justworks. The Human Resources Representative will coordinate with the Supervisor and other stakeholders to determine whether or not the leave may be approved. Both salaried and hourly employees are required to adhere to the company’s time off request procedure.
+Requests for PTO should be submitted through the Company’s Payroll/Benefits System, [Justworks](https://secure.justworks.com). The Human Resources Representative will coordinate with the Supervisor and other stakeholders to determine whether or not the leave may be approved. Both salaried and hourly employees are required to adhere to the company’s time off request procedure.
 
 #### _Vacation_
 If time off is needed for a vacation or for any other foreseeable personal, non-medical issue, the company generally requires at least 30 days' advance notice, particularly for vacations more than 3 days in duration. 
 
 #### _Personal_
-For unforeseeable personal time off needed, approval will be determined on a case-by-case basis according to the circumstances and business need. In all cases, the request for personal time off should be made as soon as the need for leave becomes foreseeable. 
+For unforeseeable personal time off needed, approval will be determined on a case-by-case basis according to the circumstances and business need. In all cases, the request for personal time off should be made **as soon as the need for leave becomes foreseeable.** 
 
 #### _Paid Sick and Safe Leave_
-General Procedure
+_General Procedure_
 For medical-related requests for planned procedures, the company requires at least 7 days' notice. For other medical-related requests, the company requires as much advance notice as is reasonable/possible for the situation. At no time should an employee call out less than 2 hours before the employee’s scheduled shift. Employees who use more than 3 consecutive workdays’ worth of paid sick leave may be required to provide certification from their healthcare provider. Prior to the use of 3 consecutive workdays’ worth of paid sick and safe leave, employees may be required to sign a self-certification, verifying that they are using the paid sick and safe leave for a covered reason, based on their work location’s requirements. 
 
-#### New York City Employees
-The following procedure for medical-related time off requests applies to all employees working in New York City. Paid sick and safe leave is included in PTO (40 hours front-loaded, no roll-over; increasing to 56 hours in 2021), but to be counted as job-protected paid sick and safe leave may only be used for the following purposes:
-The employee’s mental or physical illness, injury, or health condition
-The employee’s need for medical diagnosis, care, or treatment of a mental or physical illness, injury, or health condition
-The employee’s need for preventive medical care
-The employee's elective surgery, including organ donations
-Care of a family member who needs medical diagnosis, care, or treatment of an illness, injury, or health condition, or who needs preventive medical care
-Care of a family member who has elective surgery, including organ donations
-Closure of employee’s workplace due to a public health emergency (as declared by the Commissioner of the New York City Department of Health and Mental Hygiene or the Mayor)
-The employee’s need to care for a child whose school or child care provider is closed due to a public health emergency
-The following actions for an employee or an employee’s family member who may be the victim of any act or threat of domestic violence or unwanted sexual physical contact, stalking, or human trafficking:
-Obtain services from a domestic violence shelter, rape crisis center, or other services program.
-Participate in safety planning, relocate, or take other actions to protect your safety or that of your family members, including enrolling children in a new school.
-Meet with an attorney or social service provider to obtain information and advice related to custody; visitation; matrimonial issues; orders of protection; immigration; housing; discrimination in employment, housing, or consumer credit.
-File a domestic incident report with law enforcement or meet with a district attorney’s office.
+_New York City Employees_
+The following procedure for medical-related time off requests applies to all employees working in New York City. **Paid sick and safe leave is included in PTO (40 hours front-loaded, no roll-over; increasing to 56 hours in 2021)**, but to be counted as job-protected paid sick and safe leave may only be used for the following purposes:
+* The employee’s mental or physical illness, injury, or health condition
+* The employee’s need for medical diagnosis, care, or treatment of a mental or physical illness, injury, or health condition
+* The employee’s need for preventive medical care
+* The employee's elective surgery, including organ donations
+* Care of a family member who needs medical diagnosis, care, or treatment of an illness, injury, or health condition, or who needs preventive medical care
+* Care of a family member who has elective surgery, including organ donations
+* Closure of employee’s workplace due to a public health emergency (as declared by the Commissioner of the New York City Department of Health and Mental Hygiene or the Mayor)
+* The employee’s need to care for a child whose school or child care provider is closed due to a public health emergency
+* The following actions for an employee or an employee’s family member who may be the victim of any act or threat of domestic violence or unwanted sexual physical contact, stalking, or human trafficking:
+    * Obtain services from a domestic violence shelter, rape crisis center, or other services program.
+    * Participate in safety planning, relocate, or take other actions to protect your safety or that of your family members, including enrolling children in a new school.
+    * Meet with an attorney or social service provider to obtain information and advice related to custody; visitation; matrimonial issues; orders of protection; immigration; housing; discrimination in employment, housing, or consumer credit.
+    * File a domestic incident report with law enforcement or meet with a district attorney’s office.
 
-California Employees
-For employees whose primary work location is in California, the minimum required amount of paid sick leave is included in PTO (40 hours front-loaded, no roll-over) but may only be used as paid sick leave for the following reasons:
-Diagnosis, care, or treatment of an existing health condition, or preventive care for, an employee or an employee’s family member.
-Reasonable accommodations for a victim of domestic violence, sexual assault, or stalking who requests an accommodation for the safety of the victim while at work.
+_California Employees_
+For employees whose primary work location is in California, the minimum required amount of **paid sick leave is included in PTO (40 hours front-loaded, no roll-over)** but may only be used as paid sick leave for the following reasons:
+* Diagnosis, care, or treatment of an existing health condition, or preventive care for, an employee or an employee’s family member.
+* Reasonable accommodations for a victim of domestic violence, sexual assault, or stalking who requests an accommodation for the safety of the victim while at work.
 
-Employees in Other States
+_Employees in Other States_
 Employees working in other states may or may not be entitled to “protected” sick leave under state and / or local law. In all cases, the company will adhere to federal, state and / or local requirements (whichever is more favorable to the employee).
 
 ### Approvals
 PTO requests are approved by your immediate supervisor and are generally granted on a first-come, first-served basis. Other factors that may be taken into considerations when deciding which employees’ requests are approved include
-the Company’s staffing needs during the relevant period,
-the individual performance of each requestor,
-the amount and frequency with which each requestor has already taken time off, 
-the requestor’s current workload and ability to find suitable coverage and
-the time of year relative to the needs of the business and requestor’s job responsibilities.
+* the Company’s staffing needs during the relevant period,
+* the individual performance of each requestor,
+* the amount and frequency with which each requestor has already taken time off, 
+* the requestor’s current workload and ability to find suitable coverage and
+* the time of year relative to the needs of the business and requestor’s job responsibilities.
 
 ### PTO Usage
 PTO for personal or vacation must be requested and used in a minimum of 4-hour increments. PTO requested for paid sick and safe leave purposes may be taken in smaller increments if needed for a covered reason. Requests to use PTO for fewer than 4 hours in one day will not be approved.  
 
-Requests to use unpaid time off
+#### Requests to use unpaid time off
 If approved by your supervisor, you may opt to take time off unpaid instead of using your PTO balance for the following reasons:
-Personal 
-Vacation
+* Personal 
+* Vacation
 If the paid sick leave balance portion of PTO already has been exhausted, employees may not opt to use unpaid time off in lieu of accrued, unused PTO for any absences due to reasons covered under 
-paid sick and safety leave, 
-FMLA, 
-ADA or 
-any other type of unpaid protected leave.
+* paid sick and safety leave, 
+* FMLA, 
+* ADA or 
+* any other type of unpaid protected leave.
 
 ### No Payout
 Accept where otherwise required by state or local law, PTO has no cash value. Any unused PTO is not paid out upon termination of employment or at the end of the calendar year. 
@@ -939,28 +940,28 @@ In addition to entitlements under the FMLA, the Company provides additional prot
 
 Please note there are many requirements, qualifications, and exceptions under the law, and each employee’s situation is different. Contact your Human Resources Representative department to discuss options for leave. 
 
-Who is eligible to take FMLA? Employees may take FMLA leave if:
-they have worked for the company for at least 12 months
-they worked at least 1,250 hours during the previous 12 months, and
-they work at a location with at least 50 employees within a 75-mile radius.
+**Who is eligible to take FMLA?** Employees may take FMLA leave if:
+* they have worked for the company for at least 12 months
+* they worked at least 1,250 hours during the previous 12 months, and
+* they work at a location with at least 50 employees within a 75-mile radius.
 
-Reasons for Taking Leave. Under federal law, unpaid leave may be requested for pregnancy and prenatal care; pre-placement activities, birth, adoption, or foster placement of a child; or the serious health condition of a child, spouse, parent, domestic partner, or the employee. State law may have additional reasons defined.
+**Reasons for Taking Leave.** Under federal law, unpaid leave may be requested for pregnancy and prenatal care; pre-placement activities, birth, adoption, or foster placement of a child; or the serious health condition of a child, spouse, parent, domestic partner, or the employee. State law may have additional reasons defined.
 
-Military Family Leave Entitlements. Under federal law, unpaid leave may also be requested by eligible employees who have any qualifying exigency arising out of the fact that the spouse or a son, daughter, parent, domestic partner, or next of kin of the employee is on covered active duty (or has been notified of an impending call or order to covered active duty) in the armed forces and may use their 12-week entitlement to address certain qualifying circumstances. Qualifying circumstances may include deploying on short-notice, attending certain military events, arranging for alternative child care and school activities, addressing certain financial and legal arrangements, attending certain counseling sessions, engaging in rest and recuperation, and attending post deployment reintegration briefings.
+**Military Family Leave Entitlements.** Under federal law, unpaid leave may also be requested by eligible employees who have any qualifying exigency arising out of the fact that the spouse or a son, daughter, parent, domestic partner, or next of kin of the employee is on covered active duty (or has been notified of an impending call or order to covered active duty) in the armed forces and may use their 12-week entitlement to address certain qualifying circumstances. Qualifying circumstances may include deploying on short-notice, attending certain military events, arranging for alternative child care and school activities, addressing certain financial and legal arrangements, attending certain counseling sessions, engaging in rest and recuperation, and attending post deployment reintegration briefings.
 
 The federal FMLA also includes a special leave entitlement that permits eligible employees to take up to 26 weeks of leave to care for a covered service member during a single 12-month period. This leave applies if the employee is the spouse, son, daughter, parent, domestic partner, or next of kin caring for a covered military service member or veteran recovering from an injury or illness suffered while on active duty in the armed forces or that existed before the beginning of the member’s active duty and was aggravated by service or that manifested itself before or after the member became a veteran.
 
-Leave Designation. If an employee does not expressly request FMLA leave, the company reserves the right to designate a qualifying absence as FMLA leave and will give notice of the FMLA designation to the employee. If an absence is a qualifying event under FMLA, the leave will run concurrent with short-term disability, long-term disability, sick leave, vacation, workers’ compensation, and/or any other leave where permitted by state and federal law.
+**Leave Designation.** If an employee does not expressly request FMLA leave, the company reserves the right to designate a qualifying absence as FMLA leave and will give notice of the FMLA designation to the employee. If an absence is a qualifying event under FMLA, the leave will run concurrent with short-term disability, long-term disability, sick leave, vacation, workers’ compensation, and/or any other leave where permitted by state and federal law.
 
-Benefits. Under federal law, employers must continue healthcare benefits during FMLA leave as though the employees were still at work and must pay the employer’s part of the premium. The employee will continue to be responsible for the employee’s portion of the premium. Please contact Accounting/Payroll to coordinate payment.
+**Benefits.** Under federal law, employers must continue healthcare benefits during FMLA leave as though the employees were still at work and must pay the employer’s part of the premium. The employee will continue to be responsible for the employee’s portion of the premium. Please contact Accounting/Payroll to coordinate payment.
 
-Interaction with Accrued Paid Time Off. FMLA leave, and paid time off will run concurrently as provided under company policy except where prohibited by state law. 
+**Interaction with Accrued Paid Time Off.** FMLA leave, and paid time off will run concurrently as provided under company policy except where prohibited by state law. 
 
-Job Protection. An employee’s job, or an equivalent job, is protected while the employee is on leave. Both federal and applicable state laws require that employees be returned to their positions or to another job of like pay and status at the end of FMLA leave.  
+**Job Protection.** An employee’s job, or an equivalent job, is protected while the employee is on leave. Both federal and applicable state laws require that employees be returned to their positions or to another job of like pay and status at the end of FMLA leave.  
 
 Note: If an employee is unable to return to work after the expiration of federal or state FMLA, an extension may be granted if the condition constitutes a disability under the Americans with Disabilities Act (ADA) or in certain workers’ compensation cases.
   
-Return-to-Work Policy. When such work is available, the company will attempt to provide an employee with a temporary modified or light-duty assignment in accordance with documented medical restrictions.
+**Return-to-Work Policy.** When such work is available, the company will attempt to provide an employee with a temporary modified or light-duty assignment in accordance with documented medical restrictions.
 
 ## _State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)_
 This policy covers the various types of paid and unpaid leave provided to eligible employees. It also provides information on how other benefits such as paid sick leave and vacation apply to different types of leave.
@@ -971,8 +972,8 @@ Employees working in California pay into a Paid Family and Medical Leave/Disabil
 New York employers are required to purchase Paid Family Leave/Disability Leave insurance. This benefit is funded through employee payroll contributions that are set each year to match the cost of coverage. The rate of employee contributions is reviewed annually by the New York State Department of Financial Services and is subject to change. Spytec GPS is required to withhold and remit the payroll contributions. Eligible employees may apply for paid family leave through the company’s insurance carrier. The amount paid to eligible employees for their paid family leave is determined by the insurance carrier and is a percentage of an employee’s past earnings up to a maximum weekly benefit amount.
 
 ### Requesting Leave
-Employees should provide their supervisors and HR Representative with at least 30 days’ notice of the need to take any type of leave or as much notice as possible. “As much notice as possible” generally means that you should inform your supervisor and the HR Representative as soon as the need for leave becomes foreseeable. For paid family leave, once notified of an employee’s request to apply for leave, the Spytec GPS HR Representative will complete the company’s portion of any required paperwork and provide it to the employee. For FMLA or CFRA, the HR Representative will provide the employee with the required notices and, if applicable, the paperwork that needs to be completed by the employee and the healthcare provider.
-Because the eligibility criteria are set by state law, Spytec GPS does not control who is or is not approved for Paid Family Leave or Paid Disability Leave. Spytec GPS also follows federal and state law when determining whose FMLA or CFRA is approved. Our HR Representative will help you navigate the processes with the state or insurance carrier if applicable and will answer any questions you may have.  
+Employees should provide their supervisors and HR Representative with at least 30 days’ notice of the need to take any type of leave or as much notice as possible. “As much notice as possible” generally means that you should inform your supervisor and the HR Representative as soon as the need for leave becomes foreseeable. For paid family leave, once notified of an employee’s request to apply for leave, the Spytec GPS HR Representative will complete the company’s portion of any required paperwork and provide it to the employee. For FMLA or CFRA, the HR Representative will provide the employee with the required notices and, if applicable, the paperwork that needs to be completed by the employee and the healthcare provider.  
+**Because the eligibility criteria are set by state law, Spytec GPS does not control who is or is not approved for Paid Family Leave or Paid Disability Leave.** Spytec GPS also follows federal and state law when determining whose FMLA or CFRA is approved. Our HR Representative will help you navigate the processes with the state or insurance carrier if applicable and will answer any questions you may have.  
 
 ### Eligibility 
 #### California Employees
@@ -980,25 +981,27 @@ To be eligible for unpaid, job-protected family care, medical, and military fami
 An employee returning from fulfilling his or her National Guard or Reserve military obligation will be credited with the hours of service that would have been performed but for the period of military service in determining the 1,250 hours of service. 
  
 In the case of a pregnancy-related disability or other legally protected disability or medical condition or work-related injury, an employee may not need to satisfy all of the above requirements. In such circumstances, the employee should contact the Human Resources Representative.
-California employees may also qualify for Paid Family Leave if they are a part- or full-time employee who has contributed to the State Disability Insurance program through mandatory payroll deductions at some point during the previous 18 months. There are additional circumstances under which California employees my be eligible, and more information can be obtained from the EDD’s website. California’s paid family leave and paid disability leave do not come with job protection unless an employee is also covered under FMLA or CFRA.  
+California employees may also qualify for Paid Family Leave if they are a part- or full-time employee who has contributed to the State Disability Insurance program through mandatory payroll deductions at some point during the previous 18 months. There are additional circumstances under which California employees my be eligible, and more information can be obtained from the [EDD’s website](https://www.edd.ca.gov/Disability/FAQ_PFL_Eligibility.htm). California’s paid family leave and paid disability leave do not come with job protection unless an employee is also covered under FMLA or CFRA.  
 #### New York Employees
-Eligibility for New York employees to take job-protected Paid Family Leave is determined based upon hours worked and length of employment. The below service requirements must be met before employees will be covered under Spytec GPS’s Paid Family Leave insurance.
-20 or more scheduled hours per week: Employees who work a regular schedule of 20 or more hours per week are eligible after 26 consecutive weeks of visits to a health care provider or one visit and a regimen of continuing treatment, or incapacity due to pregnancy, or incapacity due to a chronic condition. Other conditions may meet the definition of continuing treatment. 
-Military Exigency Leave may be requested when there is a qualifying military exigency arising out of the fact that an employee’s spouse, child, or parent is on covered active duty (or has been notified of an impending call or order to covered active duty) in the Armed Forces outside of the United States.  
+Eligibility for New York employees to take job-protected Paid Family Leave is determined based upon hours worked and length of employment. The below service requirements must be met before employees will be covered under Spytec GPS’s Paid Family Leave insurance.  
+**20 or more scheduled hours per week:** Employees who work a regular schedule of 20 or more hours per week are eligible after 26 consecutive weeks of visits to a health care provider or one visit and a regimen of continuing treatment, or incapacity due to pregnancy, or incapacity due to a chronic condition. Other conditions may meet the definition of continuing treatment.  
+**Military Exigency Leave** may be requested when there is a qualifying military exigency arising out of the fact that an employee’s spouse, child, or parent is on covered active duty (or has been notified of an impending call or order to covered active duty) in the Armed Forces outside of the United States.  
  
 Qualifying military exigencies include the following:
-•  	Short-notice deployment where the employee may take leave to attend any issue that arises from the fact that a military member (whether in the Regular Armed Forces, National Guard, or Reserves) is notified of an impending call or order to active duty seven or less calendar days prior to the date of deployment. Leave taken for this purpose can be used for a period of seven calendar days beginning on the date the covered service member receives the notification.
-•  	Military events and related activities where the employee may take leave to attend to any official ceremonies, programs or events related to the call to active duty and
+* _Short-notice deployment_ where the employee may take leave to attend any issue that arises from the fact that a military member (whether in the Regular Armed Forces, National Guard, or Reserves) is notified of an impending call or order to active duty seven or less calendar days prior to the date of deployment. Leave taken for this purpose can be used for a period of seven calendar days beginning on the date the covered service member receives the notification.
+* _Military events and related activities_ where the employee may take leave to attend to any official ceremonies, programs or events related to the call to active duty and
 to attend to family support, assistance programs, or informational briefings related to the call to active duty.
-•  	Childcare and school activities where the employee may take leave to arrange for alternative childcare or to provide childcare on an urgent, immediate need basis when the need arises from the call to active duty, to enroll or transfer a child to a new school, to attend meetings with school or daycare facility staff regarding disciplinary measures, parent-teacher conferences, or meetings with school counselors.
-•  	Financial and legal arrangements where the employee may take leave to make or update financial or legal arrangements related to the covered service member’s absence, such as preparing powers of attorney, wills, transferring bank accounts, and the like, or appearing or acting on behalf of the absent servicemember in matters related to military benefits.
-•  	Counseling where the employee may take leave to attend counseling, the need for which arises from the call to active duty of the covered servicemember.
-•  	Rest and recuperation where the employee may take up to fifteen days of leave to spend time with a covered servicemember each time the servicemember is on short-term rest and recuperation leave during the period of deployment.
-•  	Post-deployment activities where the employee may take leave for a period of up to 90 days following the termination of the deployment to attend arrival ceremonies, reintegration briefings and events, and other official ceremonies or programs provided by the military, or to address issues that arise out of the death of a covered servicemember.
-•  	Parental leave where the employee may take qualifying leave to care for the parent of a military member, or someone who stood in loco parentis to that military member, when the parent is incapable of self-care. To qualify as parental leave, the need for the leave must arise out of the military member’s call to active duty. Further, the leave must be for one of the following purposes: (1) to arrange for alternative care for the parent; (2) to provide care for the parent on an urgent, immediate need basis; (3) to admit or transfer the parent of the military member to a care facility; or (4) to attend a meeting with staff at a care facility for the parent.
-•  	Additional activities where the employee may take leave to address other events that arise out of the call to active duty as the Company and the employee may agree as to both timing and duration.
-Military Caregiver Leave may be requested to care for a covered servicemember if the employee is the covered service member’s spouse, child, parent, or next of kin. For purposes of this leave, a covered servicemember is: (1) a current member of the Armed Forces, including a member of the National Guard or Reserves who is undergoing medical treatment, recuperation, or therapy, is otherwise in outpatient status, or is otherwise on the temporary disability retired list, for a serious injury or illness, or (2) a covered veteran who is undergoing medical treatment, recuperation, or therapy, for a serious injury or illness. 
-Less than 20 scheduled hours per week: Employees who work a regular schedule of less than 20 hours per week are eligible after working 175 days, which do not need to be consecutive. Employees are eligible regardless of citizenship and/or immigration status.
+* _Childcare and school activities_ where the employee may take leave to arrange for alternative childcare or to provide childcare on an urgent, immediate need basis when the need arises from the call to active duty, to enroll or transfer a child to a new school, to attend meetings with school or daycare facility staff regarding disciplinary measures, parent-teacher conferences, or meetings with school counselors.
+* _Financial and legal arrangements_ where the employee may take leave to make or update financial or legal arrangements related to the covered service member’s absence, such as preparing powers of attorney, wills, transferring bank accounts, and the like, or appearing or acting on behalf of the absent servicemember in matters related to military benefits.
+* _Counseling_ where the employee may take leave to attend counseling, the need for which arises from the call to active duty of the covered servicemember.
+* _Rest and recuperation_ where the employee may take up to fifteen days of leave to spend time with a covered servicemember each time the servicemember is on short-term rest and recuperation leave during the period of deployment.
+* _Post-deployment activities_ where the employee may take leave for a period of up to 90 days following the termination of the deployment to attend arrival ceremonies, reintegration briefings and events, and other official ceremonies or programs provided by the military, or to address issues that arise out of the death of a covered servicemember.
+* _Parental leave_ where the employee may take qualifying leave to care for the parent of a military member, or someone who stood in loco parentis to that military member, when the parent is incapable of self-care. To qualify as parental leave, the need for the leave must arise out of the military member’s call to active duty. Further, the leave must be for one of the following purposes: (1) to arrange for alternative care for the parent; (2) to provide care for the parent on an urgent, immediate need basis; (3) to admit or transfer the parent of the military member to a care facility; or (4) to attend a meeting with staff at a care facility for the parent.
+* _Additional activities_ where the employee may take leave to address other events that arise out of the call to active duty as the Company and the employee may agree as to both timing and duration.  
+
+**Military Caregiver Leave** may be requested to care for a covered servicemember if the employee is the covered service member’s spouse, child, parent, or next of kin. For purposes of this leave, a covered servicemember is: (1) a current member of the Armed Forces, including a member of the National Guard or Reserves who is undergoing medical treatment, recuperation, or therapy, is otherwise in outpatient status, or is otherwise on the temporary disability retired list, for a serious injury or illness, or (2) a covered veteran who is undergoing medical treatment, recuperation, or therapy, for a serious injury or illness. 
+
+**Less than 20 scheduled hours per week:** Employees who work a regular schedule of less than 20 hours per week are eligible after working 175 days, which do not need to be consecutive. Employees are eligible regardless of citizenship and/or immigration status.
 
 ### Entitlement
 #### New York Employees
@@ -1008,17 +1011,19 @@ Eligible employees may take up to 10 weeks of PFL leave in a 12 month period und
 
 ### Permissible Uses 
 #### California Employees
-California Paid Family Leave  may be requested for (1) the birth or adoption of an employee’s child; (2) the placement of a foster child with the employee; or (3) the serious health condition of an employee’s child, registered domestic partner, spouse, or parent; or (4) an employee’s own serious health condition. 
-•  	A serious health condition is an illness, injury, impairment, or physical or mental condition that involves either (1) the individual being admitted to a medical care facility with the expectation that the or she will remain at least overnight, or (2) continuing treatment by a health care provider for a condition that either prevents the employee from performing the functions of the employee’s job, or prevents the qualified family member from participating in school or other daily activities.
-•  	Subject to certain conditions, the continuing treatment requirement may be met by a period of incapacity of more than three consecutive calendar days combined with at least visits to a health care provider or one visit and a regimen of continuing two treatment, incapacity due to pregnancy, or incapacity due to a chronic condition.
-New Child: You can take Paid Family Leave during the first 12 months following the birth, adoption, or fostering of a child. Expectant mothers cannot take Paid Family Leave for their own pregnancy. Paid Family Leave for the birth of a child begins after the birth. It is not available for prenatal conditions.
-Serious Illness: You can take Paid Family leave to care for a close relative with a serious health condition. These relatives can live outside of New York State and even outside the country. You cannot take Paid Family Leave for your own health condition. (Your own health condition would fall under New York City’s Paid Safe and Sick Leave if you are eligible and have a balance of accrued sick time to use.)
-A serious health condition is an illness, injury, impairment, or physical or mental condition that involves:
-Inpatient care in a hospital, hospice, or residential health care facility, or
-Continuing treatment or continuing supervision by a health care provider.
+[California Paid Family Leave](https://edd.ca.gov/disability/pdf/pflgeneralOverviewTrainingDeck.pdf) may be requested for (1) the birth or adoption of an employee’s child; (2) the placement of a foster child with the employee; or (3) the serious health condition of an employee’s child, registered domestic partner, spouse, or parent; or (4) an employee’s own serious health condition. 
+* A serious health condition is an illness, injury, impairment, or physical or mental condition that involves either (1) the individual being admitted to a medical care facility with the expectation that the or she will remain at least overnight, or (2) continuing treatment by a health care provider for a condition that either prevents the employee from performing the functions of the employee’s job, or prevents the qualified family member from participating in school or other daily activities.
+* Subject to certain conditions, the continuing treatment requirement may be met by a period of incapacity of more than three consecutive calendar days combined with at least visits to a health care provider or one visit and a regimen of continuing two treatment, incapacity due to pregnancy, or incapacity due to a chronic condition.
 
-Military Active Service Deployment: You can take Paid Family Leave to assist with family situations arising when your spouse, domestic partner, child, or parent is deployed abroad on active military service or has been notified of an impending military deployment abroad. You cannot use Paid Family Leave for your own qualifying military event.
-Substitution of Paid Leave 
+**New Child:** You can take Paid Family Leave during the first 12 months following the birth, adoption, or fostering of a child. Expectant mothers cannot take Paid Family Leave for their own pregnancy. Paid Family Leave for the birth of a child begins after the birth. It is not available for prenatal conditions.  
+
+**Serious Illness:** You can take Paid Family leave to care for a close relative with a serious health condition. These relatives can live outside of New York State and even outside the country. **You cannot take Paid Family Leave for your own health condition.** (Your own health condition would fall under New York City’s Paid Safe and Sick Leave if you are eligible and have a balance of accrued sick time to use.)
+A serious health condition is an illness, injury, impairment, or physical or mental condition that involves:
+* Inpatient care in a hospital, hospice, or residential health care facility, or
+* Continuing treatment or continuing supervision by a health care provider.
+
+**Military Active Service Deployment:** You can take Paid Family Leave to assist with family situations arising when your spouse, domestic partner, child, or parent is deployed abroad on active military service or has been notified of an impending military deployment abroad. You cannot use Paid Family Leave for your own qualifying military event.
+#### Substitution of Paid Leave 
 Employees are only required to substitute paid sick and safe leave for their own medical leaves.  Spytec GPS otherwise does not require employees to use all their vacation and paid sick leave prior to using paid family leave or unpaid family medical leave; however, employees may choose to do so. Employees may elect to substitute sick leave to attend to an illness of a child, parent, spouse or domestic partner of the employee, or for other types of family care leave. 
 
 ### Amount of Leave 
@@ -1044,7 +1049,7 @@ Paid Family Leave (PFL) benefits phase in over four years, providing up to eight
 Except to the extent that other paid leave is substituted for family care, medical, and military family leave, leave under the FMLA and the CFRA is unpaid. However, employees may be entitled to California State Disability Insurance (SDI) or New York City Paid Sick Leave when leave is taken for their own serious health condition. New York and California Paid Family Leave (PFL) are paid by the state or by the employer’s insurance carrier, according to each states’ respective requirements.   
 
 ### Effect on Benefits 
-During an employee’s leave under this policy, the Company will continue to pay for the employee’s participation in group health plans to the same extent and under the same terms and conditions as would apply had the employee not taken leave. Thus, the employee must continue to pay his or her share of the health plan premiums during the leave. If paid leave is substituted for the unpaid leave, such payments will be deducted from the employee’s pay through the regular payroll deductions. Otherwise, the employee must make other arrangements with the Company.
+During an employee’s leave under this policy, the Company will continue to pay for the employee’s participation in group health plans to the same extent and under the same terms and conditions as would apply had the employee not taken leave. **Thus, the employee must continue to pay his or her share of the health plan premiums during the leave.** If paid leave is substituted for the unpaid leave, such payments will be deducted from the employee’s pay through the regular payroll deductions. Otherwise, the employee must make other arrangements with the Company.
  
 Under certain circumstances, such as the employee failing to return from leave, the Company may be able to recover any health plan premiums paid by the Company on the employee’s behalf during any periods of the leave. 
  
@@ -1055,11 +1060,11 @@ While employees working in Florida, South Carolina and other states may not be e
 
 Eligible employees may use this paid time off 
 
-for the birth, adoption or placement of a child in foster care and/or
+* for the birth, adoption or placement of a child in foster care and/or
 
-to bond with a new baby.
+* to bond with a new baby.
 
-Employees will be paid at their regular rate of pay for 8 hours per day or 40 hours per week of approved PFL absence. Time off must be requested as soon as the need for leave becomes foreseeable, and must be requested via Justworks.
+Employees will be paid at their regular rate of pay for 8 hours per day or 40 hours per week of approved PFL absence. Time off must be requested as soon as the need for leave becomes foreseeable, and must be requested via [Justworks](https://secure.justworks.com/).
 
 ## _Military Service Leave_
 Employees serving in the uniformed services, including the Army, Navy, Marine Corps, Air Force, Coast Guard and Public Health Service commissioned corps, as well as the reserve components of each of these services, may take unpaid military leave, as needed, to enable them to fulfill their obligations as servicemembers. Servicemembers must provide advance written or verbal notice to the Company for all military duty, unless giving notice is impossible, unreasonable, or precluded by military necessity. Employees should provide notice as far in advance as is reasonable under the circumstances. In addition, employees may, but are not required to, use accrued paid time off (PTO) while performing military duty.
@@ -1081,27 +1086,27 @@ All employees are eligible for up to 3 additional days of paid bereavement for t
 # Additional Policies 
 
 ## _Separation from Employment_ 
-Voluntary Separations:
+**Voluntary Separations:**
 
-Resignations- An employee may choose to end the employment relationship. This is considered a voluntary resignation. If you wish to resign your employment with the Company, you are requested to notify your manager of your anticipated departure date at least two (2) weeks in advance.  This notice should be in the form of a written note or letter to your manager or your Human Resources Representative.
+**Resignations** - An employee may choose to end the employment relationship. This is considered a voluntary resignation. If you wish to resign your employment with the Company, you are requested to notify your manager of your anticipated departure date at least two (2) weeks in advance.  This notice should be in the form of a written note or letter to your manager or your Human Resources Representative.
 
 In addition to resignations, there are a few other forms of voluntary separation:
-Job Abandonment- a job is considered abandoned if an employee fails to call in or show up for work as scheduled for 3 or more scheduled work days. 
-Failure to Return from Leave- When an employee goes out on medical or personal leave, the employer may request periodic updates of the employee’s intent to return to work. The employer may also request sufficient certification to show that the leave is necessary or valid. Failure to provide notice of your intent to return from leave or appropriate certification in the timeframe specified by Spytec GPS may be considered a voluntary separation.  
+* **Job Abandonment** - a job is considered abandoned if an employee fails to call in or show up for work as scheduled for 3 or more scheduled work days. 
+* **Failure to Return from Leave** - When an employee goes out on medical or personal leave, the employer may request periodic updates of the employee’s intent to return to work. The employer may also request sufficient certification to show that the leave is necessary or valid. Failure to provide notice of your intent to return from leave or appropriate certification in the timeframe specified by Spytec GPS may be considered a voluntary separation.  
  
-Involuntary Separations:
+**Involuntary Separations:**
 
 When employees leave the Company’s employ, and it is the company’s choice to end the employment relationship, it is considered an involuntary separation.
 
 There are a few types of involuntary separation:
-Layoffs- When the company has a temporary downturn in work and needs to suspend employment until work picks back up and the worker can be recalled, it is considered a layoff. 
-Reduction in Force (RIF)- When, for financial reasons, the company has to eliminate positions, it is considered a reduction in force.
-Job Elimination- Similar to a RIF, job elimination occurs when the company needs to restructure and either completely eliminate or change the scope or nature of a role. 
-Termination- When an employee is discharged for violating policy or for poor performance, it is considered a termination.
+* **Layoffs** - When the company has a temporary downturn in work and needs to suspend employment until work picks back up and the worker can be recalled, it is considered a layoff. 
+* **Reduction in Force (RIF)** - When, for financial reasons, the company has to eliminate positions, it is considered a reduction in force.
+* **Job Elimination** - Similar to a RIF, job elimination occurs when the company needs to restructure and either completely eliminate or change the scope or nature of a role. 
+* **Termination** - When an employee is discharged for violating policy or for poor performance, it is considered a termination.
 
-Final Pay: All final compensation, including bonus payments, wages and commissions will be paid by your next regularly scheduled payday. The last payment will generally be made via direct deposit or a check will be mailed to the employee’s designated address. Note: California employees and other employees in states with different final pay requirements will be paid according to their work location’s state and local laws.     
+**Final Pay:** All final compensation, including bonus payments, wages and commissions will be paid by your next regularly scheduled payday. The last payment will generally be made via direct deposit or a check will be mailed to the employee’s designated address. **Note: California employees and other employees in states with different final pay requirements will be paid according to their work location’s state and local laws.**     
  
-Logistics: Company will deny access to electronic files and email/FTP accounts at the end of the employee’s last day of employment.
+**Logistics:** Company will deny access to electronic files and email/FTP accounts at the end of the employee’s last day of employment.
 
 Return all Company property, keys, files, materials, and equipment at or before your last day. 
 
