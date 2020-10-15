@@ -117,15 +117,15 @@ Last Updated on October 8, 2020
 &emsp;[Profit-Sharing and Defined Benefits](#profit-sharing-and-defined-benefits)  
 &emsp;[Fitness Allowance](#fitness-allowance)  
 &emsp;&emsp;[Tax Treatment](#tax-treatment)  
-&emsp;&emsp;Approval and Payment Process  
+&emsp;&emsp;[Approval and Payment Process](#approval-and-payment-process)  
 &emsp;[Charitable Gift Matching](#charitable-gift-matching)  
 &emsp;&emsp;[Approval Process](#approval-process)  
 &emsp;[Educational Assistance Program](#educational-assistance-program)  
 &emsp;&emsp;[Qualified Education Expense Criteria](#qualified-education-expense-criteria)  
-&emsp;&emsp;Approval and Payment Process  
+&emsp;&emsp;[Approval and Payment Process](#approval-and-payment-process-1)  
 &emsp;[Coworking Stipend](#coworking-stipend)  
 &emsp;&emsp;[Eligible Employees](#eligible-employees)  
-&emsp;&emsp;Approval and Payment Process  
+&emsp;&emsp;[Approval and Payment Process](#approval-and-payment-process-2)  
 &emsp;[Travel, Lodging, and Entertainment](#travel-lodging-and-entertainment)  
 
 [**_Holidays, Vacation and Other Leave_**](#holidays-vacation-and-other-leave)  
