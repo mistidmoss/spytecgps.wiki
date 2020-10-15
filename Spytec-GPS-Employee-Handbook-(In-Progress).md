@@ -815,10 +815,9 @@ The Company offers medical insurance to all eligible employees. Details of the p
 The Company’s benefit package is contributory; that is, you are responsible for a portion of the premium for your benefits. A portion of the premium, up to a maximum per month, is contributed by the Company. Your contributory cost is deducted from your paycheck. 
 
 ## _Late Applicants_
-At the time you are hired, you are given an opportunity to elect certain benefits. If you waive participation in any of these programs for either yourself or your eligible dependents, you will generally be allowed to apply for entry into the various plans only during Open Enrollment. 
-This section describes the fringe benefits provided by the Company and information on your eligibility for benefits. Details regarding each benefit plan are contained in the Company’s Benefit Booklet. Benefit plans governed by the federal Employee Retirement Income Security Act (ERISA) may be further described in formal Summary Plan Descriptions or other legal documents available for your review in the Employee Relations Department.   Employees meeting the eligibility criteria for particular benefits may participate in the various insurance programs offered by the Company. You may review the eligibility criteria for each benefit in the Company’s Benefit Booklet and/or the Summary Plan Description for the particular benefit. Periodically there will be an Open Enrollment period (described below). If you decline to participate in these programs on your initial eligibility date, you may request entry into the plan during Open Enrollment or Special Enrollment (described below).
+At the time you are hired, you are given an opportunity to elect certain benefits. If you waive participation in any of these programs for either yourself or your eligible dependents, you will generally be allowed to apply for entry into the various plans only during Open Enrollment. This section describes the fringe benefits provided by the Company and information on your eligibility for benefits. Details regarding each benefit plan are contained in the Company’s Benefit Booklet. Benefit plans governed by the federal Employee Retirement Income Security Act (ERISA) may be further described in formal Summary Plan Descriptions or other legal documents available for your review in the Employee Relations Department.  
 
-
+  Employees meeting the eligibility criteria for particular benefits may participate in the various insurance programs offered by the Company. You may review the eligibility criteria for each benefit in the Company’s Benefit Booklet and/or the Summary Plan Description for the particular benefit. Periodically there will be an Open Enrollment period (described below). If you decline to participate in these programs on your initial eligibility date, you may request entry into the plan during Open Enrollment or Special Enrollment (described below).
 
 
 ## Medical Insurance
@@ -845,13 +844,14 @@ To provide for payment of your medical expenses and for partial salary continuat
 
 # Other Benefits
 ## _Profit-Sharing and Defined Benefits_
-The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or [Summary Plan Description](https://drive.google.com/file/d/1MOY0ASMZ9hPfWWOGTFcFombD3RmE-1CB/view?usp=sharing) on the Human Resources Wiki page for additional details.
+The Company offers a Profit-Sharing Plan and a Defined Benefits Plan for eligible employees. Please refer to the respective Profit-Sharing or Defined Benefits Plan Benefit Booklet and/or [Summary Plan Description](https://drive.google.com/file/d/1MOY0ASMZ9hPfWWOGTFcFombD3RmE-1CB/view?usp=sharing) on the Human Resources Wiki page for additional details.  
+
 ## _Fitness Allowance_
 The Company will reimburse full-time employees for up to $50.00 per month towards the cost of an employee’s
-gym membership,
-fitness classes,
-sports leagues or
-personal trainer.
+* gym membership,
+* fitness classes,
+* sports leagues or
+* personal trainer.
 
 ### Tax Treatment
 This is a taxable reimbursement, and employees who receive this benefit will be required to pay taxes on this benefit. The reimbursements will be added to payroll, included in gross income and will show up on tax form W2.
