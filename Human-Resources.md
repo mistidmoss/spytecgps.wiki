@@ -1,7 +1,7 @@
 <div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/HR_Wiki_Banner.png" alt="Spytec GPS Human Resources"/></div>
 
 ## Employee Handbook
-[Spytec GPS Handbook](https://github.com/mistidmoss/spytecgps/wiki/Spytec-GPS-Handbook)  
+[Spytec GPS Employee Handbook](https://github.com/mistidmoss/spytecgps/wiki/Spytec-GPS-Employee-Handbook)  
 
 
 ## Employee Referral Program
