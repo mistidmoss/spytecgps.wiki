@@ -1054,7 +1054,9 @@ In the case of a pregnancy-related disability or other legally protected disabil
 California employees may also qualify for Paid Family Leave if they are a part- or full-time employee who has contributed to the State Disability Insurance program through mandatory payroll deductions at some point during the previous 18 months. There are additional circumstances under which California employees my be eligible, and more information can be obtained from the [EDD’s website](https://www.edd.ca.gov/Disability/FAQ_PFL_Eligibility.htm). **California’s paid family leave and paid disability leave do not come with job protection unless an employee is also covered under FMLA or CFRA.**  
 #### New York Employees
 Eligibility for New York employees to take job-protected Paid Family Leave is determined based upon hours worked and length of employment. The below service requirements must be met before employees will be covered under Spytec GPS’s Paid Family Leave insurance.  
+
 **20 or more scheduled hours per week:** Employees who work a regular schedule of 20 or more hours per week are eligible after 26 consecutive weeks of visits to a health care provider or one visit and a regimen of continuing treatment, or incapacity due to pregnancy, or incapacity due to a chronic condition. Other conditions may meet the definition of continuing treatment.  
+
 **Military Exigency Leave** may be requested when there is a qualifying military exigency arising out of the fact that an employee’s spouse, child, or parent is on covered active duty (or has been notified of an impending call or order to covered active duty) in the Armed Forces outside of the United States.  
  
 Qualifying military exigencies include the following:
