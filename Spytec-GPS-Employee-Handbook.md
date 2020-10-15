@@ -36,10 +36,10 @@ Last Updated on October 8, 2020
 &emsp;&emsp;[_Serious Misconduct_](#serious-misconduct)  
 &emsp;[Hours of Work](#hours-of-work)  
 &emsp;&emsp;[_General_](#general)  
-&emsp;&emsp;_Customer Support_  
+&emsp;&emsp;[_Customer Support_](#customer-support)  
 &emsp;[Flex Time](#flex-time)  
 &emsp;&emsp;[_General_](#general-1)  
-&emsp;&emsp;_Customer Support_  
+&emsp;&emsp;[_Customer Support_](#customer-support-1)  
 &emsp;[Telecommuting](#telecommuting)  
 &emsp;[Overtime Hours](#overtime-hours)  
 &emsp;[Meal and Rest Periods](#meal-and-rest-periods)  
