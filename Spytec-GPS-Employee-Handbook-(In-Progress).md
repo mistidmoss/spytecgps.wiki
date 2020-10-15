@@ -1,9 +1,10 @@
 <div align="center"><img src="https://github.com/mistidmoss/spytecgps/blob/master/Assets/SpytecGPSBanner.png" alt="Spytec GPS Logo"/></div>
 
 # Employee Handbook
-# Spytec GPS, Inc.
+## Spytec GPS, Inc.
 
-## A Guide for Our Employees
+### A Guide for Our Employees
+
 
 
 Last Updated on October 8, 2020
