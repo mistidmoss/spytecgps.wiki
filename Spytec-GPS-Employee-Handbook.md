@@ -135,21 +135,21 @@ Last Updated on October 8, 2020
 &emsp;[Family and Medical Leave (FMLA)](#family-and-medical-leave-fmla)  
 &emsp;[State-Mandated Paid Family Leave and Other Unpaid Family Care, Medical and Military Family Leave (New York and California Employees Only)](#state-mandated-paid-family-leave-and-other-unpaid-family-care-medical-and-military-family-leave-new-york-and-california-employees-only)  
 &emsp;&emsp;[How Paid Family Leave Is Funded](#how-paid-family-leave-is-funded)  
-&emsp;&emsp;&emsp;California Employees  
-&emsp;&emsp;&emsp;New York Employees  
+&emsp;&emsp;&emsp;[California Employees](#california-employees)  
+&emsp;&emsp;&emsp;[New York Employees](#new-york-employees)  
 &emsp;&emsp;[Requesting Leave](#requesting-leave)  
 &emsp;&emsp;[Eligibility](#eligibility)  
-&emsp;&emsp;&emsp;California Employees  
-&emsp;&emsp;&emsp;New York Employees  
+&emsp;&emsp;&emsp;[California Employees](#california-employees-1)  
+&emsp;&emsp;&emsp;[New York Employees](#new-york-employees-1)  
 &emsp;&emsp;[Entitlement](#entitlement)  
-&emsp;&emsp;&emsp;New York Employees  
-&emsp;&emsp;&emsp;California Employees  
+&emsp;&emsp;&emsp;[New York Employees](#new-york-employees-2)  
+&emsp;&emsp;&emsp;[California Employees](#california-employees-2)  
 &emsp;&emsp;[Permissible Uses](#permissible-uses)  
-&emsp;&emsp;&emsp;California Employees  
+&emsp;&emsp;&emsp;[California Employees](#california-employees-3)  
 &emsp;&emsp;[Substitution of Paid Leave](#substitution-of-paid-leave)  
 &emsp;&emsp;[Amount of Leave](#amount-of-leave)  
-&emsp;&emsp;&emsp;California Employees  
-&emsp;&emsp;&emsp;New York Employees  
+&emsp;&emsp;&emsp;[California Employees](#california-employees-4)  
+&emsp;&emsp;&emsp;[New York Employees](#new-york-employees-3)  
 &emsp;&emsp;[Effect on Pay](#effect-on-pay)  
 &emsp;&emsp;[Effect on Benefits](#effect-on-benefits)  
 &emsp;[Paid Parental Leave (Other States)](#paid-parental-leave-other-states)  
