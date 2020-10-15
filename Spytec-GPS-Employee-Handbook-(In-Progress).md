@@ -951,10 +951,10 @@ If time off is needed for a vacation or for any other foreseeable personal, non-
 For unforeseeable personal time off needed, approval will be determined on a case-by-case basis according to the circumstances and business need. In all cases, the request for personal time off should be made **as soon as the need for leave becomes foreseeable.** 
 
 #### _Paid Sick and Safe Leave_
-_General Procedure_
+_General Procedure_  
 For medical-related requests for planned procedures, the company requires at least 7 days' notice. For other medical-related requests, the company requires as much advance notice as is reasonable/possible for the situation. At no time should an employee call out less than 2 hours before the employee’s scheduled shift. Employees who use more than 3 consecutive workdays’ worth of paid sick leave may be required to provide certification from their healthcare provider. Prior to the use of 3 consecutive workdays’ worth of paid sick and safe leave, employees may be required to sign a self-certification, verifying that they are using the paid sick and safe leave for a covered reason, based on their work location’s requirements. 
 
-_New York City Employees_
+_New York City Employees_  
 The following procedure for medical-related time off requests applies to all employees working in New York City. **Paid sick and safe leave is included in PTO (40 hours front-loaded, no roll-over; increasing to 56 hours in 2021)**, but to be counted as job-protected paid sick and safe leave may only be used for the following purposes:
 * The employee’s mental or physical illness, injury, or health condition
 * The employee’s need for medical diagnosis, care, or treatment of a mental or physical illness, injury, or health condition
@@ -970,12 +970,12 @@ The following procedure for medical-related time off requests applies to all emp
     * Meet with an attorney or social service provider to obtain information and advice related to custody; visitation; matrimonial issues; orders of protection; immigration; housing; discrimination in employment, housing, or consumer credit.
     * File a domestic incident report with law enforcement or meet with a district attorney’s office.
 
-_California Employees_
+_California Employees_  
 For employees whose primary work location is in California, the minimum required amount of **paid sick leave is included in PTO (40 hours front-loaded, no roll-over)** but may only be used as paid sick leave for the following reasons:
 * Diagnosis, care, or treatment of an existing health condition, or preventive care for, an employee or an employee’s family member.
 * Reasonable accommodations for a victim of domestic violence, sexual assault, or stalking who requests an accommodation for the safety of the victim while at work.
 
-_Employees in Other States_
+_Employees in Other States_  
 Employees working in other states may or may not be entitled to “protected” sick leave under state and / or local law. In all cases, the company will adhere to federal, state and / or local requirements (whichever is more favorable to the employee).
 
 ### Approvals
