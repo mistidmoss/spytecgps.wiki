@@ -357,10 +357,10 @@ Our Customer Support team has a separate attendance policy, which is detailed be
 Adherence to all scheduled days & shifts is a critical component to delivering a WOW customer experience. Each absence, tardiness, or incomplete shift results in a customer who has to wait longer for a resolution to their problem and the burden of additional workload is absorbed by the other members of the team. Simply put, maintaining sound attendance practices results in a win for the business, our agents, and most importantly, the customers. 
 
 #### Absences 
-_Ample Warning_ 
+_Ample Warning_  
 We understand that life happens, and you may not be able to make it for your shift. In cases where you are ill or have a personal situation keeping you from clocking in for your shift, we ask that you provide notice at least two hours prior to the start of your shift. Failure to do so puts undue stress on the team with urgent schedule changes and last minute adjustments. 
 
-_Documentation_ 
+_Documentation_  
 If your absence is due to illness, generally a doctor’s note would not be necessary. If you miss three or more consecutive days, leadership may ask for documentation from a doctor’s office.  
 
 If you’re working from home, stable resources (i.e. power & internet) are a requirement to conduct the requirements of the job. If your absence is due to technical limitations (i.e. power or internet outages) while working from home, we may require documentation from the service provider acknowledging the outage in your area. 
@@ -368,7 +368,7 @@ If you’re working from home, stable resources (i.e. power & internet) are a re
 Special attendance considerations will be made for “State of Emergency” situations (i.e. extreme weather, health pandemics, etc). 
 
 #### Tardiness / Partial Shift Missed 
-_Ample Warning_ 
+_Ample Warning_  
 Tardiness & Partial Shift Missed are defined as missing more than ten minutes of your shift. Examples include: 
 * Starting late 
 * Leaving early 
@@ -377,10 +377,10 @@ Tardiness & Partial Shift Missed are defined as missing more than ten minutes of
 
 The nature of these situations are typically different from a full day's absence. Leadership asks that you contact them as soon as you know you may need to miss part of your shift. For example, if there was a traffic incident on your way to work and you will miss the start of your shift, a text message explaining the situation 20-30 minutes before the start of your shift would suffice. 
 
-_Acceptable Occurrences_ 
+_Acceptable Occurrences_  
 Spytec GPS operates under the belief that, as a professional, you’ll do what’s in the best interest of your health, the business, and our customers. If there is a trend of attendance issues, leadership reserves the right to administer disciplinary action, up to and including separation of employment.
 
-_Special Considerations_ 
+_Special Considerations_  
 * Agents are encouraged to “trade shifts” with another agent if there is a pre-planned absence or special need requiring a partial or fully missed shift. Both parties agreeing to the shift trade must document their approval with an email to leadership. 
 * Agents may make up missed time within the same pay period with manager's approval. This is not considered a “shift trade” and the original absence / tardiness would still be documented. 
 
