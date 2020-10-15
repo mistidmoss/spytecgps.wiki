@@ -886,7 +886,7 @@ OR
 Prior to incurring the expense, employees should complete the [Education Assistance Request Form](https://docs.google.com/forms/d/e/1FAIpQLScIvBAr0e3pX-RYag25TRFlTA7tU9_xHeNqp9sCwefGSuhPrA/viewform?usp=sf_link) and submit it to HR through GoogleForms. HR will seek approval from the owners and will inform the employee whether the request was approved. 
 
 This initial approval shows that the company will reimburse the employee for the particular educational assistance requested, as long as the employee adheres to the following expense reimbursement processes: 
-* Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must submit receipts to substantiate their requests by emailing them to  payroll@spytec.com with a CC to hr@spytec.com .Payroll will reimburse employees through Justworks payroll, coded as a tax-exempt reimbursement. 
+* Upon successful completion of the course, program, exam, membership enrollment or seminar, eligible employees must submit receipts to substantiate their requests by emailing them to  payroll@spytec.com with a CC to hr@spytec.com. Payroll will reimburse employees through Justworks payroll, coded as a tax-exempt reimbursement. 
 * Education expenses will not be approved prior to the expenses being incurred or prior to the completion of the course, exam, etc. and receipt of a passing score (if applicable). 
 
 ## _Coworking Stipend_ 
