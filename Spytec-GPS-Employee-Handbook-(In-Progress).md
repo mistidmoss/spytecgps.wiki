@@ -348,7 +348,9 @@ If your absence is unexpected, you should:
     * review your work calendar and cancel or reschedule any meetings that were planned for the day(s) of your absence.
 * For unexpected absences, you must still submit your time off request through Justworks upon your return to work. 
 
-Please note that some, but not all, absences are compensated under the Company’s leave and benefits policies.  You are expected to be at your workstation at the beginning of each business day. If you are delayed, you must call your immediate supervisor to state the reason for the delay. As with absences, you must make every effort to speak directly with a manager. Due to the extreme strain that tardies, unapproved early departures and unapproved absences place on the business, repeated offences may result in termination of employment.
+Please note that some, but not all, absences are compensated under the Company’s leave and benefits policies.    
+
+You are expected to be at your workstation at the beginning of each business day. If you are delayed, you must call your immediate supervisor to state the reason for the delay. As with absences, you must make every effort to speak directly with a manager. Due to the extreme strain that tardies, unapproved early departures and unapproved absences place on the business, repeated offences may result in termination of employment.
 
 ### Customer Support Team Attendance
 Our Customer Support team has a separate attendance policy, which is detailed below.
@@ -359,7 +361,8 @@ _Ample Warning_
 We understand that life happens, and you may not be able to make it for your shift. In cases where you are ill or have a personal situation keeping you from clocking in for your shift, we ask that you provide notice at least two hours prior to the start of your shift. Failure to do so puts undue stress on the team with urgent schedule changes and last minute adjustments. 
 
 _Documentation_ 
-If your absence is due to illness, generally a doctor’s note would not be necessary. If you miss three or more consecutive days, leadership may ask for documentation from a doctor’s office. 
+If your absence is due to illness, generally a doctor’s note would not be necessary. If you miss three or more consecutive days, leadership may ask for documentation from a doctor’s office.  
+
 If you’re working from home, stable resources (i.e. power & internet) are a requirement to conduct the requirements of the job. If your absence is due to technical limitations (i.e. power or internet outages) while working from home, we may require documentation from the service provider acknowledging the outage in your area. 
 
 Special attendance considerations will be made for “State of Emergency” situations (i.e. extreme weather, health pandemics, etc). 
@@ -383,11 +386,17 @@ _Special Considerations_
 
 
 ## _Inclement Weather_
-The Company is open for business unless there is a government-declared, weather-related state of emergency or unless you are advised otherwise by your supervisor. There may be times when we will delay opening, and on rare occasions, we may have to close. Use common sense and your best judgment when traveling to work in inclement weather.   In the event that the Company’s facilities are closed by the Company or the government due to inclement weather, employees will be paid for the first day of closure. Subsequent days of closure will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order  If the Company’s facilities are open and you are delayed getting to work or cannot get to work at all because of inclement weather, the absence will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order. You should always use your judgment about your own safety in getting to work.  Salaried employees who have the ability to work remotely, may do so during inclement weather if they are approved to do so by their supervisor.   When severe weather develops or is anticipated to develop during the day and a decision is made by the Company to close before the end of your scheduled workday, you will be compensated as if you had worked to the end of your regularly scheduled hours for that day. If you elect to leave prior to the time the Company closes, you will be required to use paid time off (PTO) in an amount equal to the number of hours between the time you left and the time the office closed.
+The Company is open for business unless there is a government-declared, weather-related state of emergency or unless you are advised otherwise by your supervisor. There may be times when we will delay opening, and on rare occasions, we may have to close. Use common sense and your best judgment when traveling to work in inclement weather.  
+
+In the event that the Company’s facilities are closed by the Company or the government due to inclement weather, employees will be paid for the first day of closure. Subsequent days of closure will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order  If the Company’s facilities are open and you are delayed getting to work or cannot get to work at all because of inclement weather, the absence will be charged to (1) paid time off (PTO) or (2) unpaid time off, in that order. You should always use your judgment about your own safety in getting to work.  Salaried employees who have the ability to work remotely, may do so during inclement weather if they are approved to do so by their supervisor.  
+
+When severe weather develops or is anticipated to develop during the day and a decision is made by the Company to close before the end of your scheduled workday, you will be compensated as if you had worked to the end of your regularly scheduled hours for that day. If you elect to leave prior to the time the Company closes, you will be required to use paid time off (PTO) in an amount equal to the number of hours between the time you left and the time the office closed.
 
 ## _Dress Code and Public Image_
 As an employee of the Company, we expect you to present a clean and professional appearance when you represent us, whether you are in or outside of the workplace. You are, therefore, required to dress in appropriate business attire and to behave in a professional, businesslike manner. It is essential that you act in a professional manner and extend the highest courtesy at all times to co-workers, visitors, customers, vendors and clients. A cheerful and positive attitude is essential to our commitment to extraordinary customer service and exceptional quality.    
-The current Company dress code is casual attire. Generally, clean, neat clothing is acceptable. However, torn jeans or other torn clothing and tee shirts with inappropriate verbiage or pictures are not appropriate casual attire. As always, please use common sense in your choice of business attire.
+
+The current Company dress code is casual attire. Generally, clean, neat clothing is acceptable. However, torn jeans or other torn clothing and tee shirts with inappropriate verbiage or pictures are not appropriate casual attire. As always, please use common sense in your choice of business attire.  
+
  It is the intent of this policy to comply with applicable state, local and federal laws prohibiting discrimination on the basis of color, race, religion, sex (including pregnancy, sexual orientation and gender identity), national origin, disability, age, genetic information and any other status protected under such laws.
 
 ## _Work Space_
