@@ -69,6 +69,11 @@
     <td>Tampa</td>
   </tr>
   <tr>
+    <td>Ari Feliu</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+  </tr>
+  <tr>
     <td>Nick Denny</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
@@ -108,7 +113,22 @@
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
    </tr>
-   <tr>
+  <tr>
+    <td>Jacob Greenway</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Kayla Hanibal</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Matt Hiat</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
     <td>Eric Trujillo</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
