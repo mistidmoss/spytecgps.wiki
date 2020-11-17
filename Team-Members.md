@@ -335,7 +335,7 @@
   <tr>
     <td>Erica Schoenberg</td>
     <td>Director of People</td>
-    <td>Remote - US</td>
+    <td>New York</td>
   </tr>
   <tr>
     <th colspan="3"><h3>Information Technology</h3></th>     
