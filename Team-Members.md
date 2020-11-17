@@ -64,11 +64,6 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Jasmine Carson</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
     <td>Ari Feliu</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
@@ -90,7 +85,12 @@
   </tr>
   <tr>
     <td>Michael Tierney</td>
-    <td>Customer Experience Specialist</td>
+    <td>Senior Technical Experience Lead</td>
+    <td>Tampa</td>
+  </tr>
+ <tr>
+    <td>LJ Tremouliaris</td>
+    <td>Senior Technical Experience Lead</td>
     <td>Tampa</td>
   </tr>
   <tr>
@@ -105,7 +105,7 @@
   </tr>
   <tr>
     <td>Rohan Srinivasan</td>
-    <td>Customer Experience Specialist</td>
+    <td>Senior Customer Experience Lead</td>
     <td>Tampa</td>
   </tr>
   <tr>
@@ -129,6 +129,36 @@
     <td>Tampa</td>
    </tr>
   <tr>
+    <td>Austin Roller</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Alex Principato</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Maurice Johns</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Keynon Pinnock</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Jessica Mayhew</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
+    <td>Amelia Matayt</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+   </tr>
+  <tr>
     <td>Eric Trujillo</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
@@ -144,7 +174,7 @@
   </tr>
   <tr>
     <td>Kayla Surozenski</td>
-    <td>Customer Experience Specialist</td>
+    <td>Customer Experience Manager</td>
     <td>Tampa</td>
   </tr>
   <tr>
@@ -194,9 +224,9 @@
     <td>Remote - US</td>
   </tr>
   <tr>
-    <td>Alex Soto</td>
-    <td>GPS Device Manager</td>
-    <td>Remote - US</td>
+    <td>Yatri Trivedi</td>
+    <td>Product Research & Development Manager</td>
+    <td>New York</td>
   </tr>
   <tr>
     <td>Carlos Magelana</td>
@@ -244,8 +274,8 @@
     <td>Remote - International</td>
   </tr>
   <tr>
-    <td>Toby Norton</td>
-    <td>Junior Software Engineer</td>
+    <td>Ernesto Veira</td>
+    <td>Software Engineer</td>
     <td>Tampa</td>
   </tr>
   <tr>
@@ -303,8 +333,8 @@
     <th>Location</th>
   </tr>
   <tr>
-    <td>Susan Snipes</td>
-    <td>HR Manager</td>
+    <td>Erica Schoenberg</td>
+    <td>Director of People</td>
     <td>Remote - US</td>
   </tr>
   <tr>
@@ -339,10 +369,20 @@
     <td>New York</td>
   </tr>
   <tr>
+    <td>Jacob Browne</td>
+    <td>UX Researcher</td>
+    <td>New York</td>
+   </tr>
+  <tr>
     <td>Serena Solin</td>
     <td>Brand Writer</td>
     <td>New York</td>
   </tr>
+  <tr>
+    <td>Melissa Gagnon</td>
+    <td>Graphic Designer</td>
+    <td>New York</td>
+   </tr>
   <tr>
     <td>Holly Stephens</td>
     <td>Sr. Copywriter, Digital Branding</td>
@@ -493,11 +533,6 @@
     <th>Location</th>
   </tr>
   <tr>
-    <td>Yatri Trivedi</td>
-    <td>Product Research & Development Manager</td>
-    <td>New York</td>
-  </tr>
-  <tr>
     <td>David Dawson</td>
     <td>Director, Procurement & Business Development</td>
     <td>South Carolina</td>
@@ -517,9 +552,19 @@
   </tr>
   <tr>
     <td>Justin Arnau</td>
-    <td>B2B Sales</td>
+    <td>Customer Success Manager</td>
     <td>New York</td>
   </tr>
+  <tr>
+    <td>Natalie Barzilai</td>
+    <td>Customer Success Manager</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Ilyssa Kanan</td>
+    <td>Acccount Executive</td>
+    <td>New York</td>
+   </tr>
   <tr>
     <th colspan="3"><h3>Warehouse & Logistics</h3></th>     
   </tr>
@@ -564,13 +609,23 @@
     <td>India</td>
   </tr>
   <tr>
-    <td>Confessor Santiago</td>
-    <td>Lead Shipper</td>
+    <td>Jason Caldit</td>
+    <td>Warehouse Associate</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Derek Morales</td>
+    <td>Warehouse Associate</td>
     <td>LIC</td>
   </tr>
   <tr>
     <td>Luis Pena</td>
     <td>Lead Receiver</td>
+    <td>LIC</td>
+  </tr>
+  <tr>
+    <td>Andrew Moore</td>
+    <td>Warehouse Associate</td>
     <td>LIC</td>
   </tr>
   <tr>
