@@ -234,6 +234,11 @@
     <td>Remote - US</td>
   </tr>
   <tr>
+    <td>Jose Portos</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
     <td>Jeff Emanuel</td>
     <td>Data Scientist</td>
     <td>Remote - US</td>
