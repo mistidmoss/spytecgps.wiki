@@ -191,6 +191,11 @@
     <td>Remote - US</td>
   </tr>
   <tr>
+    <td>Eddie Aguilar</td>
+    <td>CRO Manager E-Commerce</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
     <td>Katya Lombrozo</td>
     <td>CRO</td>
     <td>Remote - US</td>
