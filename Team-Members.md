@@ -546,6 +546,11 @@
     <td>New York</td>
   </tr>
   <tr>
+    <td>TJ Chasteen</td>
+    <td>Sales Solutions Architect</td>
+    <td>Remote-US</td>
+  </tr>
+  <tr>
     <td>Justin Arnau</td>
     <td>Customer Success Manager</td>
     <td>New York</td>
