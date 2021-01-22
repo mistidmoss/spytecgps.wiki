@@ -329,7 +329,7 @@
   </tr>
   <tr>
     <td>Erica Schoenberg</td>
-    <td>Director of People</td>
+    <td>Vice President of People</td>
     <td>New York</td>
   </tr>
   <tr>
@@ -505,11 +505,6 @@
     <td>India</td>
   </tr>
   <tr>
-    <td>Hector Carrillo</td>
-    <td>New York Office Manager</td>
-    <td>New York</td>
-  </tr>
-  <tr>
     <th colspan="3"><h3>Procurement</h3></th>     
   </tr>
   <tr>
@@ -534,6 +529,11 @@
     <td>David Dawson</td>
     <td>Vice President Sales & Business Development</td>
     <td>South Carolina</td>
+  </tr>
+  <tr>
+    <td>Hector Carrillo</td>
+    <td>Business Development Rep</td>
+    <td>New York</td>
   </tr>
   <tr>
     <td>Justin Arnau</td>
