@@ -154,11 +154,6 @@
     <td>Tampa</td>
    </tr>
   <tr>
-    <td>Amelia Matayt</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-   </tr>
-  <tr>
     <td>Eric Trujillo</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
@@ -384,11 +379,6 @@
     <td>New York</td>
    </tr>
   <tr>
-    <td>Holly Stephens</td>
-    <td>Sr. Copywriter, Digital Branding</td>
-    <td>New York</td>
-  </tr>
-  <tr>
     <td>Heather Laducer</td>
     <td>Demand Generation Manager</td>
     <td>Remote-US</td>
@@ -401,11 +391,6 @@
     <th>Title</th>
     <th>Location</th>
   </tr>
-  <tr>
-    <td>TJ Chasteen</td>
-    <td>Product & Technology Applications Manager</td>
-    <td>California</td>
-  <tr>
   <tr>
     <td>Misti Moss</td>
     <td>Vice President of Operations</td>
@@ -525,7 +510,7 @@
     <td>New York</td>
   </tr>
   <tr>
-    <th colspan="3"><h3>Procurement & Business Development</h3></th>     
+    <th colspan="3"><h3>Procurement</h3></th>     
   </tr>
   <tr>
     <th>Name</th>
@@ -533,13 +518,8 @@
     <th>Location</th>
   </tr>
   <tr>
-    <td>David Dawson</td>
-    <td>Director, Procurement & Business Development</td>
-    <td>South Carolina</td>
-  </tr>
-  <tr>
     <td>Sean Sommers</td>
-    <td>Business Development Manager</td>
+    <td>Procurement Manager</td>
     <td>South Carolina</td>
   </tr>
   <tr>
@@ -549,6 +529,11 @@
     <th>Name</th>
     <th>Title</th>
     <th>Location</th>
+  </tr>
+  <tr>
+    <td>David Dawson</td>
+    <td>Vice President Sales & Business Development</td>
+    <td>South Carolina</td>
   </tr>
   <tr>
     <td>Justin Arnau</td>
@@ -607,11 +592,6 @@
     <td>Arjun (AJ)</td>
     <td>Order Processing</td>
     <td>India</td>
-  </tr>
-  <tr>
-    <td>Jason Caldit</td>
-    <td>Warehouse Associate</td>
-    <td>LIC</td>
   </tr>
   <tr>
     <td>Derek Morales</td>
