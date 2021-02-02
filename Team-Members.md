@@ -234,6 +234,11 @@
     <td>Remote - US</td>
   </tr>
   <tr>
+    <td>Jose Porto</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
     <td>Dalia Magdalena</td>
     <td>Software Engineer</td>
     <td>Remote - US</td>
