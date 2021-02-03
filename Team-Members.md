@@ -239,7 +239,7 @@
     <td>Remote - US</td>
   </tr>
   <tr>
-    <td>Jose Portos</td>
+    <td>Jose Porto</td>
     <td>Software Engineer</td>
     <td>Remote - US</td>
   </tr>
