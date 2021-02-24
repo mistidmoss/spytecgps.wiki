@@ -8,9 +8,11 @@
 
 [Google Drive](https://drive.google.com/drive/folders/0ADAK8BX6qRF0Uk9PVA)
 
-[Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA). 
+[Collateral](https://drive.google.com/drive/folders/0AD5jl2ALMu5lUk9PVA)
 
 Department Email: marketing@spytec.com  
 
 ## Useful Links  
 [Brand Book](https://drive.google.com/drive/u/0/folders/1cKq0_PMreN6zeWtHwv4Qo4mgqZuv5ywS)
+
+[Marketing Request](https://spytec.typeform.com/to/PzCgeR0u)
