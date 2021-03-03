@@ -548,7 +548,7 @@
   <tr>
     <td>Jasmine Enlow</td>
     <td>Sales Development Rep</td>
-    <td>New York</td>
+    <td>Remote-US</td>
   </tr>
   <tr>
     <td>TJ Chasteen</td>
