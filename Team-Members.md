@@ -546,6 +546,11 @@
     <td>New York</td>
   </tr>
   <tr>
+    <td>Jasmine Enlow</td>
+    <td>Sales Development Rep</td>
+    <td>New York</td>
+  </tr>
+  <tr>
     <td>TJ Chasteen</td>
     <td>Sales Solutions Architect</td>
     <td>Remote-US</td>
