@@ -54,9 +54,9 @@
     <td>Remote - International</td>
   </tr>
   <tr>
-    <td>Mona Gosh</td>
+    <td>James Benningfield</td>
     <td>Customer Experience Specialist</td>
-    <td>Remote - International</td>
+    <td>Tampa</td>
   </tr>
   <tr>
     <td>John Donahue</td>
@@ -64,7 +64,12 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Ari Feliu</td>
+    <td>Vanessa Maikishch</td>
+    <td>Customer Experience Specialist</td>
+    <td>Tampa</td>
+  </tr>
+ <tr>
+    <td>Jonathan Managad</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
   </tr>
@@ -340,6 +345,11 @@
   <tr>
     <td>Erica Schoenberg</td>
     <td>Vice President of People</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Matthew Olsen</td>
+    <td>People Ops Associate</td>
     <td>New York</td>
   </tr>
   <tr>
