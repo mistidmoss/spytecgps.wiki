@@ -384,6 +384,11 @@
     <td>New York</td>
   </tr>
   <tr>
+    <td>KC Cox</td>
+    <td>Vice Preseident of Marketing</td>
+    <td>Remote-US</td>
+  </tr>
+  <tr>
     <td>Jake Swiss</td>
     <td>Director of Marketing</td>
     <td>New York</td>
