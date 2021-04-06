@@ -264,7 +264,7 @@
     <td>Remote - US</td>
   </tr>
    <tr>
-    <td>Jose Velaco</td>
+    <td>Jose Velasco</td>
     <td>Software Engineer</td>
     <td>Remote - US</td>
   </tr>
