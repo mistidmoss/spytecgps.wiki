@@ -263,6 +263,11 @@
     <td>Software Engineer</td>
     <td>Remote - US</td>
   </tr>
+   <tr>
+    <td>Jose Velaco</td>
+    <td>Software Engineer</td>
+    <td>Remote - US</td>
+  </tr>
   <tr>
     <td>Marcos Quiros</td>
     <td>Software Engineer</td>
