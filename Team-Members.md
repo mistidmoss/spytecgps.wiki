@@ -39,11 +39,6 @@
     <td>Remote - International</td>
   </tr>
   <tr>
-    <td>Bonna Dechos</td>
-    <td>Customer Experience Specialist</td>
-    <td>Remote - International</td>
-  </tr>
-  <tr>
     <td>Cesia Bayate</td>
     <td>Customer Experience Specialist</td>
     <td>Remote - International</td>
@@ -246,11 +241,6 @@
   <tr>
     <td>Jose Porto</td>
     <td>Software Engineer</td>
-    <td>Remote - US</td>
-  </tr>
-  <tr>
-    <td>Jeff Emanuel</td>
-    <td>Data Scientist</td>
     <td>Remote - US</td>
   </tr>
   <tr>
