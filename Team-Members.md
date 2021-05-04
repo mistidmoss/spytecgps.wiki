@@ -74,16 +74,6 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Kyle Wagner</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
-    <td>Moises Melendez</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
     <td>Michael Tierney</td>
     <td>Senior Technical Experience Lead</td>
     <td>Tampa</td>
@@ -364,11 +354,6 @@
     <th>Name</th>
     <th>Title</th>
     <th>Location</th>
-  </tr>
-  <tr>
-    <td>Alfredo Montalvo</td>
-    <td>Senior IT Manager</td>
-    <td>New York</td>
   </tr>
   <tr>
     <th colspan="3"><h3>Marketing</h3></th>     
