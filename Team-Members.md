@@ -255,7 +255,7 @@
   </tr>
    <tr>
     <td>Jose Velasco</td>
-    <td>Software Engineer</td>
+    <td>Cloud Software Engineer</td>
     <td>Remote - US</td>
   </tr>
   <tr>
@@ -324,6 +324,16 @@
     <td>Vice President of Finance</td>
     <td>New York</td>
   </tr>
+ <tr>
+    <td>Jonathan Sperber</td>
+    <td>Assistant Controller</td>
+    <td>New York</td>
+  </tr>
+ <tr>
+    <td>Robert Pryately</td>
+    <td>FP&A</td>
+    <td>New York</td>
+  </tr>
   <tr>
     <td>Travis Sandoe</td>
     <td>Data Analyst</td>
@@ -376,6 +386,11 @@
   <tr>
     <td>KC Cox</td>
     <td>Vice Preseident of Marketing</td>
+    <td>Remote-US</td>
+  </tr>
+  <tr>
+    <td>Ryan Andrew</td>
+    <td>Director of Sales & Marketing Ops</td>
     <td>Remote-US</td>
   </tr>
   <tr>
