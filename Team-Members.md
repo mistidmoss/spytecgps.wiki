@@ -148,33 +148,6 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <th colspan="3"><h3>Ecommerce</h3></th>
-  </tr>
-  <tr>
-    <th>Name</th>
-    <th>Title</th>
-    <th>Location</th>
-  </tr>
-  <tr>
-    <td>Michael Reichman</td>
-    <td>Director of Commerce</td>
-    <td>New York</td>
-  </tr>
-  <tr>
-    <td>Ryan Scheck</td>
-    <td>Amazon US Manager</td>
-    <td>Remote - US</td>
-  </tr>
-  <tr>
-    <td>Eddie Aguilar</td>
-    <td>CRO Manager E-Commerce</td>
-    <td>Remote - US</td>
-  </tr>
-  <tr>
-    <td>Katya Lombrozo</td>
-    <td>CRO</td>
-    <td>Remote - US</td>
-  </tr>
   <tr>
     <th colspan="3"><h3>Engineering</h3></th>
   </tr>
@@ -362,6 +335,26 @@
     <td>Ryan Andrew</td>
     <td>Director of Sales & Marketing Ops</td>
     <td>Remote-US</td>
+  </tr>
+  <tr>
+    <td>Michael Reichman</td>
+    <td>Director of Commerce</td>
+    <td>New York</td>
+  </tr>
+  <tr>
+    <td>Ryan Scheck</td>
+    <td>Amazon US Manager</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Eddie Aguilar</td>
+    <td>CRO Manager E-Commerce</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Katya Lombrozo</td>
+    <td>CRO</td>
+    <td>Remote - US</td>
   </tr>
   <tr>
     <td>Jake Swiss</td>
