@@ -84,11 +84,6 @@
     <td>Tampa</td>
   </tr>
   <tr>
-    <td>Bharat Saka</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-  </tr>
-  <tr>
     <td>Terrell Lumpkin</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
@@ -115,16 +110,6 @@
    </tr>
   <tr>
     <td>Matt Hiat</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-   </tr>
-  <tr>
-    <td>Austin Roller</td>
-    <td>Customer Experience Specialist</td>
-    <td>Tampa</td>
-   </tr>
-  <tr>
-    <td>Alex Principato</td>
     <td>Customer Experience Specialist</td>
     <td>Tampa</td>
    </tr>
