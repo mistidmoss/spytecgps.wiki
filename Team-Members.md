@@ -597,11 +597,6 @@
     <td>India</td>
   </tr>
   <tr>
-    <td>Derek Morales</td>
-    <td>Warehouse Associate</td>
-    <td>LIC</td>
-  </tr>
-  <tr>
     <td>Luis Pena</td>
     <td>Lead Receiver</td>
     <td>LIC</td>
