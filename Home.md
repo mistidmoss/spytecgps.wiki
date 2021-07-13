@@ -3,8 +3,7 @@
 # The Spytec GPS Source of Truth
 
 ## Departments  
-[Customer Support](https://github.com/mistidmoss/spytecgps/wiki/Customer-Support)  
-[Ecommerce](https://github.com/mistidmoss/spytecgps/wiki/Ecommerce)  
+[Customer Support](https://github.com/mistidmoss/spytecgps/wiki/Customer-Support)   
 [Engineering](https://github.com/mistidmoss/spytecgps/wiki/Engineering)   
 [Finance](https://github.com/mistidmoss/spytecgps/wiki/Finance)  
 [Human Resources](https://github.com/mistidmoss/spytecgps/wiki/Human-Resources)  
