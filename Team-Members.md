@@ -257,11 +257,6 @@
     <th>Title</th>
     <th>Location</th>
   </tr>
-  <tr>
-    <td>Eshita Goel</td>
-    <td>Accounting Analyst</td>
-    <td>New York</td>
-  </tr>
    <tr>
     <td>Javier Lee</td>
     <td>FP&A Analyst</td>
