@@ -241,12 +241,12 @@
   </tr>
   <tr>
     <td>Jon Mark</td>
-    <td>CEO</td>
+    <td>President</td>
     <td>New York</td>
   </tr>
   <tr>
     <td>Joe Besdin</td>
-    <td>COO</td>
+    <td>CEO</td>
     <td>New York</td>
   </tr>
   <tr>
@@ -333,12 +333,12 @@
   </tr>
   <tr>
     <td>Michael Reichman</td>
-    <td>Director of Commerce</td>
+    <td>Director of Revenue Marketing</td>
     <td>New York</td>
   </tr>
   <tr>
     <td>Ryan Scheck</td>
-    <td>Amazon US Manager</td>
+    <td>E-Commerce Manager</td>
     <td>Remote - US</td>
   </tr>
   <tr>
@@ -352,6 +352,16 @@
     <td>Remote - US</td>
   </tr>
   <tr>
+    <td>Brooke Andrus</td>
+    <td>Marcom Director</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
+    <td>Audrey Berkemeier</td>
+    <td>Senior Content Marketing Manager</td>
+    <td>Remote - US</td>
+  </tr>
+  <tr>
     <td>Jake Swiss</td>
     <td>Director of Marketing</td>
     <td>New York</td>
@@ -361,11 +371,6 @@
     <td>UX Researcher</td>
     <td>New York</td>
    </tr>
-  <tr>
-    <td>Serena Solin</td>
-    <td>Brand Writer</td>
-    <td>New York</td>
-  </tr>
   <tr>
     <td>Melissa Gagnon</td>
     <td>Graphic Designer</td>
