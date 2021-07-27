@@ -362,11 +362,6 @@
     <td>New York</td>
   </tr>
   <tr>
-    <td>Jacob Browne</td>
-    <td>UX Researcher</td>
-    <td>New York</td>
-   </tr>
-  <tr>
     <td>Melissa Gagnon</td>
     <td>Graphic Designer</td>
     <td>New York</td>
