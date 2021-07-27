@@ -262,11 +262,6 @@
     <td>FP&A Analyst</td>
     <td>Remote-US</td>
   </tr>
-  <tr>
-    <td>Einat Ifrach</td>
-    <td>Vice President of Finance</td>
-    <td>New York</td>
-  </tr>
  <tr>
     <td>Jonathan Sperber</td>
     <td>Assistant Controller</td>
